@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2bbffae4e18d406094e524355dc33dce444c46ce/Handgun/CrystalHandgun.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Handgun/CrystalHandgun.mesh"
     },
     {
       "name": "Crystal slide",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2bbffae4e18d406094e524355dc33dce444c46ce/Handgun/CrystalHandgun_Slide.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Handgun/CrystalHandgun_Slide.mesh"
     },
     {
       "name": "Crystal magazine",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2bbffae4e18d406094e524355dc33dce444c46ce/Handgun/CrystalHandgun_Magazine.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Handgun/CrystalHandgun_Magazine.mesh"
     },
     {
       "name": "Hide old handgun parts",

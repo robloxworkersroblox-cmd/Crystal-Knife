@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/CrystalRevolver.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Revolver/CrystalRevolver.mesh"
     },
     {
       "name": "Crystal cylinder",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/CrystalRevolver_Cylinder.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Revolver/CrystalRevolver_Cylinder.mesh"
     },
     {
       "name": "Hide black handle, bolts and hammer",

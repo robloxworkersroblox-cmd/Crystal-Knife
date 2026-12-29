@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@319c7cc93c536b920b9f96dc5af16c7f94f91a89/Fists/CrystalFist_Right.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Fists/CrystalFist_Right.mesh"
     },
     {
       "name": "Left fist",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@319c7cc93c536b920b9f96dc5af16c7f94f91a89/Fists/CrystalFist_Left.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Fists/CrystalFist_Left.mesh"
     },
     {
       "name": "Icon menu",

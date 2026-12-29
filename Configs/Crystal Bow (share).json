@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b8f0901c7c92d28148ff43080c5573fc29f87fcc/Bow/CrystalBow.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Bow/CrystalBow.mesh"
     },
     {
       "name": "Crystal Arrow",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b8f0901c7c92d28148ff43080c5573fc29f87fcc/Bow/CrystalArrow.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Bow/CrystalArrow.mesh"
     },
     {
       "name": "Hide old bow parts",

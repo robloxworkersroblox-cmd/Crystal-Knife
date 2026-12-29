@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b8f0901c7c92d28148ff43080c5573fc29f87fcc/Rifle/CrystalRifle_Body.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Rifle/CrystalRifle_Body.mesh"
     },
     {
       "name": "Rifle magazine",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b8f0901c7c92d28148ff43080c5573fc29f87fcc/Rifle/CrystalRifle_Mag.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Rifle/CrystalRifle_Mag.mesh"
     },
     {
       "name": "Rifle bolt",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b8f0901c7c92d28148ff43080c5573fc29f87fcc/Rifle/CrystalRifle_Bolt.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Rifle/CrystalRifle_Bolt.mesh"
     },
     {
       "name": "Hide old rifle parts",

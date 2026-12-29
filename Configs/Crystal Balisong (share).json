@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/CrystalBalisong_Blade.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Balisong/CrystalBalisong_Blade.mesh"
     },
     {
       "name": "Crystal front handle",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/CrystalBalisong_Front.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Balisong/CrystalBalisong_Front.mesh"
     },
     {
       "name": "Crystal back handle",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/CrystalBalisong_Back.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Balisong/CrystalBalisong_Back.mesh"
     },
     {
       "name": "Hide black handles",

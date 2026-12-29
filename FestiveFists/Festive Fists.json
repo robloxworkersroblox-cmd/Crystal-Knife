@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@230e3639a5898b4641f57013b8c04ec9884e0a3b/FestiveFists/FestiveFist_Right.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/FestiveFists/FestiveFist_Right.mesh"
     },
     {
       "name": "Left fist",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@230e3639a5898b4641f57013b8c04ec9884e0a3b/FestiveFists/FestiveFist_Left.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/FestiveFists/FestiveFist_Left.mesh"
     },
     {
       "name": "Icon menu",

@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a166bf2c5d88c6afb4c5b3483ace51ecda51a9c4/Karambit/CrystalKarambit.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/Karambit/CrystalKarambit.mesh"
     },
     {
       "name": "Hide black handle",

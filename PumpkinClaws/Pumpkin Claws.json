@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@974128bf000ac8ecaae1f6ca8889fbaaba273dd1/PumpkinClaws/PumpkinClaws.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/PumpkinClaws/PumpkinClaws.mesh"
     },
     {
       "name": "Arm band",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@974128bf000ac8ecaae1f6ca8889fbaaba273dd1/PumpkinClaws/PumpkinBand.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/PumpkinClaws/PumpkinBand.mesh"
     },
     {
       "name": "Hide green lights",

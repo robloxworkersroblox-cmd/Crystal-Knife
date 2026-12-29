@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3475a44169135f46cc386793fd1792e4c3873d4d/RPG/CrystalRPG_Body.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/RPG/CrystalRPG_Body.mesh"
     },
     {
       "name": "RPG rocket",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3475a44169135f46cc386793fd1792e4c3873d4d/RPG/CrystalRPG_Rocket.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cf1a38052b9957f89a97d5550aef05b7c9789306/RPG/CrystalRPG_Rocket.mesh"
     },
     {
       "name": "Hide wood, rings and fuse",
