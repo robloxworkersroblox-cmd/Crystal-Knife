@@ -1,0 +1,56 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Pumpkin claws",
+      "replace_ids": [
+        86195134801688
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@974128bf000ac8ecaae1f6ca8889fbaaba273dd1/PumpkinClaws/PumpkinClaws.obj"
+    },
+    {
+      "name": "Arm band",
+      "replace_ids": [
+        80541967794208
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@974128bf000ac8ecaae1f6ca8889fbaaba273dd1/PumpkinClaws/PumpkinBand.obj"
+    },
+    {
+      "name": "Hide green lights",
+      "replace_ids": [
+        112249900602211
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Hide red lights",
+      "replace_ids": [
+        77062821114462
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        98061476050478
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 110587168549532
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        102757458529795
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 90996407819750
+    }
+  ]
+}
