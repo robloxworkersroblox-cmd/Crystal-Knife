@@ -1,0 +1,97 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Rifle body",
+      "replace_ids": [
+        12613283569
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b8f0901c7c92d28148ff43080c5573fc29f87fcc/Rifle/CrystalRifle_Body.obj"
+    },
+    {
+      "name": "Rifle magazine",
+      "replace_ids": [
+        12613284529
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b8f0901c7c92d28148ff43080c5573fc29f87fcc/Rifle/CrystalRifle_Mag.obj"
+    },
+    {
+      "name": "Rifle bolt",
+      "replace_ids": [
+        12613283355
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b8f0901c7c92d28148ff43080c5573fc29f87fcc/Rifle/CrystalRifle_Bolt.obj"
+    },
+    {
+      "name": "Hide old rifle parts",
+      "replace_ids": [
+        12613284249,
+        12613284036,
+        14652718299,
+        12613284768
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197584241
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b8f0901c7c92d28148ff43080c5573fc29f87fcc/Rifle/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160682738,
+        101393097640802
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b8f0901c7c92d28148ff43080c5573fc29f87fcc/Rifle/IconHotbar.png"
+    },
+    {
+      "name": "Sound shoot",
+      "replace_ids": [
+        13087362838
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b8f0901c7c92d28148ff43080c5573fc29f87fcc/Rifle/shoot.mp3"
+    },
+    {
+      "name": "Sound reload 1",
+      "replace_ids": [
+        13236549929
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108380234827963
+    },
+    {
+      "name": "Sound reload 2",
+      "replace_ids": [
+        13236549962
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 72570123237418
+    },
+    {
+      "name": "Sound reload 3",
+      "replace_ids": [
+        13455395017
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118748685078128
+    }
+  ]
+}
