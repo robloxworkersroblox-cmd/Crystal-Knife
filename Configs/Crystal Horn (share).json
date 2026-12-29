@@ -1,0 +1,58 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Horn body",
+      "replace_ids": [
+        70494501482896
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3475a44169135f46cc386793fd1792e4c3873d4d/Horn/CrystalHorn.obj"
+    },
+    {
+      "name": "Hide horn rings",
+      "replace_ids": [
+        70528849669897
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Horn icon menu",
+      "replace_ids": [
+        97997387092919
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3475a44169135f46cc386793fd1792e4c3873d4d/Horn/IconMenu.png"
+    },
+    {
+      "name": "Horn icon hotbar",
+      "replace_ids": [
+        104600246515190,
+        98364412304002
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3475a44169135f46cc386793fd1792e4c3873d4d/Horn/IconHotbar.png"
+    },
+    {
+      "name": "Horn sound: crystal hit",
+      "replace_ids": [
+        73325703605178
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118748685078128
+    },
+    {
+      "name": "Horn sound: crystal ring",
+      "replace_ids": [
+        94406584083681
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 134472359434980
+    }
+  ]
+}

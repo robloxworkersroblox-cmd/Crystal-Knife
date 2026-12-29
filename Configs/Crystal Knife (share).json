@@ -1,0 +1,169 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Equip",
+      "replace_ids": [
+        12613363718
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 105669116331483
+    },
+    {
+      "name": "Idle",
+      "replace_ids": [
+        12613190591
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 101401694870760
+    },
+    {
+      "name": "Sprint",
+      "replace_ids": [
+        12886796453
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 81025298558665
+    },
+    {
+      "name": "Inspect",
+      "replace_ids": [
+        12613329711,
+        12613320859
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 112840033437979
+    },
+    {
+      "name": "Attack1",
+      "replace_ids": [
+        12613340305
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3475a44169135f46cc386793fd1792e4c3873d4d/Attack1.rbxm"
+    },
+    {
+      "name": "Attack2",
+      "replace_ids": [
+        12613350645
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3475a44169135f46cc386793fd1792e4c3873d4d/Attack2.rbxm"
+    },
+    {
+      "name": "HeavyAttack1",
+      "replace_ids": [
+        12613354440
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3475a44169135f46cc386793fd1792e4c3873d4d/HeavyAttack1.rbxm"
+    },
+    {
+      "name": "HeavyAttackHit",
+      "replace_ids": [
+        123415605337684
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 139698735737001
+    },
+    {
+      "name": "Hide guard and grip",
+      "replace_ids": [
+        12482022259,
+        12482022430
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Crystal knife",
+      "replace_ids": [
+        12482022363
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3475a44169135f46cc386793fd1792e4c3873d4d/CrystalKnife.obj"
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583583
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3475a44169135f46cc386793fd1792e4c3873d4d/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800983,
+        86335100734691
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3475a44169135f46cc386793fd1792e4c3873d4d/IconHotbar.png"
+    },
+    {
+      "name": "Attack sounds",
+      "replace_ids": [
+        13455968853,
+        13455968789
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118748685078128
+    },
+    {
+      "name": "Heavy sound",
+      "replace_ids": [
+        13160400909
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108380234827963
+    },
+    {
+      "name": "Equip sound",
+      "replace_ids": [
+        14427935597
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 134472359434980
+    },
+    {
+      "name": "Inspect sound",
+      "replace_ids": [
+        13158735106
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108380234827963
+    },
+    {
+      "name": "Rare inspect sounds",
+      "replace_ids": [
+        13169152449,
+        13160400937
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118748685078128
+    },
+    {
+      "name": "Remove metal draw sound",
+      "replace_ids": [
+        13160326139
+      ],
+      "mode": "id",
+      "enabled": true
+    }
+  ]
+}
