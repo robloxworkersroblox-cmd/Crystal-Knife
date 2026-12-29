@@ -1,0 +1,31 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Keylaws",
+      "replace_ids": [
+        18600048536
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f75adc2ca946576760b20935cb5c2b3dd04b71ca/Keylaws/Keylaws.mesh"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        106879679389340
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f75adc2ca946576760b20935cb5c2b3dd04b71ca/Keylaws/IconHotbar.png"
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        116610825846650
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f75adc2ca946576760b20935cb5c2b3dd04b71ca/Keylaws/IconMenu.png"
+    }
+  ]
+}
