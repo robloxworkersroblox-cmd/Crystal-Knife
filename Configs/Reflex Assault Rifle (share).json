@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@29d836a253b68a1b6924b73879e4368989a33a45/ReflexRifle/ReflexRifle_Body.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3b72cc47ae1a4bc8fe8412021132c6aedb65529b/ReflexRifle/ReflexRifle_Body.obj"
     },
     {
       "name": "Rifle magazine",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@29d836a253b68a1b6924b73879e4368989a33a45/ReflexRifle/ReflexRifle_Mag.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3b72cc47ae1a4bc8fe8412021132c6aedb65529b/ReflexRifle/ReflexRifle_Mag.obj"
     },
     {
       "name": "Rifle bolt",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@29d836a253b68a1b6924b73879e4368989a33a45/ReflexRifle/ReflexRifle_Bolt.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3b72cc47ae1a4bc8fe8412021132c6aedb65529b/ReflexRifle/ReflexRifle_Bolt.obj"
     },
     {
       "name": "Hide old rifle parts",
@@ -45,7 +45,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@29d836a253b68a1b6924b73879e4368989a33a45/ReflexRifle/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3b72cc47ae1a4bc8fe8412021132c6aedb65529b/ReflexRifle/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -54,7 +54,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@29d836a253b68a1b6924b73879e4368989a33a45/ReflexRifle/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3b72cc47ae1a4bc8fe8412021132c6aedb65529b/ReflexRifle/IconHotbar.png"
     },
     {
       "name": "Icon kill list",
@@ -63,7 +63,34 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@29d836a253b68a1b6924b73879e4368989a33a45/ReflexRifle/IconKill.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3b72cc47ae1a4bc8fe8412021132c6aedb65529b/ReflexRifle/IconKill.png"
+    },
+    {
+      "name": "Sound shoot",
+      "replace_ids": [
+        13087362838
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3b72cc47ae1a4bc8fe8412021132c6aedb65529b/ReflexRifle/shoot.mp3"
+    },
+    {
+      "name": "Sound reload 1",
+      "replace_ids": [
+        13236549929
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17672502879
+    },
+    {
+      "name": "Sound reload 2",
+      "replace_ids": [
+        13236549962
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 122971606160018
     }
   ]
 }
