@@ -1,0 +1,145 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Crystal Grenade",
+      "replace_ids": [
+        101789865262582
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6e880695365c83039389646fa304066b254a8e3a/Grenade/CrystalGrenade.obj"
+    },
+    {
+      "name": "Hide old grenade parts",
+      "replace_ids": [
+        82199642795777,
+        14246425725,
+        102919828461258,
+        124620000165506,
+        103443089323686
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        14526777692
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6e880695365c83039389646fa304066b254a8e3a/Grenade/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801411,
+        132057045886696
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6e880695365c83039389646fa304066b254a8e3a/Grenade/IconHotbar.png"
+    },
+    {
+      "name": "Anim Equip",
+      "replace_ids": [
+        14509948480
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 99784649946058
+    },
+    {
+      "name": "Anim Idle",
+      "replace_ids": [
+        14509967864
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 138613177890181
+    },
+    {
+      "name": "Anim Sprint",
+      "replace_ids": [
+        14580328848
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 119518299690405
+    },
+    {
+      "name": "Anim Inspect",
+      "replace_ids": [
+        14509964565
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118832975932987
+    },
+    {
+      "name": "Anim Pin pull",
+      "replace_ids": [
+        14510062019,
+        14580344400
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 123368854506447
+    },
+    {
+      "name": "Anim Throw hold",
+      "replace_ids": [
+        14510038568,
+        14580363373
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 95887720657783
+    },
+    {
+      "name": "Anim Throw",
+      "replace_ids": [
+        14510046795
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 98498351754343
+    },
+    {
+      "name": "Anim Lob",
+      "replace_ids": [
+        14580368724
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 116760723605331
+    },
+    {
+      "name": "Sound pin pull",
+      "replace_ids": [
+        14522129645
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108380234827963
+    },
+    {
+      "name": "Sound throw",
+      "replace_ids": [
+        14522189766
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118748685078128
+    },
+    {
+      "name": "Sound explosion",
+      "replace_ids": [
+        13455969017
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6e880695365c83039389646fa304066b254a8e3a/Grenade/explosion.mp3"
+    }
+  ]
+}
