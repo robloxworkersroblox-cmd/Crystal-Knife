@@ -1,0 +1,41 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Right fist",
+      "replace_ids": [
+        12307583853
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@230e3639a5898b4641f57013b8c04ec9884e0a3b/FestiveFists/FestiveFist_Right.obj"
+    },
+    {
+      "name": "Left fist",
+      "replace_ids": [
+        12307734932
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@230e3639a5898b4641f57013b8c04ec9884e0a3b/FestiveFists/FestiveFist_Left.obj"
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        16560051320
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 98061476050478
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801745,
+        99106504223200
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 102757458529795
+    }
+  ]
+}
