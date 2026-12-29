@@ -1,0 +1,115 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Crystal blade",
+      "replace_ids": [
+        140155758827026
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/CrystalBalisong_Blade.obj"
+    },
+    {
+      "name": "Crystal front handle",
+      "replace_ids": [
+        130579139742278
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/CrystalBalisong_Front.obj"
+    },
+    {
+      "name": "Crystal back handle",
+      "replace_ids": [
+        110637899133357
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/CrystalBalisong_Back.obj"
+    },
+    {
+      "name": "Hide black handles",
+      "replace_ids": [
+        137503295325812,
+        133473402749742,
+        76340236292454,
+        98527203675942,
+        104718566005542
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        114825371645118
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        93303458333011
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/IconHotbar.png"
+    },
+    {
+      "name": "Sound flip1",
+      "replace_ids": [
+        108891371725091
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/SoundFlip1.mp3"
+    },
+    {
+      "name": "Sound flip2",
+      "replace_ids": [
+        76064160033456
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/SoundFlip2.mp3"
+    },
+    {
+      "name": "Sound swing",
+      "replace_ids": [
+        101733853413710
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/SoundSwing.mp3"
+    },
+    {
+      "name": "Sound draw",
+      "replace_ids": [
+        106430462780583
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/SoundDraw.mp3"
+    },
+    {
+      "name": "Sound heavy",
+      "replace_ids": [
+        113941779770778
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/SoundHeavy.mp3"
+    },
+    {
+      "name": "Sound inspect",
+      "replace_ids": [
+        115912967875581
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a8d99a2092fd5c6f0a7f044d4ee4bdb1e5e1104a/Balisong/SoundInspect.mp3"
+    }
+  ]
+}
