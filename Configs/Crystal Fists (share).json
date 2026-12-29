@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@93fba7a49c764b01541b37ce03d20fd16f55b27d/Fists/CrystalFist_Right.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@319c7cc93c536b920b9f96dc5af16c7f94f91a89/Fists/CrystalFist_Right.obj"
     },
     {
       "name": "Left fist",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@93fba7a49c764b01541b37ce03d20fd16f55b27d/Fists/CrystalFist_Left.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@319c7cc93c536b920b9f96dc5af16c7f94f91a89/Fists/CrystalFist_Left.obj"
     },
     {
       "name": "Icon menu",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@93fba7a49c764b01541b37ce03d20fd16f55b27d/Fists/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@319c7cc93c536b920b9f96dc5af16c7f94f91a89/Fists/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -35,16 +35,25 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@93fba7a49c764b01541b37ce03d20fd16f55b27d/Fists/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@319c7cc93c536b920b9f96dc5af16c7f94f91a89/Fists/IconHotbar.png"
     },
     {
-      "name": "Anim Inspect",
+      "name": "Anim stab right",
       "replace_ids": [
-        12557511090
+        12557515008
       ],
-      "mode": "id",
+      "mode": "cdn",
       "enabled": true,
-      "with_id": 106138480662148
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@319c7cc93c536b920b9f96dc5af16c7f94f91a89/Fists/StabRight.rbxm"
+    },
+    {
+      "name": "Anim stab left",
+      "replace_ids": [
+        12557516966
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@319c7cc93c536b920b9f96dc5af16c7f94f91a89/Fists/StabLeft.rbxm"
     },
     {
       "name": "Sound punch",
