@@ -1,0 +1,61 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Rifle body",
+      "replace_ids": [
+        12613283569
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6b6e06aa877d1276e7beb45e5f43d3e05107d76e/ReflexRifle/ReflexRifle_Body.obj"
+    },
+    {
+      "name": "Rifle magazine",
+      "replace_ids": [
+        12613284529
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6b6e06aa877d1276e7beb45e5f43d3e05107d76e/ReflexRifle/ReflexRifle_Mag.obj"
+    },
+    {
+      "name": "Rifle bolt",
+      "replace_ids": [
+        12613283355
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6b6e06aa877d1276e7beb45e5f43d3e05107d76e/ReflexRifle/ReflexRifle_Bolt.obj"
+    },
+    {
+      "name": "Hide old rifle parts",
+      "replace_ids": [
+        12613284249,
+        12613284036,
+        14652718299,
+        12613284768
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197584241
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6b6e06aa877d1276e7beb45e5f43d3e05107d76e/ReflexRifle/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160682738,
+        101393097640802
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6b6e06aa877d1276e7beb45e5f43d3e05107d76e/ReflexRifle/IconHotbar.png"
+    }
+  ]
+}
