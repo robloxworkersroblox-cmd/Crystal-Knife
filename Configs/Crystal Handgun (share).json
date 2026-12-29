@@ -1,0 +1,80 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Crystal handgun",
+      "replace_ids": [
+        12613248534
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2bbffae4e18d406094e524355dc33dce444c46ce/Handgun/CrystalHandgun.obj"
+    },
+    {
+      "name": "Crystal slide",
+      "replace_ids": [
+        12613248825
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2bbffae4e18d406094e524355dc33dce444c46ce/Handgun/CrystalHandgun_Slide.obj"
+    },
+    {
+      "name": "Crystal magazine",
+      "replace_ids": [
+        12613247957
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2bbffae4e18d406094e524355dc33dce444c46ce/Handgun/CrystalHandgun_Magazine.obj"
+    },
+    {
+      "name": "Hide old handgun parts",
+      "replace_ids": [
+        12613247736,
+        12613247490,
+        12613247082,
+        12613246882,
+        13189734130,
+        12613248221
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583693
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2bbffae4e18d406094e524355dc33dce444c46ce/Handgun/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801282
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2bbffae4e18d406094e524355dc33dce444c46ce/Handgun/IconHotbar.png"
+    },
+    {
+      "name": "Sound shoot",
+      "replace_ids": [
+        123968428540207
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2bbffae4e18d406094e524355dc33dce444c46ce/Handgun/SoundShoot.mp3"
+    },
+    {
+      "name": "Sound equip",
+      "replace_ids": [
+        13160400990
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2bbffae4e18d406094e524355dc33dce444c46ce/Handgun/SoundEquip.mp3"
+    }
+  ]
+}
