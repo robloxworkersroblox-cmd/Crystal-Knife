@@ -1,0 +1,76 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Claw box",
+      "replace_ids": [
+        122431633193114
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@253874aa1c79c1bed27547315d645176cfc8ca1f/ArcadeClaw/ArcadeClaw_Box.mesh"
+    },
+    {
+      "name": "Red button",
+      "replace_ids": [
+        80004311030048
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@253874aa1c79c1bed27547315d645176cfc8ca1f/ArcadeClaw/ArcadeClaw_Button.mesh"
+    },
+    {
+      "name": "Claw",
+      "replace_ids": [
+        107877076920114
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@253874aa1c79c1bed27547315d645176cfc8ca1f/ArcadeClaw/ArcadeClaw_Claw.mesh"
+    },
+    {
+      "name": "Claw tips",
+      "replace_ids": [
+        124627675227258
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@253874aa1c79c1bed27547315d645176cfc8ca1f/ArcadeClaw/ArcadeClaw_Tips.mesh"
+    },
+    {
+      "name": "Hide old grappler parts",
+      "replace_ids": [
+        95092356707481,
+        86115449232937
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        103255844976245
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 81529455948004
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        87568033383502
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 103015494369795
+    },
+    {
+      "name": "Icon kill list",
+      "replace_ids": [
+        133662495148200
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@253874aa1c79c1bed27547315d645176cfc8ca1f/ArcadeClaw/IconKill.png"
+    }
+  ]
+}
