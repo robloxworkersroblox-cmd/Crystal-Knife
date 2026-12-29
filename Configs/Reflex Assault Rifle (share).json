@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6b6e06aa877d1276e7beb45e5f43d3e05107d76e/ReflexRifle/ReflexRifle_Body.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@29d836a253b68a1b6924b73879e4368989a33a45/ReflexRifle/ReflexRifle_Body.obj"
     },
     {
       "name": "Rifle magazine",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6b6e06aa877d1276e7beb45e5f43d3e05107d76e/ReflexRifle/ReflexRifle_Mag.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@29d836a253b68a1b6924b73879e4368989a33a45/ReflexRifle/ReflexRifle_Mag.obj"
     },
     {
       "name": "Rifle bolt",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6b6e06aa877d1276e7beb45e5f43d3e05107d76e/ReflexRifle/ReflexRifle_Bolt.obj"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@29d836a253b68a1b6924b73879e4368989a33a45/ReflexRifle/ReflexRifle_Bolt.obj"
     },
     {
       "name": "Hide old rifle parts",
@@ -45,17 +45,25 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6b6e06aa877d1276e7beb45e5f43d3e05107d76e/ReflexRifle/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@29d836a253b68a1b6924b73879e4368989a33a45/ReflexRifle/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
       "replace_ids": [
-        17160682738,
+        17160682738
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@29d836a253b68a1b6924b73879e4368989a33a45/ReflexRifle/IconHotbar.png"
+    },
+    {
+      "name": "Icon kill list",
+      "replace_ids": [
         101393097640802
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6b6e06aa877d1276e7beb45e5f43d3e05107d76e/ReflexRifle/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@29d836a253b68a1b6924b73879e4368989a33a45/ReflexRifle/IconKill.png"
     }
   ]
 }
