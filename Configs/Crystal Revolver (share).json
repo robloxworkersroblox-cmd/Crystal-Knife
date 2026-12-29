@@ -1,0 +1,169 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Crystal revolver",
+      "replace_ids": [
+        14242054178
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/CrystalRevolver.obj"
+    },
+    {
+      "name": "Crystal cylinder",
+      "replace_ids": [
+        14242054035
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/CrystalRevolver_Cylinder.obj"
+    },
+    {
+      "name": "Hide black handle, bolts and hammer",
+      "replace_ids": [
+        14002831630,
+        14002774305,
+        14002774206
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        14020829500
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800299
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/IconHotbar.png"
+    },
+    {
+      "name": "Keyvolver equip",
+      "replace_ids": [
+        14240512707
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/animations/Equip.rbxm"
+    },
+    {
+      "name": "Keyvolver idle",
+      "replace_ids": [
+        14240522872
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/animations/Idle.rbxm"
+    },
+    {
+      "name": "Keyvolver sprint",
+      "replace_ids": [
+        14240535039
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/animations/Sprint.rbxm"
+    },
+    {
+      "name": "Keyvolver inspect",
+      "replace_ids": [
+        14240489357
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/animations/Inspect.rbxm"
+    },
+    {
+      "name": "Keyvolver shoot",
+      "replace_ids": [
+        14240539145
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/animations/Shoot1.rbxm"
+    },
+    {
+      "name": "Keyvolver reload",
+      "replace_ids": [
+        14240528877
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/animations/Reload.rbxm"
+    },
+    {
+      "name": "Keyvolver reload empty",
+      "replace_ids": [
+        16044334617
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/animations/ReloadEmpty.rbxm"
+    },
+    {
+      "name": "Keyvolver quick shot",
+      "replace_ids": [
+        17279511949
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/animations/QuickShot.rbxm"
+    },
+    {
+      "name": "Sound shoot 1",
+      "replace_ids": [
+        14417089046,
+        14417088974
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/SoundShoot1.mp3"
+    },
+    {
+      "name": "Sound shoot 2",
+      "replace_ids": [
+        14417089152,
+        14417089307
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/SoundShoot2.mp3"
+    },
+    {
+      "name": "Sound reload open",
+      "replace_ids": [
+        14240943641
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/SoundOpen.mp3"
+    },
+    {
+      "name": "Sound reload turn",
+      "replace_ids": [
+        14240944327
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/SoundTurn.mp3"
+    },
+    {
+      "name": "Sound reload close",
+      "replace_ids": [
+        14240944488
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5efd279cb77c55cc174c2acbf8ca53b1bc44cee3/Revolver/SoundClose.mp3"
+    }
+  ]
+}
