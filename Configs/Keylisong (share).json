@@ -1,0 +1,88 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Keylisong blade",
+      "replace_ids": [
+        140155758827026
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1d9a973323ccad87614addd356e8d2c0faffca41/Keylisong/KeyBlade.mesh"
+    },
+    {
+      "name": "Keylisong front handle",
+      "replace_ids": [
+        130579139742278
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1d9a973323ccad87614addd356e8d2c0faffca41/Keylisong/KeyFront.mesh"
+    },
+    {
+      "name": "Keylisong back handle",
+      "replace_ids": [
+        110637899133357
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1d9a973323ccad87614addd356e8d2c0faffca41/Keylisong/KeyBack.mesh"
+    },
+    {
+      "name": "Hide old handles",
+      "replace_ids": [
+        137503295325812,
+        133473402749742,
+        76340236292454,
+        98527203675942,
+        104718566005542
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        114825371645118
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118944160521617
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        93303458333011
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 100084654831857
+    },
+    {
+      "name": "Sound: draw",
+      "replace_ids": [
+        106430462780583
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 100664516053133
+    },
+    {
+      "name": "Sound: swing",
+      "replace_ids": [
+        101733853413710
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 96253147006478
+    },
+    {
+      "name": "Sound: heavy",
+      "replace_ids": [
+        113941779770778
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 110122962237431
+    }
+  ]
+}
