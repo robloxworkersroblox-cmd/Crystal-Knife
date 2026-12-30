@@ -1,0 +1,131 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Body",
+      "replace_ids": [
+        17249768747
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorBody.mesh"
+    },
+    {
+      "name": "Lights",
+      "replace_ids": [
+        17249769058
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorLight.mesh"
+    },
+    {
+      "name": "Hide old Exogun parts",
+      "replace_ids": [
+        17249768836,
+        17249769159,
+        17249768962
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Equip",
+      "replace_ids": [
+        17265973154
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorEquip.rbxm"
+    },
+    {
+      "name": "Idle",
+      "replace_ids": [
+        17265982767
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorIdle.rbxm"
+    },
+    {
+      "name": "Sprint",
+      "replace_ids": [
+        17265991784
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorSprint.rbxm"
+    },
+    {
+      "name": "Inspect",
+      "replace_ids": [
+        17265985966
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorInspect.rbxm"
+    },
+    {
+      "name": "Shoot",
+      "replace_ids": [
+        17266006385
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorShoot.rbxm"
+    },
+    {
+      "name": "Reload",
+      "replace_ids": [
+        17266003293
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorReload.rbxm"
+    },
+    {
+      "name": "Shoot sound",
+      "replace_ids": [
+        17266070755
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorShoot.mp3"
+    },
+    {
+      "name": "Reload sound",
+      "replace_ids": [
+        17266070911
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorReload.mp3"
+    },
+    {
+      "name": "Equip sound",
+      "replace_ids": [
+        17266071099
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorEquip.mp3"
+    },
+    {
+      "name": "Hotbar icon",
+      "replace_ids": [
+        17344796376
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/IconHotbar.png"
+    },
+    {
+      "name": "Menu icon",
+      "replace_ids": [
+        17344797370
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/IconMenu.png"
+    }
+  ]
+}
