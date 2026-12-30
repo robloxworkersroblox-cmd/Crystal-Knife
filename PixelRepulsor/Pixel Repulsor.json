@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorBody.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4336ffadc90f7800923f38ae099d2d9665d61962/PixelRepulsor/PixelRepulsorBody.mesh"
     },
     {
       "name": "Lights",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorLight.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4336ffadc90f7800923f38ae099d2d9665d61962/PixelRepulsor/PixelRepulsorLight.mesh"
     },
     {
       "name": "Hide old Exogun parts",
@@ -35,7 +35,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorEquip.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4336ffadc90f7800923f38ae099d2d9665d61962/PixelRepulsor/PixelRepulsorEquip.rbxm"
     },
     {
       "name": "Idle",
@@ -44,7 +44,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorIdle.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4336ffadc90f7800923f38ae099d2d9665d61962/PixelRepulsor/PixelRepulsorIdle.rbxm"
     },
     {
       "name": "Sprint",
@@ -53,7 +53,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorSprint.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4336ffadc90f7800923f38ae099d2d9665d61962/PixelRepulsor/PixelRepulsorSprint.rbxm"
     },
     {
       "name": "Inspect",
@@ -62,7 +62,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorInspect.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4336ffadc90f7800923f38ae099d2d9665d61962/PixelRepulsor/PixelRepulsorInspect.rbxm"
     },
     {
       "name": "Shoot",
@@ -71,7 +71,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorShoot.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4336ffadc90f7800923f38ae099d2d9665d61962/PixelRepulsor/PixelRepulsorShoot.rbxm"
     },
     {
       "name": "Reload",
@@ -80,7 +80,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorReload.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4336ffadc90f7800923f38ae099d2d9665d61962/PixelRepulsor/PixelRepulsorReload.rbxm"
     },
     {
       "name": "Shoot sound",
@@ -89,7 +89,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorShoot.mp3"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4336ffadc90f7800923f38ae099d2d9665d61962/PixelRepulsor/PixelRepulsorShoot.mp3"
     },
     {
       "name": "Reload sound",
@@ -98,7 +98,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorReload.mp3"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4336ffadc90f7800923f38ae099d2d9665d61962/PixelRepulsor/PixelRepulsorReload.mp3"
     },
     {
       "name": "Equip sound",
@@ -107,7 +107,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/PixelRepulsorEquip.mp3"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4336ffadc90f7800923f38ae099d2d9665d61962/PixelRepulsor/PixelRepulsorEquip.mp3"
     },
     {
       "name": "Hotbar icon",
@@ -116,7 +116,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4336ffadc90f7800923f38ae099d2d9665d61962/PixelRepulsor/IconHotbar.png"
     },
     {
       "name": "Menu icon",
@@ -125,7 +125,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@88657649a1689b14dc2293acff432652d969873b/PixelRepulsor/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4336ffadc90f7800923f38ae099d2d9665d61962/PixelRepulsor/IconMenu.png"
     }
   ]
 }
