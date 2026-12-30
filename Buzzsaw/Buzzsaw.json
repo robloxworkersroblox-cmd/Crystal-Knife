@@ -1,0 +1,150 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Body and disc",
+      "replace_ids": [
+        13532093356
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3ab269636e113fc869530f6f712665f5a9460b81/Buzzsaw/Buzzsaw_Body.mesh"
+    },
+    {
+      "name": "Grips",
+      "replace_ids": [
+        13532093568
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3ab269636e113fc869530f6f712665f5a9460b81/Buzzsaw/Buzzsaw_Grips.mesh"
+    },
+    {
+      "name": "Metal arms",
+      "replace_ids": [
+        13532094406
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3ab269636e113fc869530f6f712665f5a9460b81/Buzzsaw/Buzzsaw_Arms.mesh"
+    },
+    {
+      "name": "Hide old blade and teeth",
+      "replace_ids": [
+        13532093742,
+        13642660758,
+        18199162011
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Cord",
+      "replace_ids": [
+        13532094210
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 94766196247907
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801873,
+        81316332892810
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 74057448201836
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13717445410
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 128354991167944
+    },
+    {
+      "name": "Equip",
+      "replace_ids": [
+        13592814661
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 104765805760754
+    },
+    {
+      "name": "Idle",
+      "replace_ids": [
+        13592826733
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 84690854234268
+    },
+    {
+      "name": "Sprint",
+      "replace_ids": [
+        13592830532
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 110960686996071
+    },
+    {
+      "name": "Inspect",
+      "replace_ids": [
+        13592833402
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 125038435858226
+    },
+    {
+      "name": "Attack1",
+      "replace_ids": [
+        13592837146
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 115238100942031
+    },
+    {
+      "name": "Attack2",
+      "replace_ids": [
+        13592839019
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 106271546194776
+    },
+    {
+      "name": "Hold start",
+      "replace_ids": [
+        13592848848
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 72813856622105
+    },
+    {
+      "name": "Hold loop",
+      "replace_ids": [
+        13592852203
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 71978100155149
+    },
+    {
+      "name": "Hold finish",
+      "replace_ids": [
+        13592854657
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 84141669226809
+    }
+  ]
+}
