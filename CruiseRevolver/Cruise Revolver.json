@@ -1,0 +1,136 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Cruise Revolver",
+      "replace_ids": [
+        17716794291
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/CruiseRevolver.mesh"
+    },
+    {
+      "name": "Cruise Revolver wheels",
+      "replace_ids": [
+        17716794096
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/CruiseRevolver_Wheel.mesh"
+    },
+    {
+      "name": "Hide old Desert Eagle parts",
+      "replace_ids": [
+        17716793979,
+        17716793550,
+        17716793829,
+        17716794182,
+        17716793894,
+        17716793710
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        17821265603
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118294610207863
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17821234372
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 72223124823807
+    },
+    {
+      "name": "Anim Equip",
+      "replace_ids": [
+        13154853798
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/Equip.rbxm"
+    },
+    {
+      "name": "Anim Idle",
+      "replace_ids": [
+        13154895356
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/Idle.rbxm"
+    },
+    {
+      "name": "Anim Sprint",
+      "replace_ids": [
+        13154919676
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/Sprint.rbxm"
+    },
+    {
+      "name": "Anim Inspect",
+      "replace_ids": [
+        13154906500
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/Inspect.rbxm"
+    },
+    {
+      "name": "Anim Shoot",
+      "replace_ids": [
+        13154881027,
+        13154885740
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/Shoot.rbxm"
+    },
+    {
+      "name": "Anim Reload",
+      "replace_ids": [
+        13154930776
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/Reload.rbxm"
+    },
+    {
+      "name": "Anim Reload empty",
+      "replace_ids": [
+        13154926508
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/ReloadEmpty.rbxm"
+    },
+    {
+      "name": "Sound shoot",
+      "replace_ids": [
+        17803630344
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 94299557217235
+    },
+    {
+      "name": "Sound equip and reload",
+      "replace_ids": [
+        13160400990,
+        13158330666
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 134815282110155
+    }
+  ]
+}
