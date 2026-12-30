@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/KeyBow.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/GripBow.mesh"
     },
     {
       "name": "Key Bow Arrow",
@@ -16,14 +16,22 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/KeyArrow.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/GripArrow.mesh"
+    },
+    {
+      "name": "Key Bow Folding ends",
+      "replace_ids": [
+        13529971872
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/GripCopies.mesh"
     },
     {
       "name": "Key Bow Hide old bow parts",
       "replace_ids": [
         13529971624,
         13529971708,
-        13529971872,
         13529971391
       ],
       "mode": "id",
@@ -63,7 +71,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/Equip.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/GripEquip.rbxm"
     },
     {
       "name": "Key Bow Anim Idle",
@@ -72,7 +80,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/Idle.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/GripIdle.rbxm"
     },
     {
       "name": "Key Bow Anim Sprint",
@@ -81,7 +89,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/Sprint.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/GripSprint.rbxm"
     },
     {
       "name": "Key Bow Anim Inspect",
@@ -90,7 +98,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/Inspect.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/GripInspect.rbxm"
     },
     {
       "name": "Key Bow Anim Shoot1",
@@ -99,7 +107,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/Shoot1.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/GripShoot1.rbxm"
     },
     {
       "name": "Key Bow Anim Reload",
@@ -108,7 +116,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/Reload.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/GripReload.rbxm"
     },
     {
       "name": "Key Bow Anim Charge",
@@ -117,7 +125,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/Charge.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/GripCharge.rbxm"
     },
     {
       "name": "Key Bow Anim ChargeLoop",
@@ -126,7 +134,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/ChargeLoop.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/GripChargeLoop.rbxm"
     },
     {
       "name": "Key Bow Anim ChargeRelease",
@@ -135,7 +143,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/ChargeRelease.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63f93bde5ce709ac135448c8ed3439d50b69b30b/KeyBow/GripChargeRelease.rbxm"
     },
     {
       "name": "Key Bow Sound shoot 1",
@@ -180,7 +188,7 @@
       ],
       "mode": "id",
       "enabled": true,
-      "with_id": 71387264231358
+      "with_id": 100664516053133
     }
   ]
 }
