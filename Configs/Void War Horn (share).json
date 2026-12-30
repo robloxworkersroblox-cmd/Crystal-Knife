@@ -1,0 +1,103 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Void War Horn",
+      "replace_ids": [
+        70528849669897
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1ee8469a4b56d1fb28ae318887588d21f14c641b/VoidWarHorn/VoidWarHorn.mesh"
+    },
+    {
+      "name": "Hide old horn",
+      "replace_ids": [
+        70494501482896
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        97997387092919
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1ee8469a4b56d1fb28ae318887588d21f14c641b/VoidWarHorn/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        104600246515190,
+        98364412304002
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1ee8469a4b56d1fb28ae318887588d21f14c641b/VoidWarHorn/IconHotbar.png"
+    },
+    {
+      "name": "Anim Equip",
+      "replace_ids": [
+        81951883744250
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1ee8469a4b56d1fb28ae318887588d21f14c641b/VoidWarHorn/Equip.rbxm"
+    },
+    {
+      "name": "Anim Idle",
+      "replace_ids": [
+        78544849697314
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1ee8469a4b56d1fb28ae318887588d21f14c641b/VoidWarHorn/Idle.rbxm"
+    },
+    {
+      "name": "Anim Sprint",
+      "replace_ids": [
+        108185321380462
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1ee8469a4b56d1fb28ae318887588d21f14c641b/VoidWarHorn/Sprint.rbxm"
+    },
+    {
+      "name": "Anim Inspect",
+      "replace_ids": [
+        118241731290742
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1ee8469a4b56d1fb28ae318887588d21f14c641b/VoidWarHorn/Inspect.rbxm"
+    },
+    {
+      "name": "Anim Blow",
+      "replace_ids": [
+        120111163675397
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1ee8469a4b56d1fb28ae318887588d21f14c641b/VoidWarHorn/Use.rbxm"
+    },
+    {
+      "name": "Sound horn blow",
+      "replace_ids": [
+        73325703605178
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1ee8469a4b56d1fb28ae318887588d21f14c641b/VoidWarHorn/blow.mp3"
+    },
+    {
+      "name": "Sound warp",
+      "replace_ids": [
+        94406584083681
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1ee8469a4b56d1fb28ae318887588d21f14c641b/VoidWarHorn/warp.mp3"
+    }
+  ]
+}
