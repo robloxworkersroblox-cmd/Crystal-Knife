@@ -1,0 +1,60 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Void Trowel",
+      "replace_ids": [
+        16536466310
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c50676f68de9fa54830ea54e7feedbe699cf6dca/VoidTrowel/VoidTrowel.mesh"
+    },
+    {
+      "name": "Hide old handle",
+      "replace_ids": [
+        16536466231
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        16560547384
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c50676f68de9fa54830ea54e7feedbe699cf6dca/VoidTrowel/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160799172,
+        103642431355604
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c50676f68de9fa54830ea54e7feedbe699cf6dca/VoidTrowel/IconHotbar.png"
+    },
+    {
+      "name": "Attack sound",
+      "replace_ids": [
+        17131614494
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 94684661380385
+    },
+    {
+      "name": "Inspect sounds",
+      "replace_ids": [
+        13160326139,
+        13456860578,
+        14427935597
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 112097244349559
+    }
+  ]
+}
