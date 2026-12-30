@@ -1,0 +1,85 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Void Daggers",
+      "replace_ids": [
+        124614507878585
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1109beac7b15caa5972950914b220ca90623af12/VoidDaggers/VoidDagger.mesh"
+    },
+    {
+      "name": "Void Daggers Hide old handle",
+      "replace_ids": [
+        73385702554774
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Void Daggers Icon menu",
+      "replace_ids": [
+        138508026547275
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1109beac7b15caa5972950914b220ca90623af12/VoidDaggers/IconMenu.png"
+    },
+    {
+      "name": "Void Daggers Icon hotbar",
+      "replace_ids": [
+        91885384580845,
+        112790625455883
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1109beac7b15caa5972950914b220ca90623af12/VoidDaggers/IconHotbar.png"
+    },
+    {
+      "name": "Void Daggers Anim Throw 1",
+      "replace_ids": [
+        136507313237137
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 95472048087093
+    },
+    {
+      "name": "Void Daggers Anim Throw 2",
+      "replace_ids": [
+        91782309305074
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 77149665703840
+    },
+    {
+      "name": "Void Daggers Sound throw 1",
+      "replace_ids": [
+        101759165907297
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 94684661380385
+    },
+    {
+      "name": "Void Daggers Sound throw 2",
+      "replace_ids": [
+        76357741438822
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 135674776586849
+    },
+    {
+      "name": "Void Daggers Sound reload",
+      "replace_ids": [
+        99837158417289
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 112097244349559
+    }
+  ]
+}
