@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d946c476abb83251a0a336f9915a6e5566529a8d/VoidKarambit/VoidKarambit.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f671bf4e0c171fab328bd9354be49aae224c5d7f/VoidKarambit/VoidKarambit.mesh"
     },
     {
       "name": "Hide black handle",
@@ -24,7 +24,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d946c476abb83251a0a336f9915a6e5566529a8d/VoidKarambit/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f671bf4e0c171fab328bd9354be49aae224c5d7f/VoidKarambit/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -33,7 +33,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d946c476abb83251a0a336f9915a6e5566529a8d/VoidKarambit/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f671bf4e0c171fab328bd9354be49aae224c5d7f/VoidKarambit/IconHotbar.png"
     },
     {
       "name": "Attack sounds",
