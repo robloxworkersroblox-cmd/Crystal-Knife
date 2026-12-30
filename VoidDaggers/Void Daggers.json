@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1109beac7b15caa5972950914b220ca90623af12/VoidDaggers/VoidDagger.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@48b250b63d52becd19baa662828443c33b1e85b5/VoidDaggers/VoidDagger.mesh"
     },
     {
       "name": "Void Daggers Hide old handle",
@@ -24,7 +24,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1109beac7b15caa5972950914b220ca90623af12/VoidDaggers/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@48b250b63d52becd19baa662828443c33b1e85b5/VoidDaggers/IconMenu.png"
     },
     {
       "name": "Void Daggers Icon hotbar",
@@ -34,7 +34,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1109beac7b15caa5972950914b220ca90623af12/VoidDaggers/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@48b250b63d52becd19baa662828443c33b1e85b5/VoidDaggers/IconHotbar.png"
     },
     {
       "name": "Void Daggers Anim Throw 1",
