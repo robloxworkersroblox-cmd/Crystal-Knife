@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/CruiseRevolver.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dcfd2276147cd943f599b29c3657f2fef538d0a7/CruiseRevolver/CruiseRevolver.mesh"
     },
     {
       "name": "Cruise Revolver wheels",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/CruiseRevolver_Wheel.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dcfd2276147cd943f599b29c3657f2fef538d0a7/CruiseRevolver/CruiseRevolver_Wheel.mesh"
     },
     {
       "name": "Hide old Desert Eagle parts",
@@ -56,7 +56,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/Equip.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dcfd2276147cd943f599b29c3657f2fef538d0a7/CruiseRevolver/animations/Equip.rbxm"
     },
     {
       "name": "Anim Idle",
@@ -65,7 +65,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/Idle.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dcfd2276147cd943f599b29c3657f2fef538d0a7/CruiseRevolver/animations/Idle.rbxm"
     },
     {
       "name": "Anim Sprint",
@@ -74,7 +74,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/Sprint.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dcfd2276147cd943f599b29c3657f2fef538d0a7/CruiseRevolver/animations/Sprint.rbxm"
     },
     {
       "name": "Anim Inspect",
@@ -83,7 +83,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/Inspect.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dcfd2276147cd943f599b29c3657f2fef538d0a7/CruiseRevolver/animations/Inspect.rbxm"
     },
     {
       "name": "Anim Shoot",
@@ -93,7 +93,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/Shoot.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dcfd2276147cd943f599b29c3657f2fef538d0a7/CruiseRevolver/animations/Shoot.rbxm"
     },
     {
       "name": "Anim Reload",
@@ -102,7 +102,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/Reload.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dcfd2276147cd943f599b29c3657f2fef538d0a7/CruiseRevolver/animations/Reload.rbxm"
     },
     {
       "name": "Anim Reload empty",
@@ -111,7 +111,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e27f3acf622058e268ff09ded3e646791efe7274/CruiseRevolver/animations/ReloadEmpty.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dcfd2276147cd943f599b29c3657f2fef538d0a7/CruiseRevolver/animations/ReloadEmpty.rbxm"
     },
     {
       "name": "Sound shoot",
