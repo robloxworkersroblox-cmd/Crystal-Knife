@@ -1,0 +1,88 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Void Bow",
+      "replace_ids": [
+        13529971767
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ba2d1714f1223714300cc9c72b5d00f2922c58e4/VoidBow/VoidBow.mesh"
+    },
+    {
+      "name": "Void Bow Arrow",
+      "replace_ids": [
+        13529971513
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ba2d1714f1223714300cc9c72b5d00f2922c58e4/VoidBow/VoidArrow.mesh"
+    },
+    {
+      "name": "Void Bow Hide old bow parts",
+      "replace_ids": [
+        13529971624,
+        13529971708,
+        13529971872,
+        13529971391
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Void Bow Icon menu",
+      "replace_ids": [
+        13717212331
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ba2d1714f1223714300cc9c72b5d00f2922c58e4/VoidBow/IconMenu.png"
+    },
+    {
+      "name": "Void Bow Icon hotbar",
+      "replace_ids": [
+        17160802080,
+        108384017179119
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ba2d1714f1223714300cc9c72b5d00f2922c58e4/VoidBow/IconHotbar.png"
+    },
+    {
+      "name": "Void Bow Sound shoot 1",
+      "replace_ids": [
+        13677205647
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 94684661380385
+    },
+    {
+      "name": "Void Bow Sound shoot 2",
+      "replace_ids": [
+        13677205578
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 135674776586849
+    },
+    {
+      "name": "Void Bow Sound shoot 3",
+      "replace_ids": [
+        13677205703
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 138243794425918
+    },
+    {
+      "name": "Void Bow Sound equip and reload",
+      "replace_ids": [
+        13682183816
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 112097244349559
+    }
+  ]
+}
