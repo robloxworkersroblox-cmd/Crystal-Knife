@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@db0171ca9a15efe319f5b9ab2b1db5c107cad803/VoidBow/VoidBow.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24cb09a14c94cd9d2ec0360e41ce00e52db3d104/VoidBow/VoidBow.mesh"
     },
     {
       "name": "Void Bow Arrow",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@db0171ca9a15efe319f5b9ab2b1db5c107cad803/VoidBow/VoidArrow.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24cb09a14c94cd9d2ec0360e41ce00e52db3d104/VoidBow/VoidArrow.mesh"
     },
     {
       "name": "Void Bow Hide old bow parts",
@@ -36,7 +36,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@db0171ca9a15efe319f5b9ab2b1db5c107cad803/VoidBow/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24cb09a14c94cd9d2ec0360e41ce00e52db3d104/VoidBow/IconMenu.png"
     },
     {
       "name": "Void Bow Icon hotbar",
@@ -46,7 +46,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@db0171ca9a15efe319f5b9ab2b1db5c107cad803/VoidBow/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24cb09a14c94cd9d2ec0360e41ce00e52db3d104/VoidBow/IconHotbar.png"
     },
     {
       "name": "Void Bow Anim Equip",
@@ -55,7 +55,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@db0171ca9a15efe319f5b9ab2b1db5c107cad803/VoidBow/Equip.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24cb09a14c94cd9d2ec0360e41ce00e52db3d104/VoidBow/Equip.rbxm"
     },
     {
       "name": "Void Bow Anim Idle",
@@ -64,7 +64,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@db0171ca9a15efe319f5b9ab2b1db5c107cad803/VoidBow/Idle.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24cb09a14c94cd9d2ec0360e41ce00e52db3d104/VoidBow/Idle.rbxm"
     },
     {
       "name": "Void Bow Anim Sprint",
@@ -73,7 +73,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@db0171ca9a15efe319f5b9ab2b1db5c107cad803/VoidBow/Sprint.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24cb09a14c94cd9d2ec0360e41ce00e52db3d104/VoidBow/Sprint.rbxm"
     },
     {
       "name": "Void Bow Anim Inspect",
@@ -82,7 +82,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@db0171ca9a15efe319f5b9ab2b1db5c107cad803/VoidBow/Inspect.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24cb09a14c94cd9d2ec0360e41ce00e52db3d104/VoidBow/Inspect.rbxm"
     },
     {
       "name": "Void Bow Anim Shoot1",
@@ -91,7 +91,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@db0171ca9a15efe319f5b9ab2b1db5c107cad803/VoidBow/Shoot1.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24cb09a14c94cd9d2ec0360e41ce00e52db3d104/VoidBow/Shoot1.rbxm"
     },
     {
       "name": "Void Bow Anim Reload",
@@ -100,7 +100,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@db0171ca9a15efe319f5b9ab2b1db5c107cad803/VoidBow/Reload.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24cb09a14c94cd9d2ec0360e41ce00e52db3d104/VoidBow/Reload.rbxm"
     },
     {
       "name": "Void Bow Anim Charge",
@@ -109,7 +109,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@db0171ca9a15efe319f5b9ab2b1db5c107cad803/VoidBow/Charge.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24cb09a14c94cd9d2ec0360e41ce00e52db3d104/VoidBow/Charge.rbxm"
     },
     {
       "name": "Void Bow Anim ChargeLoop",
@@ -118,7 +118,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@db0171ca9a15efe319f5b9ab2b1db5c107cad803/VoidBow/ChargeLoop.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24cb09a14c94cd9d2ec0360e41ce00e52db3d104/VoidBow/ChargeLoop.rbxm"
     },
     {
       "name": "Void Bow Anim ChargeRelease",
@@ -127,7 +127,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@db0171ca9a15efe319f5b9ab2b1db5c107cad803/VoidBow/ChargeRelease.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24cb09a14c94cd9d2ec0360e41ce00e52db3d104/VoidBow/ChargeRelease.rbxm"
     },
     {
       "name": "Void Bow Sound shoot 1",
