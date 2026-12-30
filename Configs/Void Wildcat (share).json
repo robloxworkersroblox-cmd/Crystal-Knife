@@ -1,0 +1,79 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Void Wildcat",
+      "replace_ids": [
+        131204076200915
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@08b61f32df5e722ce7aa0c143bc2f273bf0e2aca/VoidWildcat/VoidWildcat.mesh"
+    },
+    {
+      "name": "Magazines",
+      "replace_ids": [
+        85569047699564
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@08b61f32df5e722ce7aa0c143bc2f273bf0e2aca/VoidWildcat/VoidMag.mesh"
+    },
+    {
+      "name": "Hide old wildcat parts",
+      "replace_ids": [
+        83884702080665,
+        75392286602848,
+        95562281570535,
+        83070615292783
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        124155708481848
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@08b61f32df5e722ce7aa0c143bc2f273bf0e2aca/VoidWildcat/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        77401164737509,
+        75811955088086
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@08b61f32df5e722ce7aa0c143bc2f273bf0e2aca/VoidWildcat/IconHotbar.png"
+    },
+    {
+      "name": "Void Rifle shot",
+      "replace_ids": [
+        72815891526849
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 138243794425918
+    },
+    {
+      "name": "Void Rifle shot 2",
+      "replace_ids": [
+        134260292117186
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 135674776586849
+    },
+    {
+      "name": "Void Pistols shot",
+      "replace_ids": [
+        101461115963186
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 94684661380385
+    }
+  ]
+}
