@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63aa5a80711a62d07bf9c398ca2f17881457dd52/Buzzsaw/Buzzsaw_Body.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f02efa9338f2b293c1aecff8a799bd3b157e8fe7/Buzzsaw/Buzzsaw_Body.mesh"
     },
     {
       "name": "Grips",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63aa5a80711a62d07bf9c398ca2f17881457dd52/Buzzsaw/Buzzsaw_Grips.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f02efa9338f2b293c1aecff8a799bd3b157e8fe7/Buzzsaw/Buzzsaw_Grips.mesh"
     },
     {
       "name": "Metal arms",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@63aa5a80711a62d07bf9c398ca2f17881457dd52/Buzzsaw/Buzzsaw_Arms.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f02efa9338f2b293c1aecff8a799bd3b157e8fe7/Buzzsaw/Buzzsaw_Arms.mesh"
     },
     {
       "name": "Hide old blade and teeth",
