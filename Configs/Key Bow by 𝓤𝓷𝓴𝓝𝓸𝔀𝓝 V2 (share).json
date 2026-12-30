@@ -1,0 +1,194 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Key Bow",
+      "replace_ids": [
+        13529971767
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0107c467a3ba66ad4c72c522f624d2eb609b492d/KeyBow/TipBow.mesh"
+    },
+    {
+      "name": "Key Bow Arrow and trail",
+      "replace_ids": [
+        13529971513
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0107c467a3ba66ad4c72c522f624d2eb609b492d/KeyBow/TipTrailArrow.mesh"
+    },
+    {
+      "name": "Key Bow Folding ends",
+      "replace_ids": [
+        13529971872
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0107c467a3ba66ad4c72c522f624d2eb609b492d/KeyBow/TipCopies.mesh"
+    },
+    {
+      "name": "Key Bow Hide old bow parts",
+      "replace_ids": [
+        13529971624,
+        13529971708,
+        13529971391
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Key Bow Icon menu",
+      "replace_ids": [
+        13717212331
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 101924188286368
+    },
+    {
+      "name": "Key Bow Icon hotbar",
+      "replace_ids": [
+        17160802080
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 122525140091212
+    },
+    {
+      "name": "Key Bow Icon kill list",
+      "replace_ids": [
+        108384017179119
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 122525140091212
+    },
+    {
+      "name": "Key Bow Anim Equip",
+      "replace_ids": [
+        13642496052
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0107c467a3ba66ad4c72c522f624d2eb609b492d/KeyBow/TipEquip.rbxm"
+    },
+    {
+      "name": "Key Bow Anim Idle",
+      "replace_ids": [
+        13642501577
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0107c467a3ba66ad4c72c522f624d2eb609b492d/KeyBow/TipIdle.rbxm"
+    },
+    {
+      "name": "Key Bow Anim Sprint",
+      "replace_ids": [
+        13642505018
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0107c467a3ba66ad4c72c522f624d2eb609b492d/KeyBow/TipSprint.rbxm"
+    },
+    {
+      "name": "Key Bow Anim Inspect",
+      "replace_ids": [
+        13642509258
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0107c467a3ba66ad4c72c522f624d2eb609b492d/KeyBow/TipInspect.rbxm"
+    },
+    {
+      "name": "Key Bow Anim Shoot1",
+      "replace_ids": [
+        13642513747
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0107c467a3ba66ad4c72c522f624d2eb609b492d/KeyBow/TipShoot1.rbxm"
+    },
+    {
+      "name": "Key Bow Anim Reload",
+      "replace_ids": [
+        13642520989
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0107c467a3ba66ad4c72c522f624d2eb609b492d/KeyBow/TipReload.rbxm"
+    },
+    {
+      "name": "Key Bow Anim Charge",
+      "replace_ids": [
+        13676489206
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0107c467a3ba66ad4c72c522f624d2eb609b492d/KeyBow/TipCharge.rbxm"
+    },
+    {
+      "name": "Key Bow Anim ChargeLoop",
+      "replace_ids": [
+        13676495796
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0107c467a3ba66ad4c72c522f624d2eb609b492d/KeyBow/TipChargeLoop.rbxm"
+    },
+    {
+      "name": "Key Bow Anim ChargeRelease",
+      "replace_ids": [
+        13676498915
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0107c467a3ba66ad4c72c522f624d2eb609b492d/KeyBow/TipChargeRelease.rbxm"
+    },
+    {
+      "name": "Key Bow Sound shoot 1",
+      "replace_ids": [
+        13677205647
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 110122962237431
+    },
+    {
+      "name": "Key Bow Sound shoot 2",
+      "replace_ids": [
+        13677205578
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 110122962237431
+    },
+    {
+      "name": "Key Bow Sound shoot 3",
+      "replace_ids": [
+        13677205703
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 110122962237431
+    },
+    {
+      "name": "Key Bow Sound charge",
+      "replace_ids": [
+        13682532502
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 96253147006478
+    },
+    {
+      "name": "Key Bow Sound equip and reload",
+      "replace_ids": [
+        13682183816
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 100664516053133
+    }
+  ]
+}

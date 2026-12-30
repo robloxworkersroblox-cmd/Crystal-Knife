@@ -1,0 +1,152 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Crystal Sniper",
+      "replace_ids": [
+        13188893017
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2fe359bcc9afc351659a21a47744aa9f134215f/CrystalSniper/CrySniper.mesh"
+    },
+    {
+      "name": "Magazine",
+      "replace_ids": [
+        13188892532
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2fe359bcc9afc351659a21a47744aa9f134215f/CrystalSniper/CryMagazine.mesh"
+    },
+    {
+      "name": "Bolt",
+      "replace_ids": [
+        13188892855
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2fe359bcc9afc351659a21a47744aa9f134215f/CrystalSniper/CryBolt.mesh"
+    },
+    {
+      "name": "Bolt handle",
+      "replace_ids": [
+        13188893310
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2fe359bcc9afc351659a21a47744aa9f134215f/CrystalSniper/CryBoltHandle.mesh"
+    },
+    {
+      "name": "Bullet",
+      "replace_ids": [
+        14002915797
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2fe359bcc9afc351659a21a47744aa9f134215f/CrystalSniper/CryBullet.mesh"
+    },
+    {
+      "name": "Hide old sniper parts",
+      "replace_ids": [
+        13188892761,
+        14774727092,
+        13188893115,
+        14778413014,
+        13188892651
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Scope view",
+      "replace_ids": [
+        13466088854
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2fe359bcc9afc351659a21a47744aa9f134215f/CrystalSniper/ScopeCry.png"
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583098
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2fe359bcc9afc351659a21a47744aa9f134215f/CrystalSniper/CryMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160799574,
+        132853334508822
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2fe359bcc9afc351659a21a47744aa9f134215f/CrystalSniper/CryHotbar.png"
+    },
+    {
+      "name": "Anim: equip",
+      "replace_ids": [
+        13269929260
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 120661302586669
+    },
+    {
+      "name": "Anim: idle",
+      "replace_ids": [
+        13269931582
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 86576528718978
+    },
+    {
+      "name": "Anim: sprint",
+      "replace_ids": [
+        13321899382
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 105537338536518
+    },
+    {
+      "name": "Anim: inspect",
+      "replace_ids": [
+        13269934368
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 95002631854017
+    },
+    {
+      "name": "Anim: shoot",
+      "replace_ids": [
+        13269963346
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 129115048826936
+    },
+    {
+      "name": "Anim: reload",
+      "replace_ids": [
+        13642104835
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 117083906839038
+    },
+    {
+      "name": "Anim: reload empty",
+      "replace_ids": [
+        13269951125
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 88166581906409
+    }
+  ]
+}
