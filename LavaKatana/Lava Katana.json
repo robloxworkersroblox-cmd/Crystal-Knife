@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/LavaKatana.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/LavaKatana.mesh"
     },
     {
       "name": "Hide old katana parts",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -35,7 +35,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/IconHotbar.png"
     },
     {
       "name": "Equip",
@@ -164,13 +164,31 @@
       "with_id": 92773106977434
     },
     {
+      "name": "Sound deflect ready",
+      "replace_ids": [
+        14798337918
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/ready.mp3"
+    },
+    {
+      "name": "Sound inspect rare",
+      "replace_ids": [
+        14427782350
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/ready.mp3"
+    },
+    {
       "name": "Sound swing 1",
       "replace_ids": [
         14000023581
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/swing1.mp3"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/swing1.mp3"
     },
     {
       "name": "Sound swing 2",
@@ -179,7 +197,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/swing2.mp3"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/swing2.mp3"
     },
     {
       "name": "Sound deflect 1",
@@ -188,7 +206,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/deflect1.mp3"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/deflect1.mp3"
     },
     {
       "name": "Sound deflect 2",
@@ -197,7 +215,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/deflect2.mp3"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/deflect2.mp3"
     },
     {
       "name": "Sound inspect",
@@ -206,7 +224,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/inspect.mp3"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/inspect.mp3"
     }
   ]
 }
