@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@010aaf3cb5304b2d754c0c1fb3a0ebb79275fc2c/VoidWarHorn/VoidWarHorn.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5ac07331e5b1595840d0f5a9f72a57eb7351f831/VoidWarHorn/VoidWarHorn.mesh"
     },
     {
       "name": "Hide old horn",
@@ -24,7 +24,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@010aaf3cb5304b2d754c0c1fb3a0ebb79275fc2c/VoidWarHorn/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5ac07331e5b1595840d0f5a9f72a57eb7351f831/VoidWarHorn/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -34,7 +34,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@010aaf3cb5304b2d754c0c1fb3a0ebb79275fc2c/VoidWarHorn/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5ac07331e5b1595840d0f5a9f72a57eb7351f831/VoidWarHorn/IconHotbar.png"
     },
     {
       "name": "Anim Equip",
@@ -43,7 +43,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@010aaf3cb5304b2d754c0c1fb3a0ebb79275fc2c/VoidWarHorn/Equip.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5ac07331e5b1595840d0f5a9f72a57eb7351f831/VoidWarHorn/Equip.rbxm"
     },
     {
       "name": "Anim Idle",
@@ -52,7 +52,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@010aaf3cb5304b2d754c0c1fb3a0ebb79275fc2c/VoidWarHorn/Idle.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5ac07331e5b1595840d0f5a9f72a57eb7351f831/VoidWarHorn/Idle.rbxm"
     },
     {
       "name": "Anim Sprint",
@@ -61,7 +61,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@010aaf3cb5304b2d754c0c1fb3a0ebb79275fc2c/VoidWarHorn/Sprint.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5ac07331e5b1595840d0f5a9f72a57eb7351f831/VoidWarHorn/Sprint.rbxm"
     },
     {
       "name": "Anim Inspect",
@@ -70,7 +70,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@010aaf3cb5304b2d754c0c1fb3a0ebb79275fc2c/VoidWarHorn/Inspect.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5ac07331e5b1595840d0f5a9f72a57eb7351f831/VoidWarHorn/Inspect.rbxm"
     },
     {
       "name": "Anim Blow",
@@ -79,7 +79,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@010aaf3cb5304b2d754c0c1fb3a0ebb79275fc2c/VoidWarHorn/Use.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5ac07331e5b1595840d0f5a9f72a57eb7351f831/VoidWarHorn/Use.rbxm"
     },
     {
       "name": "Sound horn blow",
@@ -88,7 +88,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@010aaf3cb5304b2d754c0c1fb3a0ebb79275fc2c/VoidWarHorn/blow.mp3"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5ac07331e5b1595840d0f5a9f72a57eb7351f831/VoidWarHorn/blow.mp3"
     },
     {
       "name": "Sound warp",
@@ -97,7 +97,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@010aaf3cb5304b2d754c0c1fb3a0ebb79275fc2c/VoidWarHorn/warp.mp3"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5ac07331e5b1595840d0f5a9f72a57eb7351f831/VoidWarHorn/warp.mp3"
     }
   ]
 }
