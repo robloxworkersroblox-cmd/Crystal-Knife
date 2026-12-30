@@ -1,0 +1,212 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Lava Katana",
+      "replace_ids": [
+        13903792316
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/LavaKatana.mesh"
+    },
+    {
+      "name": "Hide old katana parts",
+      "replace_ids": [
+        13760790106,
+        13760790008
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13968137196
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801158,
+        94254432866649
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/IconHotbar.png"
+    },
+    {
+      "name": "Equip",
+      "replace_ids": [
+        13992707294
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 86296007010026
+    },
+    {
+      "name": "Idle",
+      "replace_ids": [
+        13992711211
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 97649815339773
+    },
+    {
+      "name": "Sprint",
+      "replace_ids": [
+        13992717984
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 113499660048703
+    },
+    {
+      "name": "Sprint 2",
+      "replace_ids": [
+        14069980959
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 113499660048703
+    },
+    {
+      "name": "Inspect",
+      "replace_ids": [
+        13992715669
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 80311683206206
+    },
+    {
+      "name": "Inspect rare",
+      "replace_ids": [
+        14411504784
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 83174820488706
+    },
+    {
+      "name": "Attack 1",
+      "replace_ids": [
+        13992724397
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 140639286289428
+    },
+    {
+      "name": "Attack 2",
+      "replace_ids": [
+        13992729204
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 93640391159216
+    },
+    {
+      "name": "Deflect idle",
+      "replace_ids": [
+        14761220206
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 123293403148826
+    },
+    {
+      "name": "Deflect 1",
+      "replace_ids": [
+        14761234917
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 136354716301184
+    },
+    {
+      "name": "Deflect 2",
+      "replace_ids": [
+        14761221711
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 120567011479119
+    },
+    {
+      "name": "Deflect 3",
+      "replace_ids": [
+        14761223422
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 92502373956550
+    },
+    {
+      "name": "Deflect 4",
+      "replace_ids": [
+        14761225204
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 83541611040586
+    },
+    {
+      "name": "Deflect 5",
+      "replace_ids": [
+        14761232380
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 92773106977434
+    },
+    {
+      "name": "Sound swing 1",
+      "replace_ids": [
+        14000023581
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/swing1.mp3"
+    },
+    {
+      "name": "Sound swing 2",
+      "replace_ids": [
+        14000023392
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/swing2.mp3"
+    },
+    {
+      "name": "Sound deflect 1",
+      "replace_ids": [
+        14776414315
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/deflect1.mp3"
+    },
+    {
+      "name": "Sound deflect 2",
+      "replace_ids": [
+        14776413989
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/deflect2.mp3"
+    },
+    {
+      "name": "Sound inspect",
+      "replace_ids": [
+        14000093824
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@91ae79ecb82f111a4288a6d154ed7f8a7994144c/LavaKatana/inspect.mp3"
+    }
+  ]
+}
