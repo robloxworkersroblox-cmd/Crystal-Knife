@@ -1,0 +1,51 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Slipstream Scythe",
+      "replace_ids": [
+        13753170893
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b64fd0ad0c9d1a3bd5ef31a8d4d8111fe9bdf4c/Slipstream/SlipScytheBlade.mesh"
+    },
+    {
+      "name": "Slipstream Scythe orange parts",
+      "replace_ids": [
+        13753170814
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b64fd0ad0c9d1a3bd5ef31a8d4d8111fe9bdf4c/Slipstream/SlipScytheOrange.mesh"
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13834995858
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b64fd0ad0c9d1a3bd5ef31a8d4d8111fe9bdf4c/Slipstream/ScytheMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800186,
+        129311929685726
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b64fd0ad0c9d1a3bd5ef31a8d4d8111fe9bdf4c/Slipstream/ScytheHotbar.png"
+    },
+    {
+      "name": "Sound: swing",
+      "replace_ids": [
+        14111617408,
+        14111617269
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 85453370165436
+    }
+  ]
+}
