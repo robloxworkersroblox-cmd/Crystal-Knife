@@ -1,0 +1,41 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Vexed Candle",
+      "replace_ids": [
+        14515234161
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@8e694abe097c4aa20e0a8a59b6ec1b24507b8c18/VexedCandle/VexedCandle.mesh"
+    },
+    {
+      "name": "Hide bottle and cloth",
+      "replace_ids": [
+        14515234008,
+        14515393884
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        83303332331234
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 136079178184476
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        109264750627289,
+        72190971541032
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 78128648928195
+    }
+  ]
+}
