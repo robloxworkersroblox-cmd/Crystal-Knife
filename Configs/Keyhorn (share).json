@@ -1,0 +1,94 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Keyhorn",
+      "replace_ids": [
+        70528849669897
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@54362d368b22228b3f55123e3b2a76e6c62bd569/Keyhorn/Keyhorn.mesh"
+    },
+    {
+      "name": "Hide old horn",
+      "replace_ids": [
+        70494501482896
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        97997387092919
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@54362d368b22228b3f55123e3b2a76e6c62bd569/Keyhorn/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        104600246515190,
+        98364412304002
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@54362d368b22228b3f55123e3b2a76e6c62bd569/Keyhorn/IconHotbar.png"
+    },
+    {
+      "name": "Equip",
+      "replace_ids": [
+        81951883744250
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@54362d368b22228b3f55123e3b2a76e6c62bd569/Keyhorn/Equip.rbxm"
+    },
+    {
+      "name": "Idle",
+      "replace_ids": [
+        78544849697314
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@54362d368b22228b3f55123e3b2a76e6c62bd569/Keyhorn/Idle.rbxm"
+    },
+    {
+      "name": "Sprint",
+      "replace_ids": [
+        108185321380462
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@54362d368b22228b3f55123e3b2a76e6c62bd569/Keyhorn/Sprint.rbxm"
+    },
+    {
+      "name": "Inspect",
+      "replace_ids": [
+        118241731290742
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@54362d368b22228b3f55123e3b2a76e6c62bd569/Keyhorn/Inspect.rbxm"
+    },
+    {
+      "name": "Blow",
+      "replace_ids": [
+        120111163675397
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@54362d368b22228b3f55123e3b2a76e6c62bd569/Keyhorn/Use.rbxm"
+    },
+    {
+      "name": "Sound: key chime",
+      "replace_ids": [
+        94406584083681
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 100664516053133
+    }
+  ]
+}
