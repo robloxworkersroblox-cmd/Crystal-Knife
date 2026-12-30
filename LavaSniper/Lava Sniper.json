@@ -1,0 +1,170 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Lava Sniper",
+      "replace_ids": [
+        13188893017
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c82af96bab30525ee6cb1edd7aaa98c993b086ba/LavaSniper/LavaSniper.mesh"
+    },
+    {
+      "name": "Magazine",
+      "replace_ids": [
+        13188892532
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c82af96bab30525ee6cb1edd7aaa98c993b086ba/LavaSniper/LavaMagazine.mesh"
+    },
+    {
+      "name": "Bolt",
+      "replace_ids": [
+        13188892855
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c82af96bab30525ee6cb1edd7aaa98c993b086ba/LavaSniper/LavaBolt.mesh"
+    },
+    {
+      "name": "Bolt handle",
+      "replace_ids": [
+        13188893310
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c82af96bab30525ee6cb1edd7aaa98c993b086ba/LavaSniper/LavaBoltHandle.mesh"
+    },
+    {
+      "name": "Bullet",
+      "replace_ids": [
+        14002915797
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c82af96bab30525ee6cb1edd7aaa98c993b086ba/LavaSniper/LavaBullet.mesh"
+    },
+    {
+      "name": "Hide old sniper parts",
+      "replace_ids": [
+        13188892761,
+        14774727092,
+        13188893115,
+        14778413014,
+        13188892651
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Scope view",
+      "replace_ids": [
+        13466088854
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c82af96bab30525ee6cb1edd7aaa98c993b086ba/LavaSniper/ScopeLava.png"
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583098
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c82af96bab30525ee6cb1edd7aaa98c993b086ba/LavaSniper/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160799574,
+        132853334508822
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c82af96bab30525ee6cb1edd7aaa98c993b086ba/LavaSniper/IconHotbar.png"
+    },
+    {
+      "name": "Anim Equip",
+      "replace_ids": [
+        13269929260
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 120661302586669
+    },
+    {
+      "name": "Anim Idle",
+      "replace_ids": [
+        13269931582
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 86576528718978
+    },
+    {
+      "name": "Anim Sprint",
+      "replace_ids": [
+        13321899382
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 105537338536518
+    },
+    {
+      "name": "Anim Inspect",
+      "replace_ids": [
+        13269934368
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 95002631854017
+    },
+    {
+      "name": "Anim Shoot",
+      "replace_ids": [
+        13269963346
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 129115048826936
+    },
+    {
+      "name": "Anim Reload",
+      "replace_ids": [
+        13642104835
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 117083906839038
+    },
+    {
+      "name": "Anim Reload empty",
+      "replace_ids": [
+        13269951125
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 88166581906409
+    },
+    {
+      "name": "Sound shoot",
+      "replace_ids": [
+        13270206222
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c82af96bab30525ee6cb1edd7aaa98c993b086ba/LavaSniper/shoot.mp3"
+    },
+    {
+      "name": "Sound bolt and equip",
+      "replace_ids": [
+        13455394948
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c82af96bab30525ee6cb1edd7aaa98c993b086ba/LavaSniper/bolt.mp3"
+    }
+  ]
+}
