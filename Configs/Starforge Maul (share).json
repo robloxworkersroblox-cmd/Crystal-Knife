@@ -1,0 +1,58 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Starforge Maul",
+      "replace_ids": [
+        89939522788793
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fb71bd65f7e0da9cf3570f3ea06170a7800d6900/StarforgeMaul/StarMaul.mesh"
+    },
+    {
+      "name": "Starforge Maul thruster",
+      "replace_ids": [
+        121806564166408
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fb71bd65f7e0da9cf3570f3ea06170a7800d6900/StarforgeMaul/StarThruster.mesh"
+    },
+    {
+      "name": "Hide old metal bits",
+      "replace_ids": [
+        79631712600906
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        96956174894354
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 75908084519560
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        81478141693597,
+        92986282671073
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 113691709735527
+    },
+    {
+      "name": "Sound: swing",
+      "replace_ids": [
+        136633555539199
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 85453370165436
+    }
+  ]
+}
