@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@74261cb312c216f80bb89e4943003bdb6193878c/VoidKarambit/VoidKarambit_DefaultKnife.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f671bf4e0c171fab328bd9354be49aae224c5d7f/VoidKarambit/VoidKarambit_DefaultKnife.mesh"
     },
     {
       "name": "Hide guard and grip",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@74261cb312c216f80bb89e4943003bdb6193878c/VoidKarambit/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f671bf4e0c171fab328bd9354be49aae224c5d7f/VoidKarambit/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -35,7 +35,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@74261cb312c216f80bb89e4943003bdb6193878c/VoidKarambit/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f671bf4e0c171fab328bd9354be49aae224c5d7f/VoidKarambit/IconHotbar.png"
     },
     {
       "name": "Equip",
