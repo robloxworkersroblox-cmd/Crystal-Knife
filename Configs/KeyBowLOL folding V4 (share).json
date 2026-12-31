@@ -12,7 +12,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d9766dd2040038c2323c50bcbbbc75fa375f527f/KeyBowFoldingV3/PnFoldEquip.rbxm"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d39c56712c54a1d9af2618b9a53349b5bb2a5c43/KeyBowFoldingV4/PnFoldEquip.rbxm"
         },
         {
           "name": "KeyBowIdle",
@@ -30,7 +30,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d9766dd2040038c2323c50bcbbbc75fa375f527f/KeyBowFoldingV3/PnFoldShoot.rbxm"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d39c56712c54a1d9af2618b9a53349b5bb2a5c43/KeyBowFoldingV4/PnFoldShoot.rbxm"
         },
         {
           "name": "ReloadAnim",
@@ -39,7 +39,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d9766dd2040038c2323c50bcbbbc75fa375f527f/KeyBowFoldingV3/PnFoldReload.rbxm"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d39c56712c54a1d9af2618b9a53349b5bb2a5c43/KeyBowFoldingV4/PnFoldReload.rbxm"
         },
         {
           "name": "Inspect",
@@ -48,7 +48,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d9766dd2040038c2323c50bcbbbc75fa375f527f/KeyBowFoldingV3/PnFoldInspect.rbxm"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d39c56712c54a1d9af2618b9a53349b5bb2a5c43/KeyBowFoldingV4/PnFoldInspect.rbxm"
         },
         {
           "name": "ChargeAnim",
@@ -75,7 +75,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d9766dd2040038c2323c50bcbbbc75fa375f527f/KeyBowFoldingV3/PnFoldChargeRelease.rbxm"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d39c56712c54a1d9af2618b9a53349b5bb2a5c43/KeyBowFoldingV4/PnFoldChargeRelease.rbxm"
         },
         {
           "name": "Sprint",
@@ -100,7 +100,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d9766dd2040038c2323c50bcbbbc75fa375f527f/KeyBowFoldingV3/ArrowFold.obj"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d39c56712c54a1d9af2618b9a53349b5bb2a5c43/KeyBowFoldingV4/ArrowFold.obj"
         },
         {
           "name": "Remove",
@@ -120,7 +120,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d9766dd2040038c2323c50bcbbbc75fa375f527f/KeyBowFoldingV3/BodyRing.obj"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d39c56712c54a1d9af2618b9a53349b5bb2a5c43/KeyBowFoldingV4/BodyRing.obj"
         }
       ]
     },
@@ -205,7 +205,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d9766dd2040038c2323c50bcbbbc75fa375f527f/KeyBowFoldingV3/KeyBurst.png"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d39c56712c54a1d9af2618b9a53349b5bb2a5c43/KeyBowFoldingV4/KeyBurst.png"
         }
       ]
     }
