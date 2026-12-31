@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/Keylisong_DefaultKnife2.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d377bec2661e1c2908bdeff12f47c9cd462691fe/KeylisongDefaultKnifeV3/KeylisongFlip.mesh"
     },
     {
       "name": "Hide guard and grip",
@@ -44,7 +44,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkEquip.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d377bec2661e1c2908bdeff12f47c9cd462691fe/KeylisongDefaultKnifeV3/KlfEquip.rbxm"
     },
     {
       "name": "Idle",
@@ -53,7 +53,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkIdle.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d377bec2661e1c2908bdeff12f47c9cd462691fe/KeylisongDefaultKnifeV3/KlfIdle.rbxm"
     },
     {
       "name": "Sprint",
@@ -62,7 +62,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkSprint.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d377bec2661e1c2908bdeff12f47c9cd462691fe/KeylisongDefaultKnifeV3/KlfSprint.rbxm"
     },
     {
       "name": "Inspect",
@@ -72,7 +72,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkInspect.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d377bec2661e1c2908bdeff12f47c9cd462691fe/KeylisongDefaultKnifeV3/KlfInspect.rbxm"
     },
     {
       "name": "Attack1",
@@ -81,7 +81,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkAttack1.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d377bec2661e1c2908bdeff12f47c9cd462691fe/KeylisongDefaultKnifeV3/KlfAttack1.rbxm"
     },
     {
       "name": "Attack2",
@@ -90,7 +90,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkAttack2.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d377bec2661e1c2908bdeff12f47c9cd462691fe/KeylisongDefaultKnifeV3/KlfAttack2.rbxm"
     },
     {
       "name": "HeavyAttack1",
@@ -99,7 +99,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkHeavyAttack1.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d377bec2661e1c2908bdeff12f47c9cd462691fe/KeylisongDefaultKnifeV3/KlfHeavyAttack1.rbxm"
     },
     {
       "name": "HeavyAttackHit",
@@ -108,7 +108,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkHeavyAttackHit.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d377bec2661e1c2908bdeff12f47c9cd462691fe/KeylisongDefaultKnifeV3/KlfHeavyAttackHit.rbxm"
     },
     {
       "name": "Sound: equip",
