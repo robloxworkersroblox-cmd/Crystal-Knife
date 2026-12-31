@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fb863371ea76ab6862a6bc1a8adeb47e09e8689b/Keythe/Keythe.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@aa63283fa50f43358adfd974cbc129f337274816/Keythe/Keythe.mesh"
     },
     {
       "name": "Hide old blade",
@@ -24,7 +24,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fb863371ea76ab6862a6bc1a8adeb47e09e8689b/Keythe/KeytheHand.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@aa63283fa50f43358adfd974cbc129f337274816/Keythe/KeytheHand.mesh"
     },
     {
       "name": "Idle animation",
@@ -33,7 +33,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fb863371ea76ab6862a6bc1a8adeb47e09e8689b/Keythe/KeytheIdle.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@aa63283fa50f43358adfd974cbc129f337274816/Keythe/KeytheIdle.rbxm"
     },
     {
       "name": "Sprint animation",
@@ -42,7 +42,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fb863371ea76ab6862a6bc1a8adeb47e09e8689b/Keythe/KeytheSprint.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@aa63283fa50f43358adfd974cbc129f337274816/Keythe/KeytheSprint.rbxm"
     },
     {
       "name": "Equip animation",
@@ -51,7 +51,16 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fb863371ea76ab6862a6bc1a8adeb47e09e8689b/Keythe/KeytheEquip.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@aa63283fa50f43358adfd974cbc129f337274816/Keythe/KeytheEquip.rbxm"
+    },
+    {
+      "name": "Inspect animation",
+      "replace_ids": [
+        14098254579
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@aa63283fa50f43358adfd974cbc129f337274816/Keythe/KeytheInspect.rbxm"
     },
     {
       "name": "Attack animation 1",
@@ -60,7 +69,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fb863371ea76ab6862a6bc1a8adeb47e09e8689b/Keythe/KeytheAttack1.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@aa63283fa50f43358adfd974cbc129f337274816/Keythe/KeytheAttack1.rbxm"
     },
     {
       "name": "Attack animation 2",
@@ -69,7 +78,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fb863371ea76ab6862a6bc1a8adeb47e09e8689b/Keythe/KeytheAttack2.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@aa63283fa50f43358adfd974cbc129f337274816/Keythe/KeytheAttack2.rbxm"
     },
     {
       "name": "Icon menu",
