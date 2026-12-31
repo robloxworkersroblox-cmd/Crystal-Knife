@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@36c61bd8c74d6a54dbfec0d4549ba1013e5811c2/CrystalScythe/CrystalScythe.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ff4f5959d7d5c51a227c933e1778229de6d14045/CrystalScythe/CrystalScythe.mesh"
     },
     {
       "name": "Hide old handle",
