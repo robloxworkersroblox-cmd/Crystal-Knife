@@ -1,0 +1,78 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Summer Wildcat",
+      "replace_ids": [
+        83884702080665
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d8090e5b480f5272aa626c5d1fd8caca40747401/SummerWildcat/SummerBody.mesh"
+    },
+    {
+      "name": "Sea body",
+      "replace_ids": [
+        131204076200915
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d8090e5b480f5272aa626c5d1fd8caca40747401/SummerWildcat/SummerSea.mesh"
+    },
+    {
+      "name": "Ice cream magazines",
+      "replace_ids": [
+        85569047699564
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d8090e5b480f5272aa626c5d1fd8caca40747401/SummerWildcat/SummerMag.mesh"
+    },
+    {
+      "name": "Hide old wildcat parts",
+      "replace_ids": [
+        75392286602848,
+        95562281570535,
+        83070615292783
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        124155708481848
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d8090e5b480f5272aa626c5d1fd8caca40747401/SummerWildcat/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        77401164737509,
+        75811955088086
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d8090e5b480f5272aa626c5d1fd8caca40747401/SummerWildcat/IconHotbar.png"
+    },
+    {
+      "name": "Water shot",
+      "replace_ids": [
+        72815891526849
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17812566721
+    },
+    {
+      "name": "Water shot 2",
+      "replace_ids": [
+        134260292117186
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17812566584
+    }
+  ]
+}
