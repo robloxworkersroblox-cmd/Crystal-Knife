@@ -18,6 +18,42 @@
       "enabled": true
     },
     {
+      "name": "Anim: equip",
+      "replace_ids": [
+        129248911141724
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 92527815421098
+    },
+    {
+      "name": "Anim: idle",
+      "replace_ids": [
+        119886777451265
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 95318866540833
+    },
+    {
+      "name": "Anim: sprint",
+      "replace_ids": [
+        107117835992268
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 111373555305620
+    },
+    {
+      "name": "Anim: inspect",
+      "replace_ids": [
+        76331161535117
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 138921174963297
+    },
+    {
       "name": "Anim: throw 1",
       "replace_ids": [
         136507313237137
