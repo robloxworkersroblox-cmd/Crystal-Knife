@@ -1,0 +1,140 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Void Medkit",
+      "replace_ids": [
+        13398409251
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3afd14337da94d1785a74a796ce6ba951d012772/VoidMedkit/VoidMedkit.mesh"
+    },
+    {
+      "name": "Black bandage",
+      "replace_ids": [
+        13398409399
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3afd14337da94d1785a74a796ce6ba951d012772/VoidMedkit/VoidBandage.mesh"
+    },
+    {
+      "name": "Hide old medkit parts",
+      "replace_ids": [
+        13398409557,
+        13398409605,
+        13398409659,
+        13398409487,
+        13398409326,
+        13398409181,
+        13398367408,
+        13398367308,
+        13398351358,
+        13398351226,
+        16823034404
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13717497368
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3afd14337da94d1785a74a796ce6ba951d012772/VoidMedkit/MedkitMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800734,
+        113536105409271
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3afd14337da94d1785a74a796ce6ba951d012772/VoidMedkit/MedkitHotbar.png"
+    },
+    {
+      "name": "Anim: equip",
+      "replace_ids": [
+        13437797120
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3afd14337da94d1785a74a796ce6ba951d012772/VoidMedkit/MedEquip.rbxm"
+    },
+    {
+      "name": "Anim: idle",
+      "replace_ids": [
+        13437801643
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3afd14337da94d1785a74a796ce6ba951d012772/VoidMedkit/MedIdle.rbxm"
+    },
+    {
+      "name": "Anim: sprint",
+      "replace_ids": [
+        13437818586
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3afd14337da94d1785a74a796ce6ba951d012772/VoidMedkit/MedSprint.rbxm"
+    },
+    {
+      "name": "Anim: inspect",
+      "replace_ids": [
+        13437816050
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3afd14337da94d1785a74a796ce6ba951d012772/VoidMedkit/MedInspect.rbxm"
+    },
+    {
+      "name": "Anim: use",
+      "replace_ids": [
+        13437821805
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3afd14337da94d1785a74a796ce6ba951d012772/VoidMedkit/MedUse.rbxm"
+    },
+    {
+      "name": "Anim: usequick",
+      "replace_ids": [
+        17123088750
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3afd14337da94d1785a74a796ce6ba951d012772/VoidMedkit/MedUseQuick.rbxm"
+    },
+    {
+      "name": "Sound: heal 1",
+      "replace_ids": [
+        13505411414
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 112097244349559
+    },
+    {
+      "name": "Sound: heal 2",
+      "replace_ids": [
+        13505411336
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 94684661380385
+    },
+    {
+      "name": "Sound: quick heal",
+      "replace_ids": [
+        17123622923
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 135674776586849
+    }
+  ]
+}
