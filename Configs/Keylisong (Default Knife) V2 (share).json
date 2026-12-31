@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@bc311883282f73d1c6a1a3cafd65a074c8ba57a0/KeylisongDefaultKnife/Keylisong_DefaultKnife.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/Keylisong_DefaultKnife2.mesh"
     },
     {
       "name": "Hide guard and grip",
@@ -42,27 +42,27 @@
       "replace_ids": [
         12613363718
       ],
-      "mode": "id",
+      "mode": "cdn",
       "enabled": true,
-      "with_id": 130021374819064
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkEquip.rbxm"
     },
     {
       "name": "Idle",
       "replace_ids": [
         12613190591
       ],
-      "mode": "id",
+      "mode": "cdn",
       "enabled": true,
-      "with_id": 90095202332049
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkIdle.rbxm"
     },
     {
       "name": "Sprint",
       "replace_ids": [
         12886796453
       ],
-      "mode": "id",
+      "mode": "cdn",
       "enabled": true,
-      "with_id": 79696764086908
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkSprint.rbxm"
     },
     {
       "name": "Inspect",
@@ -70,36 +70,45 @@
         12613329711,
         12613320859
       ],
-      "mode": "id",
+      "mode": "cdn",
       "enabled": true,
-      "with_id": 86667035849478
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkInspect.rbxm"
     },
     {
       "name": "Attack1",
       "replace_ids": [
         12613340305
       ],
-      "mode": "id",
+      "mode": "cdn",
       "enabled": true,
-      "with_id": 100199777831515
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkAttack1.rbxm"
     },
     {
       "name": "Attack2",
       "replace_ids": [
         12613350645
       ],
-      "mode": "id",
+      "mode": "cdn",
       "enabled": true,
-      "with_id": 76981758062644
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkAttack2.rbxm"
     },
     {
       "name": "HeavyAttack1",
       "replace_ids": [
         12613354440
       ],
-      "mode": "id",
+      "mode": "cdn",
       "enabled": true,
-      "with_id": 125644419135995
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkHeavyAttack1.rbxm"
+    },
+    {
+      "name": "HeavyAttackHit",
+      "replace_ids": [
+        123415605337684
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3fe2bab4dafe4e21d4ef29ef188921270edb016a/KeylisongDefaultKnifeV2/KlkHeavyAttackHit.rbxm"
     },
     {
       "name": "Sound: equip",
