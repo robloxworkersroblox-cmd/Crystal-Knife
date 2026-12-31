@@ -1,0 +1,78 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Sandcastle Wildcat",
+      "replace_ids": [
+        83884702080665
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1eeb8c4c28af07f57503033e9dd4d114d558ac79/SandcastleWildcat/SandBody.mesh"
+    },
+    {
+      "name": "Moat and spade",
+      "replace_ids": [
+        131204076200915
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1eeb8c4c28af07f57503033e9dd4d114d558ac79/SandcastleWildcat/SandBlue.mesh"
+    },
+    {
+      "name": "Wet sand magazines",
+      "replace_ids": [
+        85569047699564
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1eeb8c4c28af07f57503033e9dd4d114d558ac79/SandcastleWildcat/SandMag.mesh"
+    },
+    {
+      "name": "Hide old wildcat parts",
+      "replace_ids": [
+        75392286602848,
+        95562281570535,
+        83070615292783
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        124155708481848
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1eeb8c4c28af07f57503033e9dd4d114d558ac79/SandcastleWildcat/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        77401164737509,
+        75811955088086
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1eeb8c4c28af07f57503033e9dd4d114d558ac79/SandcastleWildcat/IconHotbar.png"
+    },
+    {
+      "name": "Water shot",
+      "replace_ids": [
+        72815891526849
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17812566721
+    },
+    {
+      "name": "Water shot 2",
+      "replace_ids": [
+        134260292117186
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17812566584
+    }
+  ]
+}
