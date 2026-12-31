@@ -1,0 +1,50 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Space Scythe",
+      "replace_ids": [
+        13753170814
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b5dec068888e944af6cc79e5d36d0701e64bcb16/SpaceScythe/SpaceScythe.mesh"
+    },
+    {
+      "name": "Hide old blade",
+      "replace_ids": [
+        13753170893
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13834995858
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b5dec068888e944af6cc79e5d36d0701e64bcb16/SpaceScythe/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800186,
+        129311929685726
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b5dec068888e944af6cc79e5d36d0701e64bcb16/SpaceScythe/IconHotbar.png"
+    },
+    {
+      "name": "Swing sounds",
+      "replace_ids": [
+        14111617408,
+        14111617269
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 85453370165436
+    }
+  ]
+}
