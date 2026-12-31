@@ -1,0 +1,104 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Crystal Scythe",
+      "replace_ids": [
+        13753170893
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@36c61bd8c74d6a54dbfec0d4549ba1013e5811c2/CrystalScythe/CrystalScythe.mesh"
+    },
+    {
+      "name": "Hide old handle",
+      "replace_ids": [
+        13753170814
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13834995858
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 88778703942724
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800186,
+        129311929685726
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 73971549402646
+    },
+    {
+      "name": "Equip animation",
+      "replace_ids": [
+        14138291124
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 121781045768080
+    },
+    {
+      "name": "Idle animation",
+      "replace_ids": [
+        14098250940
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 120563323644494
+    },
+    {
+      "name": "Sprint animation",
+      "replace_ids": [
+        14098257700
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 93138391476596
+    },
+    {
+      "name": "Inspect animation",
+      "replace_ids": [
+        14098254579
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 94820576007871
+    },
+    {
+      "name": "Attack animation 1",
+      "replace_ids": [
+        14098261698
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 82483342316178
+    },
+    {
+      "name": "Attack animation 2",
+      "replace_ids": [
+        14098268759
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 104468717779359
+    },
+    {
+      "name": "Swing sounds",
+      "replace_ids": [
+        14111617408,
+        14111617269
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118748685078128
+    }
+  ]
+}
