@@ -1,13 +1,13 @@
 {
   "replacement_rules": [
     {
-      "name": "Space Scythe",
+      "name": "Space Scythe V2",
       "replace_ids": [
         13753170814
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b5dec068888e944af6cc79e5d36d0701e64bcb16/SpaceScythe/SpaceScythe.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0b039bba74e9af5eea7a669beca5242b72dcfead/SpaceScytheV2/SpaceScythe.mesh"
     },
     {
       "name": "Hide old blade",
@@ -24,7 +24,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b5dec068888e944af6cc79e5d36d0701e64bcb16/SpaceScythe/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0b039bba74e9af5eea7a669beca5242b72dcfead/SpaceScytheV2/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -34,7 +34,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b5dec068888e944af6cc79e5d36d0701e64bcb16/SpaceScythe/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0b039bba74e9af5eea7a669beca5242b72dcfead/SpaceScytheV2/IconHotbar.png"
     },
     {
       "name": "Swing sounds",
