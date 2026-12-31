@@ -1,0 +1,169 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Keylisong",
+      "replace_ids": [
+        12482022363
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@bc311883282f73d1c6a1a3cafd65a074c8ba57a0/KeylisongDefaultKnife/Keylisong_DefaultKnife.mesh"
+    },
+    {
+      "name": "Hide guard and grip",
+      "replace_ids": [
+        12482022259,
+        12482022430
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583583
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118944160521617
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800983,
+        86335100734691
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 100084654831857
+    },
+    {
+      "name": "Equip",
+      "replace_ids": [
+        12613363718
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 130021374819064
+    },
+    {
+      "name": "Idle",
+      "replace_ids": [
+        12613190591
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 90095202332049
+    },
+    {
+      "name": "Sprint",
+      "replace_ids": [
+        12886796453
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 79696764086908
+    },
+    {
+      "name": "Inspect",
+      "replace_ids": [
+        12613329711,
+        12613320859
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 86667035849478
+    },
+    {
+      "name": "Attack1",
+      "replace_ids": [
+        12613340305
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 100199777831515
+    },
+    {
+      "name": "Attack2",
+      "replace_ids": [
+        12613350645
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 76981758062644
+    },
+    {
+      "name": "HeavyAttack1",
+      "replace_ids": [
+        12613354440
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 125644419135995
+    },
+    {
+      "name": "Sound: equip",
+      "replace_ids": [
+        14427935597
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 100664516053133
+    },
+    {
+      "name": "Sound: equip flip",
+      "replace_ids": [
+        13160326139
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108891371725091
+    },
+    {
+      "name": "Sound: swing",
+      "replace_ids": [
+        13455968853,
+        13455968789
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 96253147006478
+    },
+    {
+      "name": "Sound: heavy",
+      "replace_ids": [
+        13160400909
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 110122962237431
+    },
+    {
+      "name": "Sound: inspect",
+      "replace_ids": [
+        13158735106
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 115912967875581
+    },
+    {
+      "name": "Sound: rare inspect",
+      "replace_ids": [
+        13169152449
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 76064160033456
+    },
+    {
+      "name": "Sound: rare inspect 2",
+      "replace_ids": [
+        13160400937
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 113941779770778
+    }
+  ]
+}
