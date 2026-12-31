@@ -1,0 +1,169 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Crystal karambit",
+      "replace_ids": [
+        12482022363
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@10614daab2b5078d5cb4a78d10a8797e5ea4a859/Karambit/CrystalKarambit_DefaultKnife.mesh"
+    },
+    {
+      "name": "Hide guard and grip",
+      "replace_ids": [
+        12482022259,
+        12482022430
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583583
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@10614daab2b5078d5cb4a78d10a8797e5ea4a859/Karambit/DefaultIconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800983,
+        86335100734691
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@10614daab2b5078d5cb4a78d10a8797e5ea4a859/Karambit/DefaultIconHotbar.png"
+    },
+    {
+      "name": "Equip",
+      "replace_ids": [
+        12613363718
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18742841521
+    },
+    {
+      "name": "Idle",
+      "replace_ids": [
+        12613190591
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18742849437
+    },
+    {
+      "name": "Sprint",
+      "replace_ids": [
+        12886796453
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18742894186
+    },
+    {
+      "name": "Inspect",
+      "replace_ids": [
+        12613329711,
+        12613320859
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18742879471
+    },
+    {
+      "name": "Attack1",
+      "replace_ids": [
+        12613340305
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18742860878
+    },
+    {
+      "name": "Attack2",
+      "replace_ids": [
+        12613350645
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18742864831
+    },
+    {
+      "name": "HeavyAttack1",
+      "replace_ids": [
+        12613354440
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18742868264
+    },
+    {
+      "name": "HeavyAttackHit",
+      "replace_ids": [
+        123415605337684
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18742872634
+    },
+    {
+      "name": "Attack sounds",
+      "replace_ids": [
+        13455968853,
+        13455968789
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118748685078128
+    },
+    {
+      "name": "Heavy sound",
+      "replace_ids": [
+        13160400909
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108380234827963
+    },
+    {
+      "name": "Equip sound",
+      "replace_ids": [
+        14427935597
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 134472359434980
+    },
+    {
+      "name": "Inspect sound",
+      "replace_ids": [
+        13158735106
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108380234827963
+    },
+    {
+      "name": "Rare inspect sounds",
+      "replace_ids": [
+        13169152449,
+        13160400937
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118748685078128
+    },
+    {
+      "name": "Remove metal draw sound",
+      "replace_ids": [
+        13160326139
+      ],
+      "mode": "id",
+      "enabled": true
+    }
+  ]
+}

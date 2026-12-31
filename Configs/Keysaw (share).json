@@ -1,0 +1,162 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Keysaw",
+      "replace_ids": [
+        13532093742
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/Keysaw.mesh"
+    },
+    {
+      "name": "Hide old chainsaw parts",
+      "replace_ids": [
+        13532093356,
+        13532093568,
+        13532094406,
+        13642660758,
+        18199162011,
+        13532094210
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13717445410
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801873,
+        81316332892810
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawHotbar.png"
+    },
+    {
+      "name": "Anim: Equip",
+      "replace_ids": [
+        13592814661
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawEquip.rbxm"
+    },
+    {
+      "name": "Anim: Idle",
+      "replace_ids": [
+        13592826733
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawIdle.rbxm"
+    },
+    {
+      "name": "Anim: Sprint",
+      "replace_ids": [
+        13592830532
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawSprint.rbxm"
+    },
+    {
+      "name": "Anim: Inspect",
+      "replace_ids": [
+        13592833402
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawInspect.rbxm"
+    },
+    {
+      "name": "Anim: Attack1",
+      "replace_ids": [
+        13592837146
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawAttack1.rbxm"
+    },
+    {
+      "name": "Anim: Attack2",
+      "replace_ids": [
+        13592839019
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawAttack2.rbxm"
+    },
+    {
+      "name": "Anim: HoldStart",
+      "replace_ids": [
+        13592848848
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawHoldStart.rbxm"
+    },
+    {
+      "name": "Anim: HoldLoop",
+      "replace_ids": [
+        13592852203
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawHoldLoop.rbxm"
+    },
+    {
+      "name": "Anim: HoldFinish",
+      "replace_ids": [
+        13592854657
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawHoldFinish.rbxm"
+    },
+    {
+      "name": "Sound: swing",
+      "replace_ids": [
+        13682223944
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 93178963908825
+    },
+    {
+      "name": "Sound: hit",
+      "replace_ids": [
+        13682898881
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 96253147006478
+    },
+    {
+      "name": "Sound: equip 1",
+      "replace_ids": [
+        13645858825
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 100664516053133
+    },
+    {
+      "name": "Sound: equip 2",
+      "replace_ids": [
+        13645858977
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 71387264231358
+    }
+  ]
+}
