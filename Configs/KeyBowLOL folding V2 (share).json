@@ -12,7 +12,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@9073da18768fa303efd63cb824afe548b7632d34/KeyBowFolding/PnFoldEquip.rbxm"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2cb88a67e53a582550d47ee8f71ff5f7ada1656/KeyBowFoldingV2/PnFoldEquip.rbxm"
         },
         {
           "name": "KeyBowIdle",
@@ -30,7 +30,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/Plusnoctonia/KeyBow-by-Plusnoctonia-v2@main/Shoot.rbxm"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2cb88a67e53a582550d47ee8f71ff5f7ada1656/KeyBowFoldingV2/PnFoldShoot.rbxm"
         },
         {
           "name": "ReloadAnim",
@@ -39,7 +39,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/Plusnoctonia/KeyBow-by-Plusnoctonia-v2@main/Reload.rbxm"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2cb88a67e53a582550d47ee8f71ff5f7ada1656/KeyBowFoldingV2/PnFoldReload.rbxm"
         },
         {
           "name": "Inspect",
@@ -48,7 +48,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@9073da18768fa303efd63cb824afe548b7632d34/KeyBowFolding/PnFoldInspect.rbxm"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2cb88a67e53a582550d47ee8f71ff5f7ada1656/KeyBowFoldingV2/PnFoldInspect.rbxm"
         },
         {
           "name": "ChargeAnim",
@@ -75,7 +75,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@9073da18768fa303efd63cb824afe548b7632d34/KeyBowFolding/PnFoldChargeRelease.rbxm"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2cb88a67e53a582550d47ee8f71ff5f7ada1656/KeyBowFoldingV2/PnFoldChargeRelease.rbxm"
         },
         {
           "name": "Sprint",
@@ -100,7 +100,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@9073da18768fa303efd63cb824afe548b7632d34/KeyBowFolding/ArrowFold.obj"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2cb88a67e53a582550d47ee8f71ff5f7ada1656/KeyBowFoldingV2/ArrowFold.obj"
         },
         {
           "name": "Remove",
@@ -120,7 +120,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://cdn.jsdelivr.net/gh/Plusnoctonia/KeyBow-by-Plusnoctonia-v2@main/Body.obj"
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2cb88a67e53a582550d47ee8f71ff5f7ada1656/KeyBowFoldingV2/BodyRing.obj"
         }
       ]
     },
@@ -191,6 +191,21 @@
           "mode": "id",
           "enabled": true,
           "with_id": 90757583550672
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Charge effect",
+      "children": [
+        {
+          "name": "Key instead of star",
+          "replace_ids": [
+            13854107335
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a2cb88a67e53a582550d47ee8f71ff5f7ada1656/KeyBowFoldingV2/KeyBurst.png"
         }
       ]
     }
