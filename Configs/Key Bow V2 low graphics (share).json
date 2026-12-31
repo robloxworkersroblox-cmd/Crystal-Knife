@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@468c8855f68bdca071394ce87115a7f2e2f227dc/KeyBow/TipBow.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@607c4f902e55074f00125bb53b0d70269ee211eb/KeyBow/TipBow.mesh"
     },
     {
       "name": "Key Bow Arrow",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@468c8855f68bdca071394ce87115a7f2e2f227dc/KeyBow/TipArrow.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@607c4f902e55074f00125bb53b0d70269ee211eb/KeyBow/TipArrow.mesh"
     },
     {
       "name": "Key Bow Folding ends",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@468c8855f68bdca071394ce87115a7f2e2f227dc/KeyBow/FoldLowCopies.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@607c4f902e55074f00125bb53b0d70269ee211eb/KeyBow/FoldLowCopies.mesh"
     },
     {
       "name": "Key Bow Hide old bow parts",
@@ -71,7 +71,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@468c8855f68bdca071394ce87115a7f2e2f227dc/KeyBow/FoldLowEquip.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@607c4f902e55074f00125bb53b0d70269ee211eb/KeyBow/FoldLowEquip.rbxm"
     },
     {
       "name": "Key Bow Anim Idle",
@@ -80,7 +80,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@468c8855f68bdca071394ce87115a7f2e2f227dc/KeyBow/FoldLowIdle.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@607c4f902e55074f00125bb53b0d70269ee211eb/KeyBow/FoldLowIdle.rbxm"
     },
     {
       "name": "Key Bow Anim Sprint",
@@ -89,7 +89,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@468c8855f68bdca071394ce87115a7f2e2f227dc/KeyBow/FoldLowSprint.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@607c4f902e55074f00125bb53b0d70269ee211eb/KeyBow/FoldLowSprint.rbxm"
     },
     {
       "name": "Key Bow Anim Inspect",
@@ -98,7 +98,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@468c8855f68bdca071394ce87115a7f2e2f227dc/KeyBow/FoldLowInspect.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@607c4f902e55074f00125bb53b0d70269ee211eb/KeyBow/FoldLowInspect.rbxm"
     },
     {
       "name": "Key Bow Anim Shoot1",
@@ -107,7 +107,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@468c8855f68bdca071394ce87115a7f2e2f227dc/KeyBow/FoldLowShoot1.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@607c4f902e55074f00125bb53b0d70269ee211eb/KeyBow/FoldLowShoot1.rbxm"
     },
     {
       "name": "Key Bow Anim Reload",
@@ -116,7 +116,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@468c8855f68bdca071394ce87115a7f2e2f227dc/KeyBow/FoldLowReload.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@607c4f902e55074f00125bb53b0d70269ee211eb/KeyBow/FoldLowReload.rbxm"
     },
     {
       "name": "Key Bow Anim Charge",
@@ -125,7 +125,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@468c8855f68bdca071394ce87115a7f2e2f227dc/KeyBow/FoldLowCharge.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@607c4f902e55074f00125bb53b0d70269ee211eb/KeyBow/FoldLowCharge.rbxm"
     },
     {
       "name": "Key Bow Anim ChargeLoop",
@@ -134,7 +134,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@468c8855f68bdca071394ce87115a7f2e2f227dc/KeyBow/FoldLowChargeLoop.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@607c4f902e55074f00125bb53b0d70269ee211eb/KeyBow/FoldLowChargeLoop.rbxm"
     },
     {
       "name": "Key Bow Anim ChargeRelease",
@@ -143,7 +143,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@468c8855f68bdca071394ce87115a7f2e2f227dc/KeyBow/FoldLowChargeRelease.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@607c4f902e55074f00125bb53b0d70269ee211eb/KeyBow/FoldLowChargeRelease.rbxm"
     },
     {
       "name": "Key Bow Sound shoot 1",
