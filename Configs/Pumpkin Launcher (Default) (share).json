@@ -1,0 +1,52 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Pumpkin Launcher",
+      "replace_ids": [
+        13169490760
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1cf88f221ebefd8600a23cb6b87f7e327cac5775/DefaultSkinPack1/PumpkinLauncher.mesh"
+    },
+    {
+      "name": "Hide old parts",
+      "replace_ids": [
+        13169490706,
+        13189763234,
+        14782313490,
+        14782313662
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583434
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 130301464984534
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160802243,
+        95169761396387
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 94648176067808
+    },
+    {
+      "name": "Sound 1",
+      "replace_ids": [
+        13455968895
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 72347347286562
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Sleighstortion",
+      "replace_ids": [
+        134788656325254
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1cf88f221ebefd8600a23cb6b87f7e327cac5775/DefaultSkinPack1/Sleighstortion.mesh"
+    },
+    {
+      "name": "Hide old parts",
+      "replace_ids": [
+        89130073475458,
+        101474031641147,
+        104387978393026,
+        118181033771474
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        130153907701944
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 113075083434001
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        115712150398379,
+        136813016262803
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 111242141481650
+    }
+  ]
+}

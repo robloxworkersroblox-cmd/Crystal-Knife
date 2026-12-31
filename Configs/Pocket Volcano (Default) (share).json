@@ -1,0 +1,52 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Pocket Volcano",
+      "replace_ids": [
+        14782207434
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1cf88f221ebefd8600a23cb6b87f7e327cac5775/DefaultSkinPack1/PocketVolcano.mesh"
+    },
+    {
+      "name": "Hide old parts",
+      "replace_ids": [
+        12510737335,
+        14782207606,
+        14782207701,
+        14782255534
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583892
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 132446634091281
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801627,
+        113217458668564
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 133260045254190
+    },
+    {
+      "name": "Sound 1",
+      "replace_ids": [
+        13169270373
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 106855758356398
+    }
+  ]
+}

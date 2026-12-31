@@ -1,0 +1,82 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Peppergun",
+      "replace_ids": [
+        14242054178
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1cf88f221ebefd8600a23cb6b87f7e327cac5775/DefaultSkinPack1/Peppergun.mesh"
+    },
+    {
+      "name": "Hide old parts",
+      "replace_ids": [
+        14002774206,
+        14002774305,
+        14002831630,
+        14241791573,
+        14241791734,
+        14241792580,
+        14242054035
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        14020829500
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 112311707478578
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800299,
+        122164679882999
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 124178691056979
+    },
+    {
+      "name": "Sound 1",
+      "replace_ids": [
+        14417089046
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 70565429278087
+    },
+    {
+      "name": "Sound 2",
+      "replace_ids": [
+        14417089152
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 116197718267373
+    },
+    {
+      "name": "Sound 3",
+      "replace_ids": [
+        14417088974
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 134615455726492
+    },
+    {
+      "name": "Sound 4",
+      "replace_ids": [
+        14417089307
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 70565429278087
+    }
+  ]
+}

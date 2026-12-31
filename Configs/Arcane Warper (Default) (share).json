@@ -1,0 +1,50 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Arcane Warper",
+      "replace_ids": [
+        118542863751464
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1cf88f221ebefd8600a23cb6b87f7e327cac5775/DefaultSkinPack1/ArcaneWarper.mesh"
+    },
+    {
+      "name": "Arcane Warper glow",
+      "replace_ids": [
+        138685382812270
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1cf88f221ebefd8600a23cb6b87f7e327cac5775/DefaultSkinPack1/ArcaneWarperGlow.mesh"
+    },
+    {
+      "name": "Hide old parts",
+      "replace_ids": [
+        74185793936812,
+        117474113942075
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        97537499062821
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 92765478127490
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        88033795039891,
+        131943126657510
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 83632373572638
+    }
+  ]
+}

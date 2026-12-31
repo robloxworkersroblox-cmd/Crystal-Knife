@@ -1,0 +1,69 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Soul Rifle",
+      "replace_ids": [
+        110517013744835
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1cf88f221ebefd8600a23cb6b87f7e327cac5775/DefaultSkinPack1/SoulRifle.mesh"
+    },
+    {
+      "name": "Soul Rifle glow",
+      "replace_ids": [
+        107049342160558
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1cf88f221ebefd8600a23cb6b87f7e327cac5775/DefaultSkinPack1/SoulRifleGlow.mesh"
+    },
+    {
+      "name": "Hide old parts",
+      "replace_ids": [
+        126123872748064,
+        129058894263532,
+        138108915062981
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        103736834693278
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 140115840236565
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        110259279810005,
+        129961481216137
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 129351366788323
+    },
+    {
+      "name": "Sound 1",
+      "replace_ids": [
+        73644074370077
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 72989650712897
+    },
+    {
+      "name": "Sound 2",
+      "replace_ids": [
+        105876698718377
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 134917124344503
+    }
+  ]
+}
