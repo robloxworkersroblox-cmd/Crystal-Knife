@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9f9ab49153240b1da52a2b1e05fd95aea0491ae/ShadowKatana/ShadowKatana.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d40707a6737f634e2c6463cadcbf75c24dfcbf80/ShadowKatanaV2/ShadowKatana.mesh"
     },
     {
       "name": "Hide old katana parts",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9f9ab49153240b1da52a2b1e05fd95aea0491ae/ShadowKatana/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d40707a6737f634e2c6463cadcbf75c24dfcbf80/ShadowKatanaV2/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -35,7 +35,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9f9ab49153240b1da52a2b1e05fd95aea0491ae/ShadowKatana/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d40707a6737f634e2c6463cadcbf75c24dfcbf80/ShadowKatanaV2/IconHotbar.png"
     },
     {
       "name": "Equip",
