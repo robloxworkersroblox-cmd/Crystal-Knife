@@ -1,0 +1,86 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Void candy cane",
+      "replace_ids": [
+        111458874823236
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b11f2f775869645005a1af0ece7c0b690507920a/CandyCanes/VoidCane.mesh"
+    },
+    {
+      "name": "Hide red stripes",
+      "replace_ids": [
+        102054774880005
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        84302121354096
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b11f2f775869645005a1af0ece7c0b690507920a/CandyCanes/VoidIconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        124021545052910
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b11f2f775869645005a1af0ece7c0b690507920a/CandyCanes/VoidIconHotbar.png"
+    },
+    {
+      "name": "Attack sounds",
+      "replace_ids": [
+        13455968853,
+        13455968789
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 94684661380385
+    },
+    {
+      "name": "Heavy sound",
+      "replace_ids": [
+        13160400909
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 138243794425918
+    },
+    {
+      "name": "Equip sound",
+      "replace_ids": [
+        14427935597
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 112097244349559
+    },
+    {
+      "name": "Inspect sounds",
+      "replace_ids": [
+        13158735106,
+        13169152449,
+        13160400937
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 112097244349559
+    },
+    {
+      "name": "Remove metal draw sound",
+      "replace_ids": [
+        13160326139
+      ],
+      "mode": "id",
+      "enabled": true
+    }
+  ]
+}
