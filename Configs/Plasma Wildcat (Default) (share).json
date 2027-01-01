@@ -1,0 +1,61 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Plasma Wildcat",
+      "replace_ids": [
+        131204076200915
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@68647a8e5f26695051735a3087b3b4cbc1524de5/PlasmaWildcat/PlasmaBody.mesh"
+    },
+    {
+      "name": "Plasma magazines",
+      "replace_ids": [
+        85569047699564
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@68647a8e5f26695051735a3087b3b4cbc1524de5/PlasmaWildcat/PlasmaMag.mesh"
+    },
+    {
+      "name": "Hide old wildcat parts",
+      "replace_ids": [
+        83884702080665,
+        75392286602848,
+        95562281570535,
+        83070615292783
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        124155708481848
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 70447524434204
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        77401164737509,
+        75811955088086
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 86238922896100
+    },
+    {
+      "name": "Plasma shot sound",
+      "replace_ids": [
+        101461115963186
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 137470456653256
+    }
+  ]
+}
