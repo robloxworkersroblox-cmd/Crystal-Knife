@@ -1,0 +1,51 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Void claws both hands",
+      "replace_ids": [
+        12307583853,
+        12307734932
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@257b1f40288ecf010bba71bff1527491440c3d95/VoidFists/VoidFist.mesh"
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        16560051320
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@257b1f40288ecf010bba71bff1527491440c3d95/VoidFists/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801745,
+        99106504223200
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@257b1f40288ecf010bba71bff1527491440c3d95/VoidFists/IconHotbar.png"
+    },
+    {
+      "name": "Punch sound",
+      "replace_ids": [
+        13160401062
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 94684661380385
+    },
+    {
+      "name": "Inspect sound",
+      "replace_ids": [
+        13160489311
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 112097244349559
+    }
+  ]
+}
