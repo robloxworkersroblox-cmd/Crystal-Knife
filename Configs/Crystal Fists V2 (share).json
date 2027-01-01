@@ -1,0 +1,77 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Right fist",
+      "replace_ids": [
+        12307583853
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@48be02b1e6f3d1f15e872ec6ec7bcd79ab4844a9/CrystalFistsV2/CrystalFist_Right.mesh"
+    },
+    {
+      "name": "Left fist",
+      "replace_ids": [
+        12307734932
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@48be02b1e6f3d1f15e872ec6ec7bcd79ab4844a9/CrystalFistsV2/CrystalFist_Left.mesh"
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        16560051320
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@48be02b1e6f3d1f15e872ec6ec7bcd79ab4844a9/CrystalFistsV2/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801745,
+        99106504223200
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@48be02b1e6f3d1f15e872ec6ec7bcd79ab4844a9/CrystalFistsV2/IconHotbar.png"
+    },
+    {
+      "name": "Anim stab right",
+      "replace_ids": [
+        12557515008
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@48be02b1e6f3d1f15e872ec6ec7bcd79ab4844a9/CrystalFistsV2/StabRight.rbxm"
+    },
+    {
+      "name": "Anim stab left",
+      "replace_ids": [
+        12557516966
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@48be02b1e6f3d1f15e872ec6ec7bcd79ab4844a9/CrystalFistsV2/StabLeft.rbxm"
+    },
+    {
+      "name": "Sound punch",
+      "replace_ids": [
+        13160401062
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108380234827963
+    },
+    {
+      "name": "Sound inspect",
+      "replace_ids": [
+        13160489311
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 72570123237418
+    }
+  ]
+}
