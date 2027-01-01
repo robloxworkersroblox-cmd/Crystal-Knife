@@ -1,0 +1,55 @@
+{
+  "replacement_rules": [
+    {
+      "name": "DIY key handgun",
+      "replace_ids": [
+        12613248534
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24ca6857bb4aed5a6cf041e76b02732e068b56cd/DiyKeySet/DiyGun.mesh"
+    },
+    {
+      "name": "Magazine",
+      "replace_ids": [
+        12613247957
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24ca6857bb4aed5a6cf041e76b02732e068b56cd/DiyKeySet/DiyGunMag.mesh"
+    },
+    {
+      "name": "Hide old handgun parts",
+      "replace_ids": [
+        12613247736,
+        12613247490,
+        12613247082,
+        12613246882,
+        13189734130,
+        12613248221,
+        12613248825
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583693
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24ca6857bb4aed5a6cf041e76b02732e068b56cd/DiyKeySet/GunMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801282,
+        113347796650411
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24ca6857bb4aed5a6cf041e76b02732e068b56cd/DiyKeySet/GunHotbar.png"
+    }
+  ]
+}
