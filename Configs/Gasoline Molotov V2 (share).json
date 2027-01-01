@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ec0d29fba10bf4cff26a747381cd5c37613789a0/GasolineMolotov/GasCan.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dd48303e3a62ad01afa04f839a62f432fe4baca8/GasolineMolotovV2/GasCan.mesh"
     },
     {
       "name": "Hide bottle and cloth",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ec0d29fba10bf4cff26a747381cd5c37613789a0/GasolineMolotov/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dd48303e3a62ad01afa04f839a62f432fe4baca8/GasolineMolotovV2/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -35,7 +35,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ec0d29fba10bf4cff26a747381cd5c37613789a0/GasolineMolotov/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dd48303e3a62ad01afa04f839a62f432fe4baca8/GasolineMolotovV2/IconHotbar.png"
     }
   ]
 }
