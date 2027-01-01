@@ -1,0 +1,50 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Cryo Scythe",
+      "replace_ids": [
+        99139197269342
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@23832f6f302664126c85071a050c02143de5f86e/CryoSakura/CryoSakura.mesh"
+    },
+    {
+      "name": "Hide old Sakura parts",
+      "replace_ids": [
+        114562210896715,
+        109749587275758,
+        77711083770356
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        115063494552764
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 84690820919174
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        133811689655966
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 119930754357379
+    },
+    {
+      "name": "Swing sound",
+      "replace_ids": [
+        92508229482425
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 101947200611951
+    }
+  ]
+}
