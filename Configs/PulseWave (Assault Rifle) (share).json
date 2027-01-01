@@ -1,0 +1,62 @@
+{
+  "replacement_rules": [
+    {
+      "name": "PulseWave",
+      "replace_ids": [
+        12613283569
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a7f81019fa7054ec33c21c6de9f96da8d725b721/PulseWave/PulseBody.mesh"
+    },
+    {
+      "name": "PulseWave magazine",
+      "replace_ids": [
+        12613284529
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a7f81019fa7054ec33c21c6de9f96da8d725b721/PulseWave/PulseMag.mesh"
+    },
+    {
+      "name": "Hide old rifle parts",
+      "replace_ids": [
+        12613284249,
+        12613284036,
+        14652718299,
+        12613284768,
+        12613283355
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197584241
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a7f81019fa7054ec33c21c6de9f96da8d725b721/PulseWave/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160682738,
+        101393097640802
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a7f81019fa7054ec33c21c6de9f96da8d725b721/PulseWave/IconHotbar.png"
+    },
+    {
+      "name": "Sniper shot sound",
+      "replace_ids": [
+        13087362838
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 13270206222
+    }
+  ]
+}
