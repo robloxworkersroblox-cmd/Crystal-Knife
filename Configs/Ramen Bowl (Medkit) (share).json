@@ -1,0 +1,51 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Ramen Bowl",
+      "replace_ids": [
+        13398409251
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9ce604d80f833428665749d8c2e414377525614/RamenBowl/RamenBowl.mesh"
+    },
+    {
+      "name": "Hide old medkit parts",
+      "replace_ids": [
+        13398409399,
+        13398409557,
+        13398409605,
+        13398409659,
+        13398409487,
+        13398409326,
+        13398409181,
+        13398367408,
+        13398367308,
+        13398351358,
+        13398351226,
+        16823034404
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13717497368
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9ce604d80f833428665749d8c2e414377525614/RamenBowl/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800734,
+        113536105409271
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9ce604d80f833428665749d8c2e414377525614/RamenBowl/IconHotbar.png"
+    }
+  ]
+}
