@@ -1,0 +1,40 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Dev Juice",
+      "replace_ids": [
+        70528849669897
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b88bf4af8d9c645dac446bd8dbb7df90312b7964/TsnSet3/DevJuice.mesh"
+    },
+    {
+      "name": "Hide old horn",
+      "replace_ids": [
+        70494501482896
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        97997387092919
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b88bf4af8d9c645dac446bd8dbb7df90312b7964/TsnSet3/JuiceMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        104600246515190,
+        98364412304002
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b88bf4af8d9c645dac446bd8dbb7df90312b7964/TsnSet3/JuiceHotbar.png"
+    }
+  ]
+}
