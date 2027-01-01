@@ -1,0 +1,39 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Keyrambit",
+      "replace_ids": [
+        111458874823236
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4a21f462ca4a8e6f828b13536c089cc42dc5730a/KeyrambitCandyCane/Keyrambit.mesh"
+    },
+    {
+      "name": "Hide red stripes",
+      "replace_ids": [
+        102054774880005
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        84302121354096
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 73252950434501
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        124021545052910
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108512337101248
+    }
+  ]
+}
