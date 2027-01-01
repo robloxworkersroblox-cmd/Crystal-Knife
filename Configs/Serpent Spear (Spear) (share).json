@@ -1,0 +1,42 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Serpent Spear",
+      "replace_ids": [
+        87127434278076
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@af17c6ed5d2a0eba62aa997bc8d09a9026d6b910/TsnSet3/SerpentSpear.mesh"
+    },
+    {
+      "name": "Hide old spear parts",
+      "replace_ids": [
+        79215628363676,
+        76859780801582,
+        106702607873813
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        111446720428762
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@af17c6ed5d2a0eba62aa997bc8d09a9026d6b910/TsnSet3/SpearMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        122801133017271,
+        133317189223963
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@af17c6ed5d2a0eba62aa997bc8d09a9026d6b910/TsnSet3/SpearHotbar.png"
+    }
+  ]
+}
