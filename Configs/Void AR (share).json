@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@04c162d06b9bb7655fb0252a9fab88723c415cfa/VoidAR/VoidAR.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@32742c82299b3c8ac48bbf58123cf97b6bfcbbdf/VoidAR/VoidAR.mesh"
     },
     {
       "name": "Void magazine",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@04c162d06b9bb7655fb0252a9fab88723c415cfa/VoidAR/VoidARMag.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@32742c82299b3c8ac48bbf58123cf97b6bfcbbdf/VoidAR/VoidARMag.mesh"
     },
     {
       "name": "Hide old rifle parts",
@@ -37,7 +37,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@04c162d06b9bb7655fb0252a9fab88723c415cfa/VoidAR/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@32742c82299b3c8ac48bbf58123cf97b6bfcbbdf/VoidAR/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -47,7 +47,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@04c162d06b9bb7655fb0252a9fab88723c415cfa/VoidAR/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@32742c82299b3c8ac48bbf58123cf97b6bfcbbdf/VoidAR/IconHotbar.png"
     },
     {
       "name": "Void shot",
