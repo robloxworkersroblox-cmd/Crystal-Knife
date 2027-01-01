@@ -1,0 +1,75 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Pixel body",
+      "replace_ids": [
+        81088535993147
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e7c1e2c43237825c3525699932670b22ca86dc04/PixelRepulsorReal/PixelBody.mesh"
+    },
+    {
+      "name": "Pixel lights",
+      "replace_ids": [
+        82189546507835
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e7c1e2c43237825c3525699932670b22ca86dc04/PixelRepulsorReal/PixelLight.mesh"
+    },
+    {
+      "name": "Hide old inner shell",
+      "replace_ids": [
+        115345923551414
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        130472229545721
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e7c1e2c43237825c3525699932670b22ca86dc04/PixelRepulsorReal/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        109263387714628
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e7c1e2c43237825c3525699932670b22ca86dc04/PixelRepulsorReal/IconHotbar.png"
+    },
+    {
+      "name": "Shoot sound",
+      "replace_ids": [
+        85840257279125
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e7c1e2c43237825c3525699932670b22ca86dc04/PixelRepulsorReal/PixelRepulsorShoot.mp3"
+    },
+    {
+      "name": "Reload sound",
+      "replace_ids": [
+        94519339983000
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e7c1e2c43237825c3525699932670b22ca86dc04/PixelRepulsorReal/PixelRepulsorReload.mp3"
+    },
+    {
+      "name": "Equip sound",
+      "replace_ids": [
+        77653562642556
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e7c1e2c43237825c3525699932670b22ca86dc04/PixelRepulsorReal/PixelRepulsorEquip.mp3"
+    }
+  ]
+}
