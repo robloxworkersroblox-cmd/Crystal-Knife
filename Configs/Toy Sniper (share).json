@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/ToySniper.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b3070020c0eecad5ed033d71da7b417ed59185ea/ToyGuns/ToySniper.mesh"
     },
     {
       "name": "Magazine",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/ToySniperMag.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b3070020c0eecad5ed033d71da7b417ed59185ea/ToyGuns/ToySniperMag.mesh"
     },
     {
       "name": "Bolt",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/ToySniperBolt.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b3070020c0eecad5ed033d71da7b417ed59185ea/ToyGuns/ToySniperBolt.mesh"
     },
     {
       "name": "Bolt handle",
@@ -34,7 +34,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/ToySniperHandle.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b3070020c0eecad5ed033d71da7b417ed59185ea/ToyGuns/ToySniperHandle.mesh"
     },
     {
       "name": "Foam dart bullet",
@@ -43,7 +43,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/ToySniperDart.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b3070020c0eecad5ed033d71da7b417ed59185ea/ToyGuns/ToySniperDart.mesh"
     },
     {
       "name": "Hide old sniper parts",
@@ -64,7 +64,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/SniperMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b3070020c0eecad5ed033d71da7b417ed59185ea/ToyGuns/SniperMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -74,7 +74,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/SniperHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b3070020c0eecad5ed033d71da7b417ed59185ea/ToyGuns/SniperHotbar.png"
     },
     {
       "name": "Soft shot sound",
