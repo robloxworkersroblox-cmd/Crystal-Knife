@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/Keysaw.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fa04f5f13cf81018e829f1b6deb24363738ae0fd/KeysawV2/Keysaw.mesh"
     },
     {
       "name": "Hide old chainsaw parts",
@@ -29,7 +29,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fa04f5f13cf81018e829f1b6deb24363738ae0fd/KeysawV2/SawMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -39,7 +39,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fa04f5f13cf81018e829f1b6deb24363738ae0fd/KeysawV2/SawHotbar.png"
     },
     {
       "name": "Anim: Equip",
@@ -48,7 +48,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawEquip.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fa04f5f13cf81018e829f1b6deb24363738ae0fd/KeysawV2/SawEquip.rbxm"
     },
     {
       "name": "Anim: Idle",
@@ -57,7 +57,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawIdle.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fa04f5f13cf81018e829f1b6deb24363738ae0fd/KeysawV2/SawIdle.rbxm"
     },
     {
       "name": "Anim: Sprint",
@@ -66,7 +66,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawSprint.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fa04f5f13cf81018e829f1b6deb24363738ae0fd/KeysawV2/SawSprint.rbxm"
     },
     {
       "name": "Anim: Inspect",
@@ -75,7 +75,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawInspect.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fa04f5f13cf81018e829f1b6deb24363738ae0fd/KeysawV2/SawInspect.rbxm"
     },
     {
       "name": "Anim: Attack1",
@@ -84,7 +84,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawAttack1.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fa04f5f13cf81018e829f1b6deb24363738ae0fd/KeysawV2/SawAttack1.rbxm"
     },
     {
       "name": "Anim: Attack2",
@@ -93,7 +93,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawAttack2.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fa04f5f13cf81018e829f1b6deb24363738ae0fd/KeysawV2/SawAttack2.rbxm"
     },
     {
       "name": "Anim: HoldStart",
@@ -102,7 +102,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawHoldStart.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fa04f5f13cf81018e829f1b6deb24363738ae0fd/KeysawV2/SawHoldStart.rbxm"
     },
     {
       "name": "Anim: HoldLoop",
@@ -111,7 +111,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawHoldLoop.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fa04f5f13cf81018e829f1b6deb24363738ae0fd/KeysawV2/SawHoldLoop.rbxm"
     },
     {
       "name": "Anim: HoldFinish",
@@ -120,7 +120,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c35631a8b73065c2c6f242f4691882d7a4acf8b/Keysaw/SawHoldFinish.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fa04f5f13cf81018e829f1b6deb24363738ae0fd/KeysawV2/SawHoldFinish.rbxm"
     },
     {
       "name": "Sound: swing",
