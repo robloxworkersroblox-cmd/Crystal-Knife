@@ -1,0 +1,39 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Glast Shard",
+      "replace_ids": [
+        111458874823236
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e1f16d3c460480e6d4620bb3d5669ef34bf09ae0/GlastShard/GlastShard.mesh"
+    },
+    {
+      "name": "Hide red stripes",
+      "replace_ids": [
+        102054774880005
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        84302121354096
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 136181940429732
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        124021545052910
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 102980815872652
+    }
+  ]
+}
