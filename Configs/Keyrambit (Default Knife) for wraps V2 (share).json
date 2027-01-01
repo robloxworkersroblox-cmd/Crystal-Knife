@@ -1,0 +1,131 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Keyrambit",
+      "replace_ids": [
+        12482022363
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f3adef86c3636801a1cfa87daf60341f72a9a1b/KeyrambitDefaultKnifeV2/KeyrambitWrap.mesh"
+    },
+    {
+      "name": "Hide guard and grip",
+      "replace_ids": [
+        12482022259,
+        12482022430
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Anim: Equip",
+      "replace_ids": [
+        12613363718
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f3adef86c3636801a1cfa87daf60341f72a9a1b/KeyrambitDefaultKnifeV2/KeyEquip.rbxm"
+    },
+    {
+      "name": "Anim: Idle",
+      "replace_ids": [
+        12613190591
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f3adef86c3636801a1cfa87daf60341f72a9a1b/KeyrambitDefaultKnifeV2/KeyIdle.rbxm"
+    },
+    {
+      "name": "Anim: Sprint",
+      "replace_ids": [
+        12886796453
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f3adef86c3636801a1cfa87daf60341f72a9a1b/KeyrambitDefaultKnifeV2/KeySprint.rbxm"
+    },
+    {
+      "name": "Anim: Inspect",
+      "replace_ids": [
+        12613329711,
+        12613320859
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f3adef86c3636801a1cfa87daf60341f72a9a1b/KeyrambitDefaultKnifeV2/KeyInspect.rbxm"
+    },
+    {
+      "name": "Anim: Attack1",
+      "replace_ids": [
+        12613340305
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f3adef86c3636801a1cfa87daf60341f72a9a1b/KeyrambitDefaultKnifeV2/KeyAttack1.rbxm"
+    },
+    {
+      "name": "Anim: Attack2",
+      "replace_ids": [
+        12613350645
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f3adef86c3636801a1cfa87daf60341f72a9a1b/KeyrambitDefaultKnifeV2/KeyAttack2.rbxm"
+    },
+    {
+      "name": "Anim: HeavyAttack1",
+      "replace_ids": [
+        12613354440
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f3adef86c3636801a1cfa87daf60341f72a9a1b/KeyrambitDefaultKnifeV2/KeyHeavyAttack1.rbxm"
+    },
+    {
+      "name": "Anim: HeavyAttackHit",
+      "replace_ids": [
+        123415605337684
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f3adef86c3636801a1cfa87daf60341f72a9a1b/KeyrambitDefaultKnifeV2/KeyHeavyAttackHit.rbxm"
+    },
+    {
+      "name": "Equip sound",
+      "replace_ids": [
+        14427935597
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 100664516053133
+    },
+    {
+      "name": "Remove metal draw sound",
+      "replace_ids": [
+        13160326139
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583583
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 73252950434501
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800983,
+        86335100734691
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108512337101248
+    }
+  ]
+}
