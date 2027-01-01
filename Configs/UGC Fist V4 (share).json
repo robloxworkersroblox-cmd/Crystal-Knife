@@ -18,7 +18,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f6fa2f70e1411bb185f22fcd908e74e48eb1ba2d/UGCFistV3/FistIdle.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e216a71f12cfdfce979ec60fa64db60b6c50103a/UGCFistV4/FistIdle.rbxm"
     },
     {
       "name": "Anim: Equip",
@@ -27,7 +27,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f6fa2f70e1411bb185f22fcd908e74e48eb1ba2d/UGCFistV3/FistEquip.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e216a71f12cfdfce979ec60fa64db60b6c50103a/UGCFistV4/FistEquip.rbxm"
     },
     {
       "name": "Anim: Attack1",
@@ -36,7 +36,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f6fa2f70e1411bb185f22fcd908e74e48eb1ba2d/UGCFistV3/FistAttack1.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e216a71f12cfdfce979ec60fa64db60b6c50103a/UGCFistV4/FistAttack1.rbxm"
     },
     {
       "name": "Anim: Attack2",
@@ -45,7 +45,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f6fa2f70e1411bb185f22fcd908e74e48eb1ba2d/UGCFistV3/FistAttack2.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e216a71f12cfdfce979ec60fa64db60b6c50103a/UGCFistV4/FistAttack2.rbxm"
     },
     {
       "name": "Anim: Inspect",
@@ -54,7 +54,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f6fa2f70e1411bb185f22fcd908e74e48eb1ba2d/UGCFistV3/FistInspect.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e216a71f12cfdfce979ec60fa64db60b6c50103a/UGCFistV4/FistInspect.rbxm"
     },
     {
       "name": "Anim: Sprint",
@@ -63,7 +63,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f6fa2f70e1411bb185f22fcd908e74e48eb1ba2d/UGCFistV3/FistSprint.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e216a71f12cfdfce979ec60fa64db60b6c50103a/UGCFistV4/FistSprint.rbxm"
     },
     {
       "name": "Icon menu",
