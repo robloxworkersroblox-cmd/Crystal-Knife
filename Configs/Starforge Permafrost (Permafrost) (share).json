@@ -1,0 +1,72 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Starforge Permafrost",
+      "replace_ids": [
+        96854747258539
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b8b116277126b557db35cd22831e75e9f4fd885d/StarforgePermafrost/StarPerma.mesh"
+    },
+    {
+      "name": "Magazine",
+      "replace_ids": [
+        98337717121810
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 71479762606295
+    },
+    {
+      "name": "Magazine glow",
+      "replace_ids": [
+        112787864961987
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 92194255569926
+    },
+    {
+      "name": "Hide old parts",
+      "replace_ids": [
+        74261511836135,
+        81714027524108,
+        90442068177834,
+        105661389666794,
+        118539663828527,
+        76148422441785
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        78468628083590
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 125277951481670
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        74353733133888,
+        112007420940132
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 105290041968367
+    },
+    {
+      "name": "Starforge shot sound",
+      "replace_ids": [
+        100912632191313
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 115754385002046
+    }
+  ]
+}
