@@ -1,0 +1,62 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Arch shield and wings",
+      "replace_ids": [
+        111319295872696
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@511b23358597e385450368a457dba195e609d050/Archchel/ArchchelDark.mesh"
+    },
+    {
+      "name": "Green glow parts",
+      "replace_ids": [
+        125258747465100
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@511b23358597e385450368a457dba195e609d050/Archchel/ArchchelGlow.mesh"
+    },
+    {
+      "name": "Arch detonator",
+      "replace_ids": [
+        123563845986019
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@511b23358597e385450368a457dba195e609d050/Archchel/ArchchelDetonator.mesh"
+    },
+    {
+      "name": "Hide old satchel parts",
+      "replace_ids": [
+        138805549853994,
+        104440368867933,
+        129504437671598,
+        129357957202626,
+        87546390135975
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        132559258532984
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@511b23358597e385450368a457dba195e609d050/Archchel/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        82237471151891,
+        99042007892528
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@511b23358597e385450368a457dba195e609d050/Archchel/IconHotbar.png"
+    }
+  ]
+}
