@@ -1,0 +1,62 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Laser Pistol",
+      "replace_ids": [
+        14242054178
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0bd0f955b32175bb56bfa2918d5e03dce70de017/RetroSet/LaserPistol.mesh"
+    },
+    {
+      "name": "Energy cell",
+      "replace_ids": [
+        14242054035
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0bd0f955b32175bb56bfa2918d5e03dce70de017/RetroSet/LaserCell.mesh"
+    },
+    {
+      "name": "Hide old revolver parts",
+      "replace_ids": [
+        14002831630,
+        14002774305,
+        14002774206
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Laser sound",
+      "replace_ids": [
+        14417089046,
+        14417088974,
+        14417089152,
+        14417089307
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 130113322
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        14020829500
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0bd0f955b32175bb56bfa2918d5e03dce70de017/RetroSet/LaserMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800299
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@0bd0f955b32175bb56bfa2918d5e03dce70de017/RetroSet/LaserHotbar.png"
+    }
+  ]
+}
