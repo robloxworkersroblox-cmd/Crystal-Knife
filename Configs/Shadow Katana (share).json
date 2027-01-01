@@ -1,0 +1,203 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Shadow Katana",
+      "replace_ids": [
+        13903792316
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9f9ab49153240b1da52a2b1e05fd95aea0491ae/ShadowKatana/ShadowKatana.mesh"
+    },
+    {
+      "name": "Hide old katana parts",
+      "replace_ids": [
+        13760790106,
+        13760790008
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13968137196
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9f9ab49153240b1da52a2b1e05fd95aea0491ae/ShadowKatana/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801158,
+        94254432866649
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9f9ab49153240b1da52a2b1e05fd95aea0491ae/ShadowKatana/IconHotbar.png"
+    },
+    {
+      "name": "Equip",
+      "replace_ids": [
+        13992707294
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 86296007010026
+    },
+    {
+      "name": "Idle",
+      "replace_ids": [
+        13992711211
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 97649815339773
+    },
+    {
+      "name": "Sprint",
+      "replace_ids": [
+        13992717984
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 113499660048703
+    },
+    {
+      "name": "Sprint 2",
+      "replace_ids": [
+        14069980959
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 113499660048703
+    },
+    {
+      "name": "Inspect",
+      "replace_ids": [
+        13992715669
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 80311683206206
+    },
+    {
+      "name": "Inspect rare",
+      "replace_ids": [
+        14411504784
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 83174820488706
+    },
+    {
+      "name": "Attack 1",
+      "replace_ids": [
+        13992724397
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 140639286289428
+    },
+    {
+      "name": "Attack 2",
+      "replace_ids": [
+        13992729204
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 93640391159216
+    },
+    {
+      "name": "Deflect idle",
+      "replace_ids": [
+        14761220206
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 123293403148826
+    },
+    {
+      "name": "Deflect 1",
+      "replace_ids": [
+        14761234917
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 136354716301184
+    },
+    {
+      "name": "Deflect 2",
+      "replace_ids": [
+        14761221711
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 120567011479119
+    },
+    {
+      "name": "Deflect 3",
+      "replace_ids": [
+        14761223422
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 92502373956550
+    },
+    {
+      "name": "Deflect 4",
+      "replace_ids": [
+        14761225204
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 83541611040586
+    },
+    {
+      "name": "Deflect 5",
+      "replace_ids": [
+        14761232380
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 92773106977434
+    },
+    {
+      "name": "Sound swing 1",
+      "replace_ids": [
+        14000023581
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 86510987016114
+    },
+    {
+      "name": "Sound swing 2",
+      "replace_ids": [
+        14000023392
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 86510987016114
+    },
+    {
+      "name": "Sound deflect",
+      "replace_ids": [
+        14798337918
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 116868301514983
+    },
+    {
+      "name": "Sound inspect",
+      "replace_ids": [
+        14000093824
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 137232955524669
+    }
+  ]
+}
