@@ -8,7 +8,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@257b1f40288ecf010bba71bff1527491440c3d95/VoidFists/VoidFist.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e3f8f30f007f27900a78d2980904f0e1df310dc3/VoidFistsV2/VoidFist.mesh"
     },
     {
       "name": "Icon menu",
@@ -17,7 +17,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@257b1f40288ecf010bba71bff1527491440c3d95/VoidFists/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e3f8f30f007f27900a78d2980904f0e1df310dc3/VoidFistsV2/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -27,7 +27,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@257b1f40288ecf010bba71bff1527491440c3d95/VoidFists/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e3f8f30f007f27900a78d2980904f0e1df310dc3/VoidFistsV2/IconHotbar.png"
     },
     {
       "name": "Punch sound",
