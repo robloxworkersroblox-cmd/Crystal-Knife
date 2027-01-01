@@ -1,0 +1,44 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Timebomb",
+      "replace_ids": [
+        102919828461258
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c0795a3aa5141b0ea9113ac5280e9807c537c16b/RetroSet/Timebomb.mesh"
+    },
+    {
+      "name": "Hide old grenade parts",
+      "replace_ids": [
+        82199642795777,
+        14246425725,
+        101789865262582,
+        124620000165506,
+        103443089323686
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        14526777692
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c0795a3aa5141b0ea9113ac5280e9807c537c16b/RetroSet/BombMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801411,
+        132057045886696
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@c0795a3aa5141b0ea9113ac5280e9807c537c16b/RetroSet/BombHotbar.png"
+    }
+  ]
+}
