@@ -1,13 +1,13 @@
 {
   "replacement_rules": [
     {
-      "name": "Party Blower",
+      "name": "Party Blowout",
       "replace_ids": [
         70528849669897
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e806b17cfe1e847b9e26ea2747b1d750f577784d/PartyBlower/PartyBlower.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fe240dbe656f42a3316e155ec8d336346fd7b6ab/PartyBlowout/PartyBlowout.mesh"
     },
     {
       "name": "Hide old horn",
@@ -24,7 +24,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e806b17cfe1e847b9e26ea2747b1d750f577784d/PartyBlower/blow.mp3"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fe240dbe656f42a3316e155ec8d336346fd7b6ab/PartyBlowout/blow.mp3"
     },
     {
       "name": "Icon menu",
@@ -33,7 +33,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e806b17cfe1e847b9e26ea2747b1d750f577784d/PartyBlower/iconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fe240dbe656f42a3316e155ec8d336346fd7b6ab/PartyBlowout/iconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -43,7 +43,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@e806b17cfe1e847b9e26ea2747b1d750f577784d/PartyBlower/iconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fe240dbe656f42a3316e155ec8d336346fd7b6ab/PartyBlowout/iconHotbar.png"
     }
   ]
 }
