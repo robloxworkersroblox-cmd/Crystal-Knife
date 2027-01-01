@@ -1,0 +1,72 @@
+{
+  "replacement_rules": [
+    {
+      "name": "DIY Keyper",
+      "replace_ids": [
+        13188893017
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@8ccb8d1d22127ee1c11034a726361ff1560dad5f/DiyKeyper/DiyKeyper.mesh"
+    },
+    {
+      "name": "Magazine",
+      "replace_ids": [
+        13188892532
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@8ccb8d1d22127ee1c11034a726361ff1560dad5f/DiyKeyper/DiyKpMag.mesh"
+    },
+    {
+      "name": "Bolt",
+      "replace_ids": [
+        13188892855
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@8ccb8d1d22127ee1c11034a726361ff1560dad5f/DiyKeyper/DiyKpBolt.mesh"
+    },
+    {
+      "name": "Bullet",
+      "replace_ids": [
+        14002915797
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@8ccb8d1d22127ee1c11034a726361ff1560dad5f/DiyKeyper/DiyKpBullet.mesh"
+    },
+    {
+      "name": "Hide old sniper parts",
+      "replace_ids": [
+        13188893310,
+        13188892761,
+        14774727092,
+        13188893115,
+        14778413014,
+        13188892651
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583098
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@8ccb8d1d22127ee1c11034a726361ff1560dad5f/DiyKeyper/iconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160799574,
+        132853334508822
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@8ccb8d1d22127ee1c11034a726361ff1560dad5f/DiyKeyper/iconHotbar.png"
+    }
+  ]
+}
