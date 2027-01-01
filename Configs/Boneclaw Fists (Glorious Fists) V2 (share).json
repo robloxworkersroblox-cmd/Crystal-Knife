@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6ad9477fc45078101774ab095818c096e87f6dda/BoneclawGlorious/Claws.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5534930082e9d0dfdb14f9b722cff975ea9cbc2a/BoneclawGloriousV2/Claws.mesh"
     },
     {
       "name": "Hide glorious cuff",
@@ -26,7 +26,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6ad9477fc45078101774ab095818c096e87f6dda/BoneclawGlorious/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5534930082e9d0dfdb14f9b722cff975ea9cbc2a/BoneclawGloriousV2/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -35,7 +35,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6ad9477fc45078101774ab095818c096e87f6dda/BoneclawGlorious/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@5534930082e9d0dfdb14f9b722cff975ea9cbc2a/BoneclawGloriousV2/IconHotbar.png"
     }
   ]
 }
