@@ -1,0 +1,176 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Riptide",
+      "replace_ids": [
+        13903792316
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@7e95182e6fb67f9e2d2c8e3f597db30b7702ec68/RiptideKatana/Riptide.mesh"
+    },
+    {
+      "name": "Hide old katana parts",
+      "replace_ids": [
+        13760790106,
+        13760790008
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13968137196
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 92795187640191
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801158,
+        94254432866649
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 136245206320139
+    },
+    {
+      "name": "Swing sound",
+      "replace_ids": [
+        14000023581
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118319832364364
+    },
+    {
+      "name": "Equip",
+      "replace_ids": [
+        13992707294
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 77096550681050
+    },
+    {
+      "name": "Idle",
+      "replace_ids": [
+        13992711211
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 111194880127618
+    },
+    {
+      "name": "Sprint",
+      "replace_ids": [
+        13992717984
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 91275072435820
+    },
+    {
+      "name": "Sprint 2",
+      "replace_ids": [
+        14069980959
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 91275072435820
+    },
+    {
+      "name": "Inspect",
+      "replace_ids": [
+        13992715669
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 140473852199966
+    },
+    {
+      "name": "Inspect rare",
+      "replace_ids": [
+        14411504784
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 130798346363525
+    },
+    {
+      "name": "Attack 1",
+      "replace_ids": [
+        13992724397
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 135568679262740
+    },
+    {
+      "name": "Attack 2",
+      "replace_ids": [
+        13992729204
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108599900012367
+    },
+    {
+      "name": "Deflect idle",
+      "replace_ids": [
+        14761220206
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 75381142568185
+    },
+    {
+      "name": "Deflect 1",
+      "replace_ids": [
+        14761234917
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 137002111895907
+    },
+    {
+      "name": "Deflect 2",
+      "replace_ids": [
+        14761221711
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 122933360020674
+    },
+    {
+      "name": "Deflect 3",
+      "replace_ids": [
+        14761223422
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 84363873883173
+    },
+    {
+      "name": "Deflect 4",
+      "replace_ids": [
+        14761225204
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 132079943418107
+    },
+    {
+      "name": "Deflect 5",
+      "replace_ids": [
+        14761232380
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 127119144354477
+    }
+  ]
+}
