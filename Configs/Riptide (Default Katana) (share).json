@@ -1,0 +1,50 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Riptide",
+      "replace_ids": [
+        13903792316
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@7f915731814b06fa0093b81cea90f7fdf023d3b0/RiptideKatana/Riptide.mesh"
+    },
+    {
+      "name": "Hide old katana parts",
+      "replace_ids": [
+        13760790106,
+        13760790008
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13968137196
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 92795187640191
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801158,
+        94254432866649
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 136245206320139
+    },
+    {
+      "name": "Swing sound",
+      "replace_ids": [
+        14000023581
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118319832364364
+    }
+  ]
+}
