@@ -1,0 +1,44 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Boneclaw grenade",
+      "replace_ids": [
+        102919828461258
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b5c96907cd7a3ee7cd373870d0066fc506a4ff6/BoneclawSet/BoneNade.mesh"
+    },
+    {
+      "name": "Hide old grenade parts",
+      "replace_ids": [
+        82199642795777,
+        14246425725,
+        101789865262582,
+        124620000165506,
+        103443089323686
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        14526777692
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b5c96907cd7a3ee7cd373870d0066fc506a4ff6/BoneclawSet/NadeMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801411,
+        132057045886696
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b5c96907cd7a3ee7cd373870d0066fc506a4ff6/BoneclawSet/NadeHotbar.png"
+    }
+  ]
+}

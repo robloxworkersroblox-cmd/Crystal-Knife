@@ -1,0 +1,63 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Boneclaw handgun",
+      "replace_ids": [
+        12613248534
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b5c96907cd7a3ee7cd373870d0066fc506a4ff6/BoneclawSet/BoneGun.mesh"
+    },
+    {
+      "name": "Boneclaw slide",
+      "replace_ids": [
+        12613248825
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b5c96907cd7a3ee7cd373870d0066fc506a4ff6/BoneclawSet/BoneSlide.mesh"
+    },
+    {
+      "name": "Boneclaw magazine",
+      "replace_ids": [
+        12613247957
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b5c96907cd7a3ee7cd373870d0066fc506a4ff6/BoneclawSet/BoneGunMag.mesh"
+    },
+    {
+      "name": "Hide old handgun parts",
+      "replace_ids": [
+        12613247736,
+        12613247490,
+        12613247082,
+        12613246882,
+        13189734130,
+        12613248221
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583693
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b5c96907cd7a3ee7cd373870d0066fc506a4ff6/BoneclawSet/GunMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801282,
+        113347796650411
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b5c96907cd7a3ee7cd373870d0066fc506a4ff6/BoneclawSet/GunHotbar.png"
+    }
+  ]
+}

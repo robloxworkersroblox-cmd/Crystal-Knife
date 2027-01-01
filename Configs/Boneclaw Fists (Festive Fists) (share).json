@@ -1,0 +1,41 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Boneclaw fists",
+      "replace_ids": [
+        86195134801688
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b5c96907cd7a3ee7cd373870d0066fc506a4ff6/BoneclawSet/BoneFist.mesh"
+    },
+    {
+      "name": "Hide festive lights and wire",
+      "replace_ids": [
+        112249900602211,
+        77062821114462,
+        80541967794208
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        98061476050478
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b5c96907cd7a3ee7cd373870d0066fc506a4ff6/BoneclawSet/FistMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        102757458529795
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b5c96907cd7a3ee7cd373870d0066fc506a4ff6/BoneclawSet/FistHotbar.png"
+    }
+  ]
+}
