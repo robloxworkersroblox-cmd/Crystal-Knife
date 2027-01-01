@@ -1,0 +1,89 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Toy Sniper",
+      "replace_ids": [
+        13188893017
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/ToySniper.mesh"
+    },
+    {
+      "name": "Magazine",
+      "replace_ids": [
+        13188892532
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/ToySniperMag.mesh"
+    },
+    {
+      "name": "Bolt",
+      "replace_ids": [
+        13188892855
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/ToySniperBolt.mesh"
+    },
+    {
+      "name": "Bolt handle",
+      "replace_ids": [
+        13188893310
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/ToySniperHandle.mesh"
+    },
+    {
+      "name": "Foam dart bullet",
+      "replace_ids": [
+        14002915797
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/ToySniperDart.mesh"
+    },
+    {
+      "name": "Hide old sniper parts",
+      "replace_ids": [
+        13188892761,
+        14774727092,
+        13188893115,
+        14778413014,
+        13188892651
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583098
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/SniperMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160799574,
+        132853334508822
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/SniperHotbar.png"
+    },
+    {
+      "name": "Soft shot sound",
+      "replace_ids": [
+        13270206222
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 11900833
+    }
+  ]
+}

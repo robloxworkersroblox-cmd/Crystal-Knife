@@ -1,0 +1,78 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Toy Burst",
+      "replace_ids": [
+        13236207230
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/ToyBurst.mesh"
+    },
+    {
+      "name": "Magazine",
+      "replace_ids": [
+        13236206914
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/ToyBurstMag.mesh"
+    },
+    {
+      "name": "Hide old burst parts",
+      "replace_ids": [
+        13236207101,
+        13236207177,
+        13236206962
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13482243466
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/BurstMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801983,
+        98231967024816
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9fee47d0fd5d675cfe8c39aec64bd4c7358572c/ToyGuns/BurstHotbar.png"
+    },
+    {
+      "name": "Soft shot sound",
+      "replace_ids": [
+        13087362838
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 11900833
+    },
+    {
+      "name": "Soft reload sound 1",
+      "replace_ids": [
+        13458222107
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17092563907
+    },
+    {
+      "name": "Soft reload sound 2",
+      "replace_ids": [
+        13236686565
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17092563737
+    }
+  ]
+}
