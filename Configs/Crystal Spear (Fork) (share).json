@@ -1,0 +1,59 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Crystal spear",
+      "replace_ids": [
+        97452908699215
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@04f5714ea601e82bc38e318edc5bd54a4d6829e8/CrystalSpear/CrystalSpear.mesh"
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        99666359128492
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@04f5714ea601e82bc38e318edc5bd54a4d6829e8/CrystalSpear/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        105821360943308
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@04f5714ea601e82bc38e318edc5bd54a4d6829e8/CrystalSpear/IconHotbar.png"
+    },
+    {
+      "name": "Attack sounds",
+      "replace_ids": [
+        117634080761694,
+        119713534712313,
+        105025971160103
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118748685078128
+    },
+    {
+      "name": "Equip sound",
+      "replace_ids": [
+        13158735106
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 134472359434980
+    },
+    {
+      "name": "Remove metal draw sound",
+      "replace_ids": [
+        13160326139
+      ],
+      "mode": "id",
+      "enabled": true
+    }
+  ]
+}
