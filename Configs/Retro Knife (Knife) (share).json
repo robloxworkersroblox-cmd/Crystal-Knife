@@ -1,0 +1,41 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Retro Knife",
+      "replace_ids": [
+        12482022363
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3b571f3c45364b391d4c83c6e9ca4b935ccc82a8/RetroSet/RetroKnife.mesh"
+    },
+    {
+      "name": "Hide old guard and grip",
+      "replace_ids": [
+        12482022259,
+        12482022430
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583583
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3b571f3c45364b391d4c83c6e9ca4b935ccc82a8/RetroSet/KnifeMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800983,
+        86335100734691
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3b571f3c45364b391d4c83c6e9ca4b935ccc82a8/RetroSet/KnifeHotbar.png"
+    }
+  ]
+}
