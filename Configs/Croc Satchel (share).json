@@ -1,0 +1,51 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Croc body",
+      "replace_ids": [
+        111319295872696
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f997adddcf80ab1543ff4d7ce5d29e314dd0758/CrocSet/CrocSatchel.mesh"
+    },
+    {
+      "name": "Croc eyes, teeth and claws",
+      "replace_ids": [
+        125258747465100
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f997adddcf80ab1543ff4d7ce5d29e314dd0758/CrocSet/CrocGlow.mesh"
+    },
+    {
+      "name": "Hide old satchel parts",
+      "replace_ids": [
+        138805549853994,
+        104440368867933,
+        129504437671598
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        132559258532984
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f997adddcf80ab1543ff4d7ce5d29e314dd0758/CrocSet/SatchelMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        82237471151891,
+        99042007892528
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f997adddcf80ab1543ff4d7ce5d29e314dd0758/CrocSet/SatchelHotbar.png"
+    }
+  ]
+}
