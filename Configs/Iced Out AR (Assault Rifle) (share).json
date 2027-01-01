@@ -1,0 +1,53 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Iced Out AR",
+      "replace_ids": [
+        12613283569
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@47b499541fbc33e948d6248c23ab1d64201b1306/TsnSet3/IcedAR.mesh"
+    },
+    {
+      "name": "Iced magazine",
+      "replace_ids": [
+        12613284529
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@47b499541fbc33e948d6248c23ab1d64201b1306/TsnSet3/IcedMag.mesh"
+    },
+    {
+      "name": "Hide old rifle parts",
+      "replace_ids": [
+        12613284249,
+        12613284036,
+        14652718299,
+        12613284768,
+        12613283355
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197584241
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@47b499541fbc33e948d6248c23ab1d64201b1306/TsnSet3/IcedMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160682738,
+        101393097640802
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@47b499541fbc33e948d6248c23ab1d64201b1306/TsnSet3/IcedHotbar.png"
+    }
+  ]
+}
