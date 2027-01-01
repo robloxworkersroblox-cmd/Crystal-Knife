@@ -1,0 +1,41 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Gasoline can and lighter",
+      "replace_ids": [
+        14515234161
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ec0d29fba10bf4cff26a747381cd5c37613789a0/GasolineMolotov/GasCan.mesh"
+    },
+    {
+      "name": "Hide bottle and cloth",
+      "replace_ids": [
+        14515234008,
+        14515393884
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        83303332331234
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ec0d29fba10bf4cff26a747381cd5c37613789a0/GasolineMolotov/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        109264750627289,
+        72190971541032
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ec0d29fba10bf4cff26a747381cd5c37613789a0/GasolineMolotov/IconHotbar.png"
+    }
+  ]
+}
