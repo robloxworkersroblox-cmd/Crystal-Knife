@@ -1,0 +1,41 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Claws",
+      "replace_ids": [
+        86806391690712
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ac7452e48fe8e9dfd5b67ee8974973f244e7f405/ArchGlorious/Claws.mesh"
+    },
+    {
+      "name": "Hide glorious cuff",
+      "replace_ids": [
+        116084934350794,
+        128920822768315,
+        90649799071023
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        72268337520152
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ac7452e48fe8e9dfd5b67ee8974973f244e7f405/ArchGlorious/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        112839297231399
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@ac7452e48fe8e9dfd5b67ee8974973f244e7f405/ArchGlorious/IconHotbar.png"
+    }
+  ]
+}
