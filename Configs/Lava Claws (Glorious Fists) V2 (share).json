@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fed4426778033e0d3d28ebc0f610f9dfbfe9cd8c/LavaGlorious/Claws.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6643378b1e2d027679671ce50563400e3bdc642e/LavaGloriousV2/Claws.mesh"
     },
     {
       "name": "Hide glorious cuff",
@@ -26,7 +26,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fed4426778033e0d3d28ebc0f610f9dfbfe9cd8c/LavaGlorious/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6643378b1e2d027679671ce50563400e3bdc642e/LavaGloriousV2/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -35,7 +35,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@fed4426778033e0d3d28ebc0f610f9dfbfe9cd8c/LavaGlorious/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6643378b1e2d027679671ce50563400e3bdc642e/LavaGloriousV2/IconHotbar.png"
     }
   ]
 }
