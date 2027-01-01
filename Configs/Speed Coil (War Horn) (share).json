@@ -1,0 +1,40 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Speed Coil",
+      "replace_ids": [
+        70528849669897
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c5903543d05712b0ad09d4c863b484d0507153b/RetroSet/SpeedCoil.mesh"
+    },
+    {
+      "name": "Hide old horn",
+      "replace_ids": [
+        70494501482896
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        97997387092919
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c5903543d05712b0ad09d4c863b484d0507153b/RetroSet/CoilMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        104600246515190,
+        98364412304002
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c5903543d05712b0ad09d4c863b484d0507153b/RetroSet/CoilHotbar.png"
+    }
+  ]
+}
