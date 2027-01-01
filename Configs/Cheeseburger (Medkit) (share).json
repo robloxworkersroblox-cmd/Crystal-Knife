@@ -1,0 +1,69 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Cheeseburger",
+      "replace_ids": [
+        13398409251
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dd1dc71365594a57b081889b989a0e03ddce67fb/RetroSet/BurgerBottom.mesh"
+    },
+    {
+      "name": "Top bun",
+      "replace_ids": [
+        13398409399
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dd1dc71365594a57b081889b989a0e03ddce67fb/RetroSet/BurgerTop.mesh"
+    },
+    {
+      "name": "Hide old medkit parts",
+      "replace_ids": [
+        13398409557,
+        13398409605,
+        13398409659,
+        13398409487,
+        13398409326,
+        13398409181,
+        13398367408,
+        13398367308,
+        13398351358,
+        13398351226,
+        16823034404
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Eating sound",
+      "replace_ids": [
+        13505411414,
+        17123622923
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18128896325
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13717497368
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dd1dc71365594a57b081889b989a0e03ddce67fb/RetroSet/BurgerMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800734,
+        113536105409271
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@dd1dc71365594a57b081889b989a0e03ddce67fb/RetroSet/BurgerHotbar.png"
+    }
+  ]
+}
