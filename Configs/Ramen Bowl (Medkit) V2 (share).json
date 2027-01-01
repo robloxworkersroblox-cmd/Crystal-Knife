@@ -46,6 +46,25 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b9ce604d80f833428665749d8c2e414377525614/RamenBowl/IconHotbar.png"
+    },
+    {
+      "name": "Slurp sound",
+      "replace_ids": [
+        13505411414,
+        17123622923
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 140497591831738
+    },
+    {
+      "name": "Eating sound",
+      "replace_ids": [
+        13505411336
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18128896325
     }
   ]
 }
