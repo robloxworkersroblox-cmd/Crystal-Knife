@@ -1,0 +1,51 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Perfume bottle and pump",
+      "replace_ids": [
+        17249768747
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@154367f52e1eab520b6cfc357ccb9c87d3f046a3/SweetScent/SweetBody.mesh"
+    },
+    {
+      "name": "Glowing heart",
+      "replace_ids": [
+        17249769058
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@154367f52e1eab520b6cfc357ccb9c87d3f046a3/SweetScent/SweetGlow.mesh"
+    },
+    {
+      "name": "Hide old exogun parts",
+      "replace_ids": [
+        17249768836,
+        17249769159,
+        17249768962
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        17344797370
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@154367f52e1eab520b6cfc357ccb9c87d3f046a3/SweetScent/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17344796376,
+        88192617023871
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@154367f52e1eab520b6cfc357ccb9c87d3f046a3/SweetScent/IconHotbar.png"
+    }
+  ]
+}
