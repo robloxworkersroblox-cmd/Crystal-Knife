@@ -136,15 +136,6 @@
       "mode": "id",
       "enabled": true,
       "with_id": 140497591831738
-    },
-    {
-      "name": "Inspect eating sound",
-      "replace_ids": [
-        13456860578
-      ],
-      "mode": "id",
-      "enabled": true,
-      "with_id": 18128896325
     }
   ]
 }
