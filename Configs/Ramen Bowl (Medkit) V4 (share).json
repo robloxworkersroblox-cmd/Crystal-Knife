@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a018f9526143dd1bdf9daffc61358643d3e4f7e5/RamenBowlV3/RamenBowlV3.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@df3bc7fda8aabe914788ad59e7d530b666373fc5/RamenBowlV4/RamenBowlV3.mesh"
     },
     {
       "name": "Chopsticks",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a018f9526143dd1bdf9daffc61358643d3e4f7e5/RamenBowlV3/RamenSticks.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@df3bc7fda8aabe914788ad59e7d530b666373fc5/RamenBowlV4/RamenSticks.mesh"
     },
     {
       "name": "Hide old medkit parts",
@@ -43,7 +43,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a018f9526143dd1bdf9daffc61358643d3e4f7e5/RamenBowlV3/IconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@df3bc7fda8aabe914788ad59e7d530b666373fc5/RamenBowlV4/IconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -53,7 +53,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a018f9526143dd1bdf9daffc61358643d3e4f7e5/RamenBowlV3/IconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@df3bc7fda8aabe914788ad59e7d530b666373fc5/RamenBowlV4/IconHotbar.png"
     },
     {
       "name": "Slurp sound",
@@ -81,7 +81,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a018f9526143dd1bdf9daffc61358643d3e4f7e5/RamenBowlV3/RamenEquip.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@df3bc7fda8aabe914788ad59e7d530b666373fc5/RamenBowlV4/RamenEquip.rbxm"
     },
     {
       "name": "Anim: Idle",
@@ -90,7 +90,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a018f9526143dd1bdf9daffc61358643d3e4f7e5/RamenBowlV3/RamenIdle.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@df3bc7fda8aabe914788ad59e7d530b666373fc5/RamenBowlV4/RamenIdle.rbxm"
     },
     {
       "name": "Anim: Sprint",
@@ -99,7 +99,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a018f9526143dd1bdf9daffc61358643d3e4f7e5/RamenBowlV3/RamenSprint.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@df3bc7fda8aabe914788ad59e7d530b666373fc5/RamenBowlV4/RamenSprint.rbxm"
     },
     {
       "name": "Anim: Inspect",
@@ -108,7 +108,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a018f9526143dd1bdf9daffc61358643d3e4f7e5/RamenBowlV3/RamenInspect.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@df3bc7fda8aabe914788ad59e7d530b666373fc5/RamenBowlV4/RamenInspect.rbxm"
     },
     {
       "name": "Anim: Use",
@@ -117,7 +117,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a018f9526143dd1bdf9daffc61358643d3e4f7e5/RamenBowlV3/RamenUse.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@df3bc7fda8aabe914788ad59e7d530b666373fc5/RamenBowlV4/RamenUse.rbxm"
     },
     {
       "name": "Anim: UseQuick",
@@ -126,7 +126,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@a018f9526143dd1bdf9daffc61358643d3e4f7e5/RamenBowlV3/RamenUseQuick.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@df3bc7fda8aabe914788ad59e7d530b666373fc5/RamenBowlV4/RamenUseQuick.rbxm"
     }
   ]
 }
