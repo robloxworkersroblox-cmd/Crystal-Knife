@@ -1,0 +1,41 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Arch claws right hand",
+      "replace_ids": [
+        12307583853
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@97e1fb4e851ff4fa2b8ff4feffc31dbc6aced1d7/ArchClawsV2/ArchClawsRight.mesh"
+    },
+    {
+      "name": "Arch claws left hand",
+      "replace_ids": [
+        12307734932
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@97e1fb4e851ff4fa2b8ff4feffc31dbc6aced1d7/ArchClawsV2/ArchClawsLeft.mesh"
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        16560051320
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@97e1fb4e851ff4fa2b8ff4feffc31dbc6aced1d7/ArchClawsV2/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160801745,
+        99106504223200
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@97e1fb4e851ff4fa2b8ff4feffc31dbc6aced1d7/ArchClawsV2/IconHotbar.png"
+    }
+  ]
+}

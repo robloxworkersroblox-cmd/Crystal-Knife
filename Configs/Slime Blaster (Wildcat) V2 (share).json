@@ -1,0 +1,78 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Slime Blaster",
+      "replace_ids": [
+        83884702080665
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@afbceb86fac057ff31b122082a2874f5de90d486/SlimeBlasterV2/SlimeBody.mesh"
+    },
+    {
+      "name": "Front handle magazine",
+      "replace_ids": [
+        85569047699564
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@afbceb86fac057ff31b122082a2874f5de90d486/SlimeBlasterV2/SlimeMag.mesh"
+    },
+    {
+      "name": "Hide old wildcat parts",
+      "replace_ids": [
+        131204076200915,
+        75392286602848,
+        95562281570535,
+        83070615292783
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        124155708481848
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@afbceb86fac057ff31b122082a2874f5de90d486/SlimeBlasterV2/IconMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        77401164737509,
+        75811955088086
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@afbceb86fac057ff31b122082a2874f5de90d486/SlimeBlasterV2/IconHotbar.png"
+    },
+    {
+      "name": "Water shot 1",
+      "replace_ids": [
+        72815891526849
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17812566721
+    },
+    {
+      "name": "Water shot 2",
+      "replace_ids": [
+        134260292117186
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17812566584
+    },
+    {
+      "name": "Remove old shot sound",
+      "replace_ids": [
+        101461115963186
+      ],
+      "mode": "id",
+      "enabled": true
+    }
+  ]
+}
