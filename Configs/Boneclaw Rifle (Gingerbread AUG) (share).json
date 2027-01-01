@@ -1,0 +1,73 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Boneclaw Rifle",
+      "replace_ids": [
+        129656038820617
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d60778ccab74f9db8126606cc2d48dde10b8e687/BoneclawRifle/BoneclawRifle.mesh"
+    },
+    {
+      "name": "Boneclaw magazine",
+      "replace_ids": [
+        126490150677894
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@d60778ccab74f9db8126606cc2d48dde10b8e687/BoneclawRifle/BoneclawMag.mesh"
+    },
+    {
+      "name": "Hide old parts",
+      "replace_ids": [
+        131022132953390,
+        125443310882434,
+        102651029610399,
+        73187908499098,
+        98143056567297,
+        128852699347810,
+        74457743204743,
+        125340820601888
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        108476862508992
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 116725320040796
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        85584922619813
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 100015754284323
+    },
+    {
+      "name": "Sound shoot 1",
+      "replace_ids": [
+        17662574783
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 111386960247596
+    },
+    {
+      "name": "Sound shoot 2",
+      "replace_ids": [
+        18764343961
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 104731232227748
+    }
+  ]
+}
