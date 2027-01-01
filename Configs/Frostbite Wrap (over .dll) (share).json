@@ -1,0 +1,13 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Frostbite wrap",
+      "replace_ids": [
+        107259384430822
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6408f5180c3b0c33afab8a53d8cd2277a4716fb8/FrostbiteWrap/Frostbite.png"
+    }
+  ]
+}
