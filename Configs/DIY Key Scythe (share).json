@@ -1,0 +1,40 @@
+{
+  "replacement_rules": [
+    {
+      "name": "DIY key scythe",
+      "replace_ids": [
+        13753170814
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@28e063cd0e05ed66fb660452e982a9cc38bd04e4/DiyKeySet/DiyScythe.mesh"
+    },
+    {
+      "name": "Hide old blade",
+      "replace_ids": [
+        13753170893
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13834995858
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@28e063cd0e05ed66fb660452e982a9cc38bd04e4/DiyKeySet/ScytheMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160800186,
+        129311929685726
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@28e063cd0e05ed66fb660452e982a9cc38bd04e4/DiyKeySet/ScytheHotbar.png"
+    }
+  ]
+}
