@@ -1,0 +1,90 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Hide festive lights and wire",
+      "replace_ids": [
+        86195134801688,
+        112249900602211,
+        77062821114462,
+        80541967794208
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Anim: Idle",
+      "replace_ids": [
+        12557500357
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4f67f6bef25f6ca7f7205fb1dea6cb711804875a/UGCFistV2/FistIdle.rbxm"
+    },
+    {
+      "name": "Anim: Equip",
+      "replace_ids": [
+        12557487419
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4f67f6bef25f6ca7f7205fb1dea6cb711804875a/UGCFistV2/FistEquip.rbxm"
+    },
+    {
+      "name": "Anim: Attack1",
+      "replace_ids": [
+        12557515008
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4f67f6bef25f6ca7f7205fb1dea6cb711804875a/UGCFistV2/FistAttack1.rbxm"
+    },
+    {
+      "name": "Anim: Attack2",
+      "replace_ids": [
+        12557516966
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4f67f6bef25f6ca7f7205fb1dea6cb711804875a/UGCFistV2/FistAttack2.rbxm"
+    },
+    {
+      "name": "Anim: Inspect",
+      "replace_ids": [
+        12557511090
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4f67f6bef25f6ca7f7205fb1dea6cb711804875a/UGCFistV2/FistInspect.rbxm"
+    },
+    {
+      "name": "Anim: Sprint",
+      "replace_ids": [
+        12644426893
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@4f67f6bef25f6ca7f7205fb1dea6cb711804875a/UGCFistV2/FistSprint.rbxm"
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        98061476050478,
+        16560051320
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 78704206164484
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        102757458529795,
+        17160801745,
+        99106504223200
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 109585706680035
+    }
+  ]
+}
