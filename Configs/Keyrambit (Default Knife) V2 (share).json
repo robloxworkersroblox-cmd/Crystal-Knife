@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b63d8da6dc4327748856efad4d113227601ecb9a/KeyrambitDefaultKnife/Keyrambit.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cc308bc81fb8c91562a6e2f7e6150db15170d578/KeyrambitDefaultKnifeV2/Keyrambit.mesh"
     },
     {
       "name": "Hide guard and grip",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b63d8da6dc4327748856efad4d113227601ecb9a/KeyrambitDefaultKnife/KeyEquip.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cc308bc81fb8c91562a6e2f7e6150db15170d578/KeyrambitDefaultKnifeV2/KeyEquip.rbxm"
     },
     {
       "name": "Anim: Idle",
@@ -34,7 +34,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b63d8da6dc4327748856efad4d113227601ecb9a/KeyrambitDefaultKnife/KeyIdle.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cc308bc81fb8c91562a6e2f7e6150db15170d578/KeyrambitDefaultKnifeV2/KeyIdle.rbxm"
     },
     {
       "name": "Anim: Sprint",
@@ -43,7 +43,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b63d8da6dc4327748856efad4d113227601ecb9a/KeyrambitDefaultKnife/KeySprint.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cc308bc81fb8c91562a6e2f7e6150db15170d578/KeyrambitDefaultKnifeV2/KeySprint.rbxm"
     },
     {
       "name": "Anim: Inspect",
@@ -53,7 +53,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b63d8da6dc4327748856efad4d113227601ecb9a/KeyrambitDefaultKnife/KeyInspect.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cc308bc81fb8c91562a6e2f7e6150db15170d578/KeyrambitDefaultKnifeV2/KeyInspect.rbxm"
     },
     {
       "name": "Anim: Attack1",
@@ -62,7 +62,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b63d8da6dc4327748856efad4d113227601ecb9a/KeyrambitDefaultKnife/KeyAttack1.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cc308bc81fb8c91562a6e2f7e6150db15170d578/KeyrambitDefaultKnifeV2/KeyAttack1.rbxm"
     },
     {
       "name": "Anim: Attack2",
@@ -71,7 +71,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b63d8da6dc4327748856efad4d113227601ecb9a/KeyrambitDefaultKnife/KeyAttack2.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cc308bc81fb8c91562a6e2f7e6150db15170d578/KeyrambitDefaultKnifeV2/KeyAttack2.rbxm"
     },
     {
       "name": "Anim: HeavyAttack1",
@@ -80,7 +80,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b63d8da6dc4327748856efad4d113227601ecb9a/KeyrambitDefaultKnife/KeyHeavyAttack1.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cc308bc81fb8c91562a6e2f7e6150db15170d578/KeyrambitDefaultKnifeV2/KeyHeavyAttack1.rbxm"
     },
     {
       "name": "Anim: HeavyAttackHit",
@@ -89,7 +89,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b63d8da6dc4327748856efad4d113227601ecb9a/KeyrambitDefaultKnife/KeyHeavyAttackHit.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cc308bc81fb8c91562a6e2f7e6150db15170d578/KeyrambitDefaultKnifeV2/KeyHeavyAttackHit.rbxm"
     },
     {
       "name": "Equip sound",
