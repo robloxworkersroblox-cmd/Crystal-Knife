@@ -1,0 +1,42 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Balisong",
+      "replace_ids": [
+        85166039303292
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@9e365c09d710e5b65aa27fc578db10a6947d522f/BalisongPencil/BaliPencil.mesh"
+    },
+    {
+      "name": "Hide old pencil parts",
+      "replace_ids": [
+        97042702941502,
+        116723276788898,
+        99266754879173,
+        125674590013235
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        70869179257286
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 114825371645118
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        131450909376802
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 93303458333011
+    }
+  ]
+}
