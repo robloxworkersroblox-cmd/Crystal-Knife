@@ -1,0 +1,168 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Floating blade",
+      "replace_ids": [
+        105484822442247
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1c652bda34a2d3d2f329580d86ab23d3aa8ea0af/KeysawBladeFestive/KeyBladeV2.mesh"
+    },
+    {
+      "name": "Hide old buzzsaw parts",
+      "replace_ids": [
+        78776095491723,
+        135606933739203,
+        100148624749645,
+        76327510977871,
+        129793465574171,
+        127561223709052,
+        77588589682452,
+        125589469553544,
+        94766196247907,
+        81291839893649,
+        79235268028089,
+        86382271074324,
+        131126920545716
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        111566667788893
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1c652bda34a2d3d2f329580d86ab23d3aa8ea0af/KeysawBladeFestive/BladeMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        80811854818775
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1c652bda34a2d3d2f329580d86ab23d3aa8ea0af/KeysawBladeFestive/BladeHotbar.png"
+    },
+    {
+      "name": "Anim: Equip",
+      "replace_ids": [
+        104765805760754
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1c652bda34a2d3d2f329580d86ab23d3aa8ea0af/KeysawBladeFestive/BladeEquip.rbxm"
+    },
+    {
+      "name": "Anim: Idle",
+      "replace_ids": [
+        84690854234268
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1c652bda34a2d3d2f329580d86ab23d3aa8ea0af/KeysawBladeFestive/BladeIdle.rbxm"
+    },
+    {
+      "name": "Anim: Sprint",
+      "replace_ids": [
+        110960686996071
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1c652bda34a2d3d2f329580d86ab23d3aa8ea0af/KeysawBladeFestive/BladeSprint.rbxm"
+    },
+    {
+      "name": "Anim: Inspect",
+      "replace_ids": [
+        125038435858226
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1c652bda34a2d3d2f329580d86ab23d3aa8ea0af/KeysawBladeFestive/BladeInspect.rbxm"
+    },
+    {
+      "name": "Anim: Attack1",
+      "replace_ids": [
+        115238100942031
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1c652bda34a2d3d2f329580d86ab23d3aa8ea0af/KeysawBladeFestive/BladeAttack1.rbxm"
+    },
+    {
+      "name": "Anim: Attack2",
+      "replace_ids": [
+        106271546194776
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1c652bda34a2d3d2f329580d86ab23d3aa8ea0af/KeysawBladeFestive/BladeAttack2.rbxm"
+    },
+    {
+      "name": "Anim: HoldStart",
+      "replace_ids": [
+        72813856622105
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1c652bda34a2d3d2f329580d86ab23d3aa8ea0af/KeysawBladeFestive/BladeHoldStart.rbxm"
+    },
+    {
+      "name": "Anim: HoldLoop",
+      "replace_ids": [
+        71978100155149
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1c652bda34a2d3d2f329580d86ab23d3aa8ea0af/KeysawBladeFestive/BladeHoldLoop.rbxm"
+    },
+    {
+      "name": "Anim: HoldFinish",
+      "replace_ids": [
+        84141669226809
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@1c652bda34a2d3d2f329580d86ab23d3aa8ea0af/KeysawBladeFestive/BladeHoldFinish.rbxm"
+    },
+    {
+      "name": "Sound: swing",
+      "replace_ids": [
+        13682223944
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 93178963908825
+    },
+    {
+      "name": "Sound: hit",
+      "replace_ids": [
+        13682898881
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 96253147006478
+    },
+    {
+      "name": "Sound: equip 1",
+      "replace_ids": [
+        13645858825
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 100664516053133
+    },
+    {
+      "name": "Sound: equip 2",
+      "replace_ids": [
+        13645858977
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 71387264231358
+    }
+  ]
+}
