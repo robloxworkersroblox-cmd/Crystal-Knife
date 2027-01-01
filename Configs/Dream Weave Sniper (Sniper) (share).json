@@ -1,13 +1,13 @@
 {
   "replacement_rules": [
     {
-      "name": "Moon Sniper",
+      "name": "Dream Weave Sniper",
       "replace_ids": [
         13188893017
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b706b2c4a9cc76d2fbb3a58c2176c7f97cc92e52/MoonSniper/MoonSniper.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@40d639fa9265513223fc2fc43a8524c8dcb15024/DreamWeaveSniper/DreamSniper.mesh"
     },
     {
       "name": "Magazine",
@@ -16,7 +16,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b706b2c4a9cc76d2fbb3a58c2176c7f97cc92e52/MoonSniper/MoonMag.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@40d639fa9265513223fc2fc43a8524c8dcb15024/DreamWeaveSniper/DreamMag.mesh"
     },
     {
       "name": "Bolt",
@@ -25,7 +25,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b706b2c4a9cc76d2fbb3a58c2176c7f97cc92e52/MoonSniper/MoonBolt.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@40d639fa9265513223fc2fc43a8524c8dcb15024/DreamWeaveSniper/DreamBolt.mesh"
     },
     {
       "name": "Bolt handle",
@@ -34,7 +34,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b706b2c4a9cc76d2fbb3a58c2176c7f97cc92e52/MoonSniper/MoonHandle.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@40d639fa9265513223fc2fc43a8524c8dcb15024/DreamWeaveSniper/DreamHandle.mesh"
     },
     {
       "name": "Bullet",
@@ -43,7 +43,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b706b2c4a9cc76d2fbb3a58c2176c7f97cc92e52/MoonSniper/MoonBullet.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@40d639fa9265513223fc2fc43a8524c8dcb15024/DreamWeaveSniper/DreamBullet.mesh"
     },
     {
       "name": "Hide old sniper parts",
@@ -64,7 +64,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b706b2c4a9cc76d2fbb3a58c2176c7f97cc92e52/MoonSniper/iconMenu.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@40d639fa9265513223fc2fc43a8524c8dcb15024/DreamWeaveSniper/iconMenu.png"
     },
     {
       "name": "Icon hotbar",
@@ -74,7 +74,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b706b2c4a9cc76d2fbb3a58c2176c7f97cc92e52/MoonSniper/iconHotbar.png"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@40d639fa9265513223fc2fc43a8524c8dcb15024/DreamWeaveSniper/iconHotbar.png"
     }
   ]
 }
