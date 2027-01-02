@@ -47,6 +47,24 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f7e0fbba13f06ee882562b9740e3342cf22ec3ca/P628Wildcat/IconHotbar.png"
+    },
+    {
+      "name": "New sound shoot 1",
+      "replace_ids": [
+        72815891526849
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18764343961
+    },
+    {
+      "name": "New sound shoot 2",
+      "replace_ids": [
+        134260292117186
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17662574783
     }
   ]
 }

@@ -35,6 +35,24 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b88bf4af8d9c645dac446bd8dbb7df90312b7964/TsnSet3/JuiceHotbar.png"
+    },
+    {
+      "name": "New sound sip",
+      "replace_ids": [
+        73325703605178
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 140497591831738
+    },
+    {
+      "name": "New sound gulp",
+      "replace_ids": [
+        94406584083681
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18128896325
     }
   ]
 }

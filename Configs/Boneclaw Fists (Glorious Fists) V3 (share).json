@@ -36,6 +36,24 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@51eff0f196d7e938313352bd49a5bd342f24ae24/BoneclawGloriousV3/IconHotbar.png"
+    },
+    {
+      "name": "New sound punch",
+      "replace_ids": [
+        13160401062
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 92294990091839
+    },
+    {
+      "name": "New sound inspect",
+      "replace_ids": [
+        13160489311
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 90300689645572
     }
   ]
 }

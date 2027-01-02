@@ -46,6 +46,33 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@154367f52e1eab520b6cfc357ccb9c87d3f046a3/SweetScent/IconHotbar.png"
+    },
+    {
+      "name": "New sound spray",
+      "replace_ids": [
+        17266070755
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17812566721
+    },
+    {
+      "name": "New sound refill",
+      "replace_ids": [
+        17266070911
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17812566584
+    },
+    {
+      "name": "New sound equip",
+      "replace_ids": [
+        17266071099
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 98906484629283
     }
   ]
 }

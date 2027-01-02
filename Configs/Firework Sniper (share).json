@@ -75,6 +75,24 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@163ac7d0a50874ea736aa739cdf9383263a2c5ef/FireworkSniper/IconHotbar.png"
+    },
+    {
+      "name": "New sound firework shot",
+      "replace_ids": [
+        13270206222
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18763764974
+    },
+    {
+      "name": "New sound fuse on reload",
+      "replace_ids": [
+        13455229188
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 102922954546365
     }
   ]
 }

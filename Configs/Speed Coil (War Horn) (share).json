@@ -35,6 +35,15 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@6c5903543d05712b0ad09d4c863b484d0507153b/RetroSet/CoilHotbar.png"
+    },
+    {
+      "name": "New sound coil",
+      "replace_ids": [
+        73325703605178
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 99173388
     }
   ]
 }

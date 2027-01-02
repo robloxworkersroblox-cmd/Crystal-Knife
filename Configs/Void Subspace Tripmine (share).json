@@ -36,6 +36,15 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b10afd7c464a38095db715843d31f22271ea885d/VoidTripmine/IconHotbar.png"
+    },
+    {
+      "name": "New sound activate",
+      "replace_ids": [
+        11956590
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 112097244349559
     }
   ]
 }

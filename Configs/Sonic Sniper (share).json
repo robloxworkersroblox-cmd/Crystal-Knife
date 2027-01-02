@@ -1,0 +1,107 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Slipstream Sniper",
+      "replace_ids": [
+        13188893017
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b64fd0ad0c9d1a3bd5ef31a8d4d8111fe9bdf4c/Slipstream/SlipSniper.mesh"
+    },
+    {
+      "name": "Magazine",
+      "replace_ids": [
+        13188892532
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b64fd0ad0c9d1a3bd5ef31a8d4d8111fe9bdf4c/Slipstream/SlipMagazine.mesh"
+    },
+    {
+      "name": "Bolt",
+      "replace_ids": [
+        13188892855
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b64fd0ad0c9d1a3bd5ef31a8d4d8111fe9bdf4c/Slipstream/SlipBolt.mesh"
+    },
+    {
+      "name": "Bolt handle",
+      "replace_ids": [
+        13188893310
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b64fd0ad0c9d1a3bd5ef31a8d4d8111fe9bdf4c/Slipstream/SlipBoltHandle.mesh"
+    },
+    {
+      "name": "Bullet",
+      "replace_ids": [
+        14002915797
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b64fd0ad0c9d1a3bd5ef31a8d4d8111fe9bdf4c/Slipstream/SlipBullet.mesh"
+    },
+    {
+      "name": "Hide old sniper parts",
+      "replace_ids": [
+        13188892761,
+        14774727092,
+        13188893115,
+        14778413014,
+        13188892651
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Scope view",
+      "replace_ids": [
+        13466088854
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b64fd0ad0c9d1a3bd5ef31a8d4d8111fe9bdf4c/Slipstream/ScopeSlip.png"
+    },
+    {
+      "name": "Icon menu",
+      "replace_ids": [
+        13197583098
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b64fd0ad0c9d1a3bd5ef31a8d4d8111fe9bdf4c/Slipstream/SniperMenu.png"
+    },
+    {
+      "name": "Icon hotbar",
+      "replace_ids": [
+        17160799574,
+        132853334508822
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@2b64fd0ad0c9d1a3bd5ef31a8d4d8111fe9bdf4c/Slipstream/SniperHotbar.png"
+    },
+    {
+      "name": "New sound sonic shot",
+      "replace_ids": [
+        13270206222
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18763645923
+    },
+    {
+      "name": "New sound mag in",
+      "replace_ids": [
+        13455229188
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17672502879
+    }
+  ]
+}

@@ -35,6 +35,24 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@28e063cd0e05ed66fb660452e982a9cc38bd04e4/DiyKeySet/ScytheHotbar.png"
+    },
+    {
+      "name": "New sound swing 1",
+      "replace_ids": [
+        14111617408
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 135836738518083
+    },
+    {
+      "name": "New sound swing 2",
+      "replace_ids": [
+        14111617269
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 77437496658218
     }
   ]
 }

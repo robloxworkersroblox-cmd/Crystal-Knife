@@ -147,6 +147,42 @@
       "mode": "id",
       "enabled": true,
       "with_id": 88166581906409
+    },
+    {
+      "name": "New sound shoot",
+      "replace_ids": [
+        13270206222
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 80622617308150
+    },
+    {
+      "name": "New sound bolt and equip",
+      "replace_ids": [
+        13455394948
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 72570123237418
+    },
+    {
+      "name": "New sound mag in",
+      "replace_ids": [
+        13455229188
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108380234827963
+    },
+    {
+      "name": "New sound mag out",
+      "replace_ids": [
+        13455229044
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 72570123237418
     }
   ]
 }

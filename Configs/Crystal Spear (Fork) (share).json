@@ -54,6 +54,17 @@
       ],
       "mode": "id",
       "enabled": true
+    },
+    {
+      "name": "New sound throw",
+      "replace_ids": [
+        111073083700270,
+        94924686270578,
+        132703068792668
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 80622617308150
     }
   ]
 }

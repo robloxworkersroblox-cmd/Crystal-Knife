@@ -65,6 +65,15 @@
       "mode": "id",
       "enabled": true,
       "with_id": 135674776586849
+    },
+    {
+      "name": "New sound chamber spin",
+      "replace_ids": [
+        14240943641
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 112097244349559
     }
   ]
 }

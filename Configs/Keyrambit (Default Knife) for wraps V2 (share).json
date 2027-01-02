@@ -126,6 +126,33 @@
       "mode": "id",
       "enabled": true,
       "with_id": 108512337101248
+    },
+    {
+      "name": "New sound swing 1",
+      "replace_ids": [
+        13455968853
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 96253147006478
+    },
+    {
+      "name": "New sound swing 2",
+      "replace_ids": [
+        13455968789
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 96253147006478
+    },
+    {
+      "name": "New sound heavy",
+      "replace_ids": [
+        13160400909
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 110122962237431
     }
   ]
 }

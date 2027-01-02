@@ -36,6 +36,24 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@7b7146207e1eb27f1d76e50a1aa6cdc0c5c234cf/ArchClawsV3/IconHotbar.png"
+    },
+    {
+      "name": "New sound punch",
+      "replace_ids": [
+        13160401062
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 86510987016114
+    },
+    {
+      "name": "New sound inspect",
+      "replace_ids": [
+        13160489311
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 137232955524669
     }
   ]
 }

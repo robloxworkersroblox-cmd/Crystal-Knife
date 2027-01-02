@@ -37,6 +37,28 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@af17c6ed5d2a0eba62aa997bc8d09a9026d6b910/TsnSet3/SpearHotbar.png"
+    },
+    {
+      "name": "New sound swing",
+      "replace_ids": [
+        117634080761694,
+        119713534712313,
+        105025971160103
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 134511176124672
+    },
+    {
+      "name": "New sound throw",
+      "replace_ids": [
+        111073083700270,
+        94924686270578,
+        132703068792668
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 92418233748009
     }
   ]
 }

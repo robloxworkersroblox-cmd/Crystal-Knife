@@ -85,6 +85,24 @@
       "mode": "id",
       "enabled": true,
       "with_id": 109585706680035
+    },
+    {
+      "name": "New sound punch",
+      "replace_ids": [
+        13160401062
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 18763594759
+    },
+    {
+      "name": "New sound inspect",
+      "replace_ids": [
+        13160489311
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 88497957004619
     }
   ]
 }

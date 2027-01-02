@@ -75,6 +75,24 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@40d639fa9265513223fc2fc43a8524c8dcb15024/DreamWeaveSniper/iconHotbar.png"
+    },
+    {
+      "name": "New sound dream shot",
+      "replace_ids": [
+        13270206222
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 82249006680828
+    },
+    {
+      "name": "New sound bolt and equip",
+      "replace_ids": [
+        13455394948
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 84897543898396
     }
   ]
 }

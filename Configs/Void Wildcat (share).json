@@ -74,6 +74,15 @@
       "mode": "id",
       "enabled": true,
       "with_id": 94684661380385
+    },
+    {
+      "name": "New sound mag out",
+      "replace_ids": [
+        13158330555
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 112097244349559
     }
   ]
 }

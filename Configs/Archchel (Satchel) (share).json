@@ -57,6 +57,15 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@511b23358597e385450368a457dba195e609d050/Archchel/IconHotbar.png"
+    },
+    {
+      "name": "New sound detonate",
+      "replace_ids": [
+        75265411785539
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 114610550422028
     }
   ]
 }

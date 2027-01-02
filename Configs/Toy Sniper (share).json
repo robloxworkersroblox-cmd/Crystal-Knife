@@ -84,6 +84,24 @@
       "mode": "id",
       "enabled": true,
       "with_id": 11900833
+    },
+    {
+      "name": "New sound reload squeak 1",
+      "replace_ids": [
+        13455229188
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17092563907
+    },
+    {
+      "name": "New sound reload squeak 2",
+      "replace_ids": [
+        13455229044
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 17092563737
     }
   ]
 }

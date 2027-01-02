@@ -36,6 +36,42 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3b571f3c45364b391d4c83c6e9ca4b935ccc82a8/RetroSet/KnifeHotbar.png"
+    },
+    {
+      "name": "New sound swing 1",
+      "replace_ids": [
+        13455968853
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 114436319908436
+    },
+    {
+      "name": "New sound swing 2",
+      "replace_ids": [
+        13455968789
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 114436319908436
+    },
+    {
+      "name": "New sound heavy",
+      "replace_ids": [
+        13160400909
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 12222208
+    },
+    {
+      "name": "New sound equip",
+      "replace_ids": [
+        14427935597
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 12222225
     }
   ]
 }

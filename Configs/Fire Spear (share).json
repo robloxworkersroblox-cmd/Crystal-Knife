@@ -37,6 +37,36 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24d5c622969ac5601d2ed55f5db22775bee0978e/FireSpear/IconHotbar.png"
+    },
+    {
+      "name": "New sound swing 1",
+      "replace_ids": [
+        117634080761694
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/swing1.mp3"
+    },
+    {
+      "name": "New sound swing 2",
+      "replace_ids": [
+        119713534712313,
+        105025971160103
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/swing2.mp3"
+    },
+    {
+      "name": "New sound throw",
+      "replace_ids": [
+        111073083700270,
+        94924686270578,
+        132703068792668
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 106855758356398
     }
   ]
 }

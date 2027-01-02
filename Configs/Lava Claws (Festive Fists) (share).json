@@ -36,6 +36,24 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@cc8a0650c742080c763db40fe775ecb175791657/LavaClaws/IconHotbar.png"
+    },
+    {
+      "name": "New sound punch",
+      "replace_ids": [
+        13160401062
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/swing1.mp3"
+    },
+    {
+      "name": "New sound inspect",
+      "replace_ids": [
+        13160489311
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@b1957062b8f4889271e69bafbb30a0d8d4644708/LavaKatana/inspect.mp3"
     }
   ]
 }

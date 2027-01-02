@@ -50,6 +50,42 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@24ca6857bb4aed5a6cf041e76b02732e068b56cd/DiyKeySet/GunHotbar.png"
+    },
+    {
+      "name": "New sound shoot",
+      "replace_ids": [
+        123968428540207
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 90757583550672
+    },
+    {
+      "name": "New sound equip",
+      "replace_ids": [
+        13160400990
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 100664516053133
+    },
+    {
+      "name": "New sound mag in",
+      "replace_ids": [
+        13158330666
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 110122962237431
+    },
+    {
+      "name": "New sound mag out",
+      "replace_ids": [
+        13158330555
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 71387264231358
     }
   ]
 }

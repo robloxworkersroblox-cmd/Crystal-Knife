@@ -48,6 +48,42 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@47b499541fbc33e948d6248c23ab1d64201b1306/TsnSet3/IcedHotbar.png"
+    },
+    {
+      "name": "New sound shoot",
+      "replace_ids": [
+        13087362838
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 126250530419268
+    },
+    {
+      "name": "New sound reload 1",
+      "replace_ids": [
+        13236549929
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108380234827963
+    },
+    {
+      "name": "New sound reload 2",
+      "replace_ids": [
+        13236549962
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 72570123237418
+    },
+    {
+      "name": "New sound reload 3",
+      "replace_ids": [
+        13455395017
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118748685078128
     }
   ]
 }

@@ -35,6 +35,33 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@3f997adddcf80ab1543ff4d7ce5d29e314dd0758/CrocSet/RpgHotbar.png"
+    },
+    {
+      "name": "New sound shoot",
+      "replace_ids": [
+        13455968895
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 89420994269759
+    },
+    {
+      "name": "New sound reload 1",
+      "replace_ids": [
+        13456746075
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 71924311860992
+    },
+    {
+      "name": "New sound reload 2",
+      "replace_ids": [
+        13456746131
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 93644201634454
     }
   ]
 }

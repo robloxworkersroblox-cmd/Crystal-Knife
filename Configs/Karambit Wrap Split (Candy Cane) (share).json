@@ -35,6 +35,70 @@
       "mode": "id",
       "enabled": true,
       "with_id": 18766863586
+    },
+    {
+      "name": "New sound swing 1",
+      "replace_ids": [
+        13455968853
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 101733853413710
+    },
+    {
+      "name": "New sound swing 2",
+      "replace_ids": [
+        13455968789
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 76064160033456
+    },
+    {
+      "name": "New sound heavy",
+      "replace_ids": [
+        13160400909
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 113941779770778
+    },
+    {
+      "name": "New sound equip",
+      "replace_ids": [
+        14427935597
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 106430462780583
+    },
+    {
+      "name": "New sound draw catch",
+      "replace_ids": [
+        13160326139
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 108891371725091
+    },
+    {
+      "name": "New sound inspect",
+      "replace_ids": [
+        13158735106
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 115912967875581
+    },
+    {
+      "name": "New sound rare inspect",
+      "replace_ids": [
+        13169152449,
+        13160400937
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 76064160033456
     }
   ]
 }

@@ -171,6 +171,24 @@
       "mode": "id",
       "enabled": true,
       "with_id": 127119144354477
+    },
+    {
+      "name": "New sound swing 2",
+      "replace_ids": [
+        14000023392
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 118319832364364
+    },
+    {
+      "name": "New sound deflect ready",
+      "replace_ids": [
+        14798337918
+      ],
+      "mode": "id",
+      "enabled": true,
+      "with_id": 119694489557952
     }
   ]
 }
