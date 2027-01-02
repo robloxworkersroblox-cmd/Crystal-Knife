@@ -7,7 +7,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f66015ede2e236f932ef4e81a3353b51fa9a280b/HandsawsV7/Handsaws.mesh"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@76cd75c6e259265d0fe5d423e08debfcc82f182d/HandsawsV8/Handsaws.mesh"
     },
     {
       "name": "Hide old chainsaw parts",
@@ -48,7 +48,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f66015ede2e236f932ef4e81a3353b51fa9a280b/HandsawsV7/HandEquip.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@76cd75c6e259265d0fe5d423e08debfcc82f182d/HandsawsV8/HandEquip.rbxm"
     },
     {
       "name": "Anim: Idle",
@@ -57,7 +57,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f66015ede2e236f932ef4e81a3353b51fa9a280b/HandsawsV7/HandIdle.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@76cd75c6e259265d0fe5d423e08debfcc82f182d/HandsawsV8/HandIdle.rbxm"
     },
     {
       "name": "Anim: Sprint",
@@ -66,7 +66,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f66015ede2e236f932ef4e81a3353b51fa9a280b/HandsawsV7/HandSprint.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@76cd75c6e259265d0fe5d423e08debfcc82f182d/HandsawsV8/HandSprint.rbxm"
     },
     {
       "name": "Anim: Inspect",
@@ -75,7 +75,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f66015ede2e236f932ef4e81a3353b51fa9a280b/HandsawsV7/HandInspect.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@76cd75c6e259265d0fe5d423e08debfcc82f182d/HandsawsV8/HandInspect.rbxm"
     },
     {
       "name": "Anim: Attack1",
@@ -84,7 +84,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f66015ede2e236f932ef4e81a3353b51fa9a280b/HandsawsV7/HandAttack1.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@76cd75c6e259265d0fe5d423e08debfcc82f182d/HandsawsV8/HandAttack1.rbxm"
     },
     {
       "name": "Anim: Attack2",
@@ -93,7 +93,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f66015ede2e236f932ef4e81a3353b51fa9a280b/HandsawsV7/HandAttack2.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@76cd75c6e259265d0fe5d423e08debfcc82f182d/HandsawsV8/HandAttack2.rbxm"
     },
     {
       "name": "Anim: HoldStart",
@@ -102,7 +102,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f66015ede2e236f932ef4e81a3353b51fa9a280b/HandsawsV7/HandHoldStart.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@76cd75c6e259265d0fe5d423e08debfcc82f182d/HandsawsV8/HandHoldStart.rbxm"
     },
     {
       "name": "Anim: HoldLoop",
@@ -111,7 +111,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f66015ede2e236f932ef4e81a3353b51fa9a280b/HandsawsV7/HandHoldLoop.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@76cd75c6e259265d0fe5d423e08debfcc82f182d/HandsawsV8/HandHoldLoop.rbxm"
     },
     {
       "name": "Anim: HoldFinish",
@@ -120,7 +120,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@f66015ede2e236f932ef4e81a3353b51fa9a280b/HandsawsV7/HandHoldFinish.rbxm"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/robloxworkersroblox-cmd/Crystal-Knife@76cd75c6e259265d0fe5d423e08debfcc82f182d/HandsawsV8/HandHoldFinish.rbxm"
     }
   ]
 }
